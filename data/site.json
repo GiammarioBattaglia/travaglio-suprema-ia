@@ -1,58 +1,54 @@
 {
   "current": {
-    "date": "2026-11-28",
-    "event_date": "2026-11-27",
-    "slug": "2026-11-28-libro-bianco-cura-sulla-carta",
+    "date": "2026-11-29",
+    "event_date": "2026-11-28",
+    "slug": "2026-11-29-arretrati-magistrati-bonifico-lento",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
     "source": {
-      "name": "Presidenza della Repubblica",
-      "url": "https://www.quirinale.it/it/comunicato/presentato-mattarella-libro-bianco-ricerca"
+      "name": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
     },
     "sources": [
       {
-        "name": "Presidenza della Repubblica",
-        "url": "https://www.quirinale.it/it/comunicato/presentato-mattarella-libro-bianco-ricerca"
+        "name": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
       },
       {
-        "name": "Ministero dell'Università e della Ricerca",
-        "url": "https://www.mur.gov.it/it/news/venerdi-27112026/biomedicina-ministero-delluniversita-e-della-ricerca-e-ministero-della-salute"
-      },
-      {
-        "name": "Il Sole 24 Ore Radiocor",
-        "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/ricerca-mattarella-libro-bianco--pista-lavoro-futuro--rimuovere-precarieta--nRC_27112026_1105_249788937.html"
+        "name": "la Repubblica Napoli",
+        "url": "https://napoli.repubblica.it/cronaca/2026/11/29/news/nordio_magistrati_arretrati_rate_gratteri_anm-425758007/"
       }
     ],
-    "title": "La cura sulla carta",
-    "headline": "Presentato il Libro Bianco per accelerare il percorso dalla ricerca biomedica alla cura",
-    "summary": "Il 27 novembre il Libro Bianco sulla ricerca biomedica è stato consegnato al Presidente della Repubblica e presentato ai Lincei. Il documento propone una strategia 2026-2030 per ridurre la distanza tra scoperta scientifica e applicazione clinica.",
-    "news_text": "Il 27 novembre 2026 il Libro Bianco «Ricerca e innovazione nelle scienze e tecnologie biomediche» è stato consegnato al Presidente della Repubblica Sergio Mattarella e presentato all’Accademia dei Lincei. Quirinale, Ministero dell’Università e della Ricerca e Radiocor confermano la presentazione. Il documento delinea una strategia per il quinquennio 2026-2030 e propone di rendere più rapido il percorso dalla scoperta scientifica alla sperimentazione e alla cura, rafforzando investimenti, trasferimento tecnologico e carriere della ricerca.",
-    "question": "Il Libro Bianco propone di portare più in fretta le scoperte ai pazienti?",
-    "answer": "Sì. Purché la cura non resti sulla carta.",
+    "title": "Il bonifico lento",
+    "headline": "Nordio apre alla rateizzazione degli arretrati riconosciuti ai magistrati",
+    "summary": "Al congresso dell’ANM, il ministro della Giustizia Carlo Nordio ha riconosciuto il carattere definitivo della decisione sugli arretrati dovuti ai magistrati e ha ipotizzato modalità e tempi diversi di pagamento, anche a rate.",
+    "news_text": "Il 28 novembre 2026, al congresso dell’Associazione nazionale magistrati a Napoli, il ministro della Giustizia Carlo Nordio ha detto che la decisione del Consiglio di Stato sugli arretrati dovuti ai magistrati è definitiva e va eseguita. ANSA e la Repubblica riportano che il ministro ha aperto alla possibilità di definire modalità e tempi diversi per il pagamento, compresa una rateizzazione. L’ipotesi non risulta già approvata.",
+    "question": "Nordio apre a pagare a rate gli arretrati dovuti ai magistrati?",
+    "answer": "Sì. La giustizia sarà lenta anche nel bonifico.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
       "Marco Travaglio, rappresentazione satirica",
-      "Sergio Mattarella, rappresentazione satirica"
+      "Carlo Nordio, rappresentazione satirica"
     ],
     "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
     "edition": "daily",
-    "visual_context": "Al Quirinale, un grande Libro Bianco aperto forma un ponte tra un microscopio e un lettino clinico. La rappresentazione satirica di Marco Travaglio osserva il ponte con aria interrogativa, la Suprema IA indica una pagina che rischia di restare sospesa, mentre la rappresentazione satirica di Sergio Mattarella assiste con compostezza. Scena istituzionale, sobria e leggibile, con balloon tradizionali.",
+    "visual_context": "In una sobria aula istituzionale, una sentenza definitiva è accanto a un bonifico suddiviso in più rate. La rappresentazione satirica di Marco Travaglio pone la domanda, la Suprema IA indica il calendario dei pagamenti e la rappresentazione satirica di Carlo Nordio osserva con compostezza. Scena chiara, non aggressiva, con balloon tradizionali.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
-      "selected_answer": "Sì. Purché la cura non resti sulla carta.",
+      "selected_answer": "Sì. La giustizia sarà lenta anche nel bonifico.",
       "alternatives": [
-        "Sì. Purché la cura non resti sulla carta.",
-        "Certo. Il Libro è Bianco: la terapia deve ancora scriversi.",
-        "Sì. La ricerca corre; la modulistica chiede il certificato medico.",
-        "Certo. Dal laboratorio al paziente, coincidenza burocratica permettendo.",
-        "Sì. Prima la scoperta deve passare l’esame di bella copia."
+        "Sì. La giustizia sarà lenta anche nel bonifico.",
+        "Certo. Anche gli arretrati hanno diritto a un lungo processo.",
+        "Sì. La sentenza è definitiva, il pagamento ancora in appello.",
+        "Certo. Il diritto è acquisito; il bonifico, a rate.",
+        "Sì. Prima rata: la certezza del diritto. Il resto con comodo."
       ],
-      "selection_reason": "Il doppio senso su «carta» nasce direttamente dal Libro Bianco, rovescia in una sola battuta il rischio che la strategia resti teorica e si capisce senza contesto.",
-      "fact_anchor": "Il 27 novembre 2026 è stato presentato il Libro Bianco sulla ricerca biomedica, che propone per il 2026-2030 di accorciare il percorso dalla scoperta scientifica alla cura.",
+      "selection_reason": "Rovescia direttamente la lentezza della giustizia sul pagamento rateale in un solo passaggio, senza contesto aggiuntivo.",
+      "fact_anchor": "Il 28 novembre 2026 Nordio ha riconosciuto come definitiva la decisione sugli arretrati dei magistrati e ha aperto a modalità di pagamento diverse, compresa la rateizzazione.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
@@ -60,16 +56,86 @@
     },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-11-28-libro-bianco-cura-sulla-carta.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: La cura sulla carta",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 27 novembre 2026 il Libro Bianco «Ricerca e innovazione nelle scienze e tecnologie biomediche» è stato consegnato al Presidente della Repubblica Sergio Mattarella e presentato all’Accademia dei Lincei. Quirinale, Ministero dell’Università e della Ricerca e Radiocor confermano la presentazione. Il documento delinea una strategia per il quinquennio 2026-2030 e propone di rendere più rapido il percorso dalla scoperta scientifica alla sperimentazione e alla cura, rafforzando investimenti, trasferimento tecnologico e carriere della ricerca.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-11-29-arretrati-magistrati-bonifico-lento.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il bonifico lento",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 28 novembre 2026, al congresso dell’Associazione nazionale magistrati a Napoli, il ministro della Giustizia Carlo Nordio ha detto che la decisione del Consiglio di Stato sugli arretrati dovuti ai magistrati è definitiva e va eseguita. ANSA e la Repubblica riportano che il ministro ha aperto alla possibilità di definire modalità e tempi diversi per il pagamento, compresa una rateizzazione. L’ipotesi non risulta già approvata.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-11-28T09:29:43.607Z",
-    "image_generated_at": "2026-11-28T09:29:43.608Z",
-    "url": "/episodio/2026-11-28-libro-bianco-cura-sulla-carta/"
+    "published_at": "2026-11-29T09:30:33.398Z",
+    "image_generated_at": "2026-11-29T09:30:33.399Z",
+    "url": "/episodio/2026-11-29-arretrati-magistrati-bonifico-lento/"
   },
   "archive": [
+    {
+      "date": "2026-11-28",
+      "event_date": "2026-11-27",
+      "slug": "2026-11-28-libro-bianco-cura-sulla-carta",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "Presidenza della Repubblica",
+        "url": "https://www.quirinale.it/it/comunicato/presentato-mattarella-libro-bianco-ricerca"
+      },
+      "sources": [
+        {
+          "name": "Presidenza della Repubblica",
+          "url": "https://www.quirinale.it/it/comunicato/presentato-mattarella-libro-bianco-ricerca"
+        },
+        {
+          "name": "Ministero dell'Università e della Ricerca",
+          "url": "https://www.mur.gov.it/it/news/venerdi-27112026/biomedicina-ministero-delluniversita-e-della-ricerca-e-ministero-della-salute"
+        },
+        {
+          "name": "Il Sole 24 Ore Radiocor",
+          "url": "https://www.borsaitaliana.it/borsa/notizie/radiocor/economia/dettaglio/ricerca-mattarella-libro-bianco--pista-lavoro-futuro--rimuovere-precarieta--nRC_27112026_1105_249788937.html"
+        }
+      ],
+      "title": "La cura sulla carta",
+      "headline": "Presentato il Libro Bianco per accelerare il percorso dalla ricerca biomedica alla cura",
+      "summary": "Il 27 novembre il Libro Bianco sulla ricerca biomedica è stato consegnato al Presidente della Repubblica e presentato ai Lincei. Il documento propone una strategia 2026-2030 per ridurre la distanza tra scoperta scientifica e applicazione clinica.",
+      "news_text": "Il 27 novembre 2026 il Libro Bianco «Ricerca e innovazione nelle scienze e tecnologie biomediche» è stato consegnato al Presidente della Repubblica Sergio Mattarella e presentato all’Accademia dei Lincei. Quirinale, Ministero dell’Università e della Ricerca e Radiocor confermano la presentazione. Il documento delinea una strategia per il quinquennio 2026-2030 e propone di rendere più rapido il percorso dalla scoperta scientifica alla sperimentazione e alla cura, rafforzando investimenti, trasferimento tecnologico e carriere della ricerca.",
+      "question": "Il Libro Bianco propone di portare più in fretta le scoperte ai pazienti?",
+      "answer": "Sì. Purché la cura non resti sulla carta.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica",
+        "Sergio Mattarella, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "Al Quirinale, un grande Libro Bianco aperto forma un ponte tra un microscopio e un lettino clinico. La rappresentazione satirica di Marco Travaglio osserva il ponte con aria interrogativa, la Suprema IA indica una pagina che rischia di restare sospesa, mentre la rappresentazione satirica di Sergio Mattarella assiste con compostezza. Scena istituzionale, sobria e leggibile, con balloon tradizionali.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Sì. Purché la cura non resti sulla carta.",
+        "alternatives": [
+          "Sì. Purché la cura non resti sulla carta.",
+          "Certo. Il Libro è Bianco: la terapia deve ancora scriversi.",
+          "Sì. La ricerca corre; la modulistica chiede il certificato medico.",
+          "Certo. Dal laboratorio al paziente, coincidenza burocratica permettendo.",
+          "Sì. Prima la scoperta deve passare l’esame di bella copia."
+        ],
+        "selection_reason": "Il doppio senso su «carta» nasce direttamente dal Libro Bianco, rovescia in una sola battuta il rischio che la strategia resti teorica e si capisce senza contesto.",
+        "fact_anchor": "Il 27 novembre 2026 è stato presentato il Libro Bianco sulla ricerca biomedica, che propone per il 2026-2030 di accorciare il percorso dalla scoperta scientifica alla cura.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-11-28-libro-bianco-cura-sulla-carta.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: La cura sulla carta",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 27 novembre 2026 il Libro Bianco «Ricerca e innovazione nelle scienze e tecnologie biomediche» è stato consegnato al Presidente della Repubblica Sergio Mattarella e presentato all’Accademia dei Lincei. Quirinale, Ministero dell’Università e della Ricerca e Radiocor confermano la presentazione. Il documento delinea una strategia per il quinquennio 2026-2030 e propone di rendere più rapido il percorso dalla scoperta scientifica alla sperimentazione e alla cura, rafforzando investimenti, trasferimento tecnologico e carriere della ricerca.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-11-28T09:29:43.607Z",
+      "image_generated_at": "2026-11-28T09:29:43.608Z",
+      "url": "/episodio/2026-11-28-libro-bianco-cura-sulla-carta/"
+    },
     {
       "date": "2026-11-27",
       "event_date": "2026-11-26",
@@ -4129,6 +4195,72 @@
     }
   ],
   "all": [
+    {
+      "date": "2026-11-29",
+      "event_date": "2026-11-28",
+      "slug": "2026-11-29-arretrati-magistrati-bonifico-lento",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
+      },
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
+        },
+        {
+          "name": "la Repubblica Napoli",
+          "url": "https://napoli.repubblica.it/cronaca/2026/11/29/news/nordio_magistrati_arretrati_rate_gratteri_anm-425758007/"
+        }
+      ],
+      "title": "Il bonifico lento",
+      "headline": "Nordio apre alla rateizzazione degli arretrati riconosciuti ai magistrati",
+      "summary": "Al congresso dell’ANM, il ministro della Giustizia Carlo Nordio ha riconosciuto il carattere definitivo della decisione sugli arretrati dovuti ai magistrati e ha ipotizzato modalità e tempi diversi di pagamento, anche a rate.",
+      "news_text": "Il 28 novembre 2026, al congresso dell’Associazione nazionale magistrati a Napoli, il ministro della Giustizia Carlo Nordio ha detto che la decisione del Consiglio di Stato sugli arretrati dovuti ai magistrati è definitiva e va eseguita. ANSA e la Repubblica riportano che il ministro ha aperto alla possibilità di definire modalità e tempi diversi per il pagamento, compresa una rateizzazione. L’ipotesi non risulta già approvata.",
+      "question": "Nordio apre a pagare a rate gli arretrati dovuti ai magistrati?",
+      "answer": "Sì. La giustizia sarà lenta anche nel bonifico.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica",
+        "Carlo Nordio, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "In una sobria aula istituzionale, una sentenza definitiva è accanto a un bonifico suddiviso in più rate. La rappresentazione satirica di Marco Travaglio pone la domanda, la Suprema IA indica il calendario dei pagamenti e la rappresentazione satirica di Carlo Nordio osserva con compostezza. Scena chiara, non aggressiva, con balloon tradizionali.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Sì. La giustizia sarà lenta anche nel bonifico.",
+        "alternatives": [
+          "Sì. La giustizia sarà lenta anche nel bonifico.",
+          "Certo. Anche gli arretrati hanno diritto a un lungo processo.",
+          "Sì. La sentenza è definitiva, il pagamento ancora in appello.",
+          "Certo. Il diritto è acquisito; il bonifico, a rate.",
+          "Sì. Prima rata: la certezza del diritto. Il resto con comodo."
+        ],
+        "selection_reason": "Rovescia direttamente la lentezza della giustizia sul pagamento rateale in un solo passaggio, senza contesto aggiuntivo.",
+        "fact_anchor": "Il 28 novembre 2026 Nordio ha riconosciuto come definitiva la decisione sugli arretrati dei magistrati e ha aperto a modalità di pagamento diverse, compresa la rateizzazione.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-11-29-arretrati-magistrati-bonifico-lento.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il bonifico lento",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 28 novembre 2026, al congresso dell’Associazione nazionale magistrati a Napoli, il ministro della Giustizia Carlo Nordio ha detto che la decisione del Consiglio di Stato sugli arretrati dovuti ai magistrati è definitiva e va eseguita. ANSA e la Repubblica riportano che il ministro ha aperto alla possibilità di definire modalità e tempi diversi per il pagamento, compresa una rateizzazione. L’ipotesi non risulta già approvata.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-11-29T09:30:33.398Z",
+      "image_generated_at": "2026-11-29T09:30:33.399Z",
+      "url": "/episodio/2026-11-29-arretrati-magistrati-bonifico-lento/"
+    },
     {
       "date": "2026-11-28",
       "event_date": "2026-11-27",
