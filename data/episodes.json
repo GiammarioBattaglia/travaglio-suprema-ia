@@ -1,54 +1,54 @@
 {
   "current": {
-    "date": "2026-11-29",
-    "event_date": "2026-11-28",
-    "slug": "2026-11-29-arretrati-magistrati-bonifico-lento",
+    "date": "2026-11-30",
+    "event_date": "2026-11-29",
+    "slug": "2026-11-30-pari-dignita-dispari-posti",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
     "source": {
       "name": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/11/29/lupi-chiedere-pari-dignita-nel-centrodestra-non-e-fare-lelemosina_6a7d09d6-7893-4e57-98ce-2be4feda16e9.html"
     },
     "sources": [
       {
         "name": "ANSA",
-        "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/11/29/lupi-chiedere-pari-dignita-nel-centrodestra-non-e-fare-lelemosina_6a7d09d6-7893-4e57-98ce-2be4feda16e9.html"
       },
       {
-        "name": "la Repubblica Napoli",
-        "url": "https://napoli.repubblica.it/cronaca/2026/11/29/news/nordio_magistrati_arretrati_rate_gratteri_anm-425758007/"
+        "name": "Sky TG24",
+        "url": "https://tg24.sky.it/politica/video/2026/11/29/noi-moderati-lupi-chiedere-pari-dignita-non-e-elemosina-1143856"
       }
     ],
-    "title": "Il bonifico lento",
-    "headline": "Nordio apre alla rateizzazione degli arretrati riconosciuti ai magistrati",
-    "summary": "Al congresso dell’ANM, il ministro della Giustizia Carlo Nordio ha riconosciuto il carattere definitivo della decisione sugli arretrati dovuti ai magistrati e ha ipotizzato modalità e tempi diversi di pagamento, anche a rate.",
-    "news_text": "Il 28 novembre 2026, al congresso dell’Associazione nazionale magistrati a Napoli, il ministro della Giustizia Carlo Nordio ha detto che la decisione del Consiglio di Stato sugli arretrati dovuti ai magistrati è definitiva e va eseguita. ANSA e la Repubblica riportano che il ministro ha aperto alla possibilità di definire modalità e tempi diversi per il pagamento, compresa una rateizzazione. L’ipotesi non risulta già approvata.",
-    "question": "Nordio apre a pagare a rate gli arretrati dovuti ai magistrati?",
-    "answer": "Sì. La giustizia sarà lenta anche nel bonifico.",
+    "title": "Pari dignità, dispari posti",
+    "headline": "Lupi chiede pari dignità per Noi Moderati nella coalizione di centrodestra",
+    "summary": "All’assemblea programmatica di Noi Moderati, Maurizio Lupi ha chiesto pari dignità nella coalizione di centrodestra, precisando che non si tratta di elemosinare posti, candidature o ruoli.",
+    "news_text": "Il 29 novembre 2026, durante l’assemblea nazionale programmatica di Noi Moderati a Roma, il presidente del partito Maurizio Lupi ha affermato che chiedere pari dignità nella coalizione di centrodestra non significa elemosinare un posto, una candidatura a sindaco o un ruolo. ANSA e Sky TG24 hanno riportato la dichiarazione nel pomeriggio della stessa giornata.",
+    "question": "Lupi chiede pari dignità nel centrodestra, non l’elemosina di posti?",
+    "answer": "Certo. Pari dignità, dispari posti.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
       "Marco Travaglio, rappresentazione satirica",
-      "Carlo Nordio, rappresentazione satirica"
+      "Maurizio Lupi, rappresentazione satirica"
     ],
     "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
     "edition": "daily",
-    "visual_context": "In una sobria aula istituzionale, una sentenza definitiva è accanto a un bonifico suddiviso in più rate. La rappresentazione satirica di Marco Travaglio pone la domanda, la Suprema IA indica il calendario dei pagamenti e la rappresentazione satirica di Carlo Nordio osserva con compostezza. Scena chiara, non aggressiva, con balloon tradizionali.",
+    "visual_context": "Su un sobrio tavolo di coalizione, cartellini identici con la scritta simbolica della pari dignità sono affiancati a sedie in numero dispari. La rappresentazione satirica di Marco Travaglio pone la domanda, la Suprema IA conta i posti e la rappresentazione satirica di Maurizio Lupi osserva con compostezza. Scena istituzionale, chiara e non aggressiva, con balloon tradizionali.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
-      "selected_answer": "Sì. La giustizia sarà lenta anche nel bonifico.",
+      "selected_answer": "Certo. Pari dignità, dispari posti.",
       "alternatives": [
-        "Sì. La giustizia sarà lenta anche nel bonifico.",
-        "Certo. Anche gli arretrati hanno diritto a un lungo processo.",
-        "Sì. La sentenza è definitiva, il pagamento ancora in appello.",
-        "Certo. Il diritto è acquisito; il bonifico, a rate.",
-        "Sì. Prima rata: la certezza del diritto. Il resto con comodo."
+        "Certo. Pari dignità, dispari posti.",
+        "Sì. Uguali agli altri, ma con moderazione.",
+        "Certo. La dignità è pari; le sedie fanno opposizione.",
+        "Sì. Il posto non si elemosina: si prenota.",
+        "Certo. Pari dignità, purché resti moderata."
       ],
-      "selection_reason": "Rovescia direttamente la lentezza della giustizia sul pagamento rateale in un solo passaggio, senza contesto aggiuntivo.",
-      "fact_anchor": "Il 28 novembre 2026 Nordio ha riconosciuto come definitiva la decisione sugli arretrati dei magistrati e ha aperto a modalità di pagamento diverse, compresa la rateizzazione.",
+      "selection_reason": "Il rovesciamento pari/dispari nasce direttamente da «pari dignità» e «posti», richiede un solo passaggio e chiude subito.",
+      "fact_anchor": "Il 29 novembre 2026 Maurizio Lupi ha chiesto pari dignità per Noi Moderati nel centrodestra, precisando di non voler elemosinare posti, candidature o ruoli.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
@@ -56,16 +56,82 @@
     },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-11-29-arretrati-magistrati-bonifico-lento.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il bonifico lento",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 28 novembre 2026, al congresso dell’Associazione nazionale magistrati a Napoli, il ministro della Giustizia Carlo Nordio ha detto che la decisione del Consiglio di Stato sugli arretrati dovuti ai magistrati è definitiva e va eseguita. ANSA e la Repubblica riportano che il ministro ha aperto alla possibilità di definire modalità e tempi diversi per il pagamento, compresa una rateizzazione. L’ipotesi non risulta già approvata.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-11-30-pari-dignita-dispari-posti.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Pari dignità, dispari posti",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 29 novembre 2026, durante l’assemblea nazionale programmatica di Noi Moderati a Roma, il presidente del partito Maurizio Lupi ha affermato che chiedere pari dignità nella coalizione di centrodestra non significa elemosinare un posto, una candidatura a sindaco o un ruolo. ANSA e Sky TG24 hanno riportato la dichiarazione nel pomeriggio della stessa giornata.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-11-29T09:30:33.398Z",
-    "image_generated_at": "2026-11-29T09:30:33.399Z",
-    "url": "/episodio/2026-11-29-arretrati-magistrati-bonifico-lento/"
+    "published_at": "2026-11-30T09:22:09.817Z",
+    "image_generated_at": "2026-11-30T09:22:09.817Z",
+    "url": "/episodio/2026-11-30-pari-dignita-dispari-posti/"
   },
   "archive": [
+    {
+      "date": "2026-11-29",
+      "event_date": "2026-11-28",
+      "slug": "2026-11-29-arretrati-magistrati-bonifico-lento",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
+      },
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/11/28/nordio-allanm-stiamo-superando-i-dissidi-lavoriamo-insieme_af50b19d-d167-46af-aa7b-f48854eaa83f.html"
+        },
+        {
+          "name": "la Repubblica Napoli",
+          "url": "https://napoli.repubblica.it/cronaca/2026/11/29/news/nordio_magistrati_arretrati_rate_gratteri_anm-425758007/"
+        }
+      ],
+      "title": "Il bonifico lento",
+      "headline": "Nordio apre alla rateizzazione degli arretrati riconosciuti ai magistrati",
+      "summary": "Al congresso dell’ANM, il ministro della Giustizia Carlo Nordio ha riconosciuto il carattere definitivo della decisione sugli arretrati dovuti ai magistrati e ha ipotizzato modalità e tempi diversi di pagamento, anche a rate.",
+      "news_text": "Il 28 novembre 2026, al congresso dell’Associazione nazionale magistrati a Napoli, il ministro della Giustizia Carlo Nordio ha detto che la decisione del Consiglio di Stato sugli arretrati dovuti ai magistrati è definitiva e va eseguita. ANSA e la Repubblica riportano che il ministro ha aperto alla possibilità di definire modalità e tempi diversi per il pagamento, compresa una rateizzazione. L’ipotesi non risulta già approvata.",
+      "question": "Nordio apre a pagare a rate gli arretrati dovuti ai magistrati?",
+      "answer": "Sì. La giustizia sarà lenta anche nel bonifico.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica",
+        "Carlo Nordio, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "In una sobria aula istituzionale, una sentenza definitiva è accanto a un bonifico suddiviso in più rate. La rappresentazione satirica di Marco Travaglio pone la domanda, la Suprema IA indica il calendario dei pagamenti e la rappresentazione satirica di Carlo Nordio osserva con compostezza. Scena chiara, non aggressiva, con balloon tradizionali.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Sì. La giustizia sarà lenta anche nel bonifico.",
+        "alternatives": [
+          "Sì. La giustizia sarà lenta anche nel bonifico.",
+          "Certo. Anche gli arretrati hanno diritto a un lungo processo.",
+          "Sì. La sentenza è definitiva, il pagamento ancora in appello.",
+          "Certo. Il diritto è acquisito; il bonifico, a rate.",
+          "Sì. Prima rata: la certezza del diritto. Il resto con comodo."
+        ],
+        "selection_reason": "Rovescia direttamente la lentezza della giustizia sul pagamento rateale in un solo passaggio, senza contesto aggiuntivo.",
+        "fact_anchor": "Il 28 novembre 2026 Nordio ha riconosciuto come definitiva la decisione sugli arretrati dei magistrati e ha aperto a modalità di pagamento diverse, compresa la rateizzazione.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-11-29-arretrati-magistrati-bonifico-lento.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il bonifico lento",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 28 novembre 2026, al congresso dell’Associazione nazionale magistrati a Napoli, il ministro della Giustizia Carlo Nordio ha detto che la decisione del Consiglio di Stato sugli arretrati dovuti ai magistrati è definitiva e va eseguita. ANSA e la Repubblica riportano che il ministro ha aperto alla possibilità di definire modalità e tempi diversi per il pagamento, compresa una rateizzazione. L’ipotesi non risulta già approvata.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-11-29T09:30:33.398Z",
+      "image_generated_at": "2026-11-29T09:30:33.399Z",
+      "url": "/episodio/2026-11-29-arretrati-magistrati-bonifico-lento/"
+    },
     {
       "date": "2026-11-28",
       "event_date": "2026-11-27",
