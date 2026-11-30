@@ -1,0 +1,56 @@
+{
+  "date": "2026-11-30",
+  "event_date": "2026-11-29",
+  "slug": "2026-11-30-pari-dignita-dispari-posti",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "ANSA",
+    "url": "https://www.ansa.it/sito/notizie/politica/2026/11/29/lupi-chiedere-pari-dignita-nel-centrodestra-non-e-fare-lelemosina_6a7d09d6-7893-4e57-98ce-2be4feda16e9.html"
+  },
+  "sources": [
+    {
+      "name": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/11/29/lupi-chiedere-pari-dignita-nel-centrodestra-non-e-fare-lelemosina_6a7d09d6-7893-4e57-98ce-2be4feda16e9.html"
+    },
+    {
+      "name": "Sky TG24",
+      "url": "https://tg24.sky.it/politica/video/2026/11/29/noi-moderati-lupi-chiedere-pari-dignita-non-e-elemosina-1143856"
+    }
+  ],
+  "title": "Pari dignità, dispari posti",
+  "headline": "Lupi chiede pari dignità per Noi Moderati nella coalizione di centrodestra",
+  "summary": "All’assemblea programmatica di Noi Moderati, Maurizio Lupi ha chiesto pari dignità nella coalizione di centrodestra, precisando che non si tratta di elemosinare posti, candidature o ruoli.",
+  "news_text": "Il 29 novembre 2026, durante l’assemblea nazionale programmatica di Noi Moderati a Roma, il presidente del partito Maurizio Lupi ha affermato che chiedere pari dignità nella coalizione di centrodestra non significa elemosinare un posto, una candidatura a sindaco o un ruolo. ANSA e Sky TG24 hanno riportato la dichiarazione nel pomeriggio della stessa giornata.",
+  "question": "Lupi chiede pari dignità nel centrodestra, non l’elemosina di posti?",
+  "answer": "Certo. Pari dignità, dispari posti.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica",
+    "Maurizio Lupi, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "Su un sobrio tavolo di coalizione, cartellini identici con la scritta simbolica della pari dignità sono affiancati a sedie in numero dispari. La rappresentazione satirica di Marco Travaglio pone la domanda, la Suprema IA conta i posti e la rappresentazione satirica di Maurizio Lupi osserva con compostezza. Scena istituzionale, chiara e non aggressiva, con balloon tradizionali.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Certo. Pari dignità, dispari posti.",
+    "alternatives": [
+      "Certo. Pari dignità, dispari posti.",
+      "Sì. Uguali agli altri, ma con moderazione.",
+      "Certo. La dignità è pari; le sedie fanno opposizione.",
+      "Sì. Il posto non si elemosina: si prenota.",
+      "Certo. Pari dignità, purché resti moderata."
+    ],
+    "selection_reason": "Il rovesciamento pari/dispari nasce direttamente da «pari dignità» e «posti», richiede un solo passaggio e chiude subito.",
+    "fact_anchor": "Il 29 novembre 2026 Maurizio Lupi ha chiesto pari dignità per Noi Moderati nel centrodestra, precisando di non voler elemosinare posti, candidature o ruoli.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
