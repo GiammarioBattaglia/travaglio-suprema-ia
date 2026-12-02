@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-02",
+  "event_date": "2026-12-01",
+  "slug": "2026-12-02-centauro-cavalli-cannone",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "Reuters",
+    "url": "https://www.reuters.com/business/aerospace-defense/italy-seeks-lawmakers-approval-army-vehicle-purchase-2026-12-01/"
+  },
+  "sources": [
+    {
+      "name": "Reuters",
+      "url": "https://www.reuters.com/business/aerospace-defense/italy-seeks-lawmakers-approval-army-vehicle-purchase-2026-12-01/"
+    },
+    {
+      "name": "Camera dei deputati",
+      "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=documenti_seduta"
+    }
+  ],
+  "title": "I cavalli del Centauro",
+  "headline": "Il Governo chiede il parere parlamentare per venti nuove blindo Centauro",
+  "summary": "Il Ministero della Difesa ha trasmesso al Parlamento una richiesta di parere su un programma pluriennale per acquisire venti piattaforme Nuova Blindo Centauro destinate all’Esercito, con supporto logistico integrato decennale.",
+  "news_text": "Il 1° dicembre 2026 Reuters ha riferito che il Governo italiano ha chiesto l’approvazione parlamentare di un programma per acquisire venti ulteriori veicoli blindati destinati all’Esercito. Gli atti della Camera confermano che il Ministro della Difesa ha trasmesso la richiesta di parere sul programma pluriennale SMD 4/2026, relativo a venti piattaforme Nuova Blindo Centauro con supporto logistico integrato per dieci anni.",
+  "question": "Il Governo chiede al Parlamento altre venti blindo Centauro per l’Esercito?",
+  "answer": "Certo. I cavalli costavano meno, ma non avevano il cannone.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica",
+    "Ministero della Difesa, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "In una sobria sala parlamentare, una moderna blindo Centauro è affiancata per contrasto a un cavallo da cavalleria dall’aria perplessa. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara e non aggressiva, con balloon tradizionali.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Certo. I cavalli costavano meno, ma non avevano il cannone.",
+    "alternatives": [
+      "Certo. I cavalli costavano meno, ma non avevano il cannone.",
+      "Sì. Metà cavallo, tutto bilancio.",
+      "Certo. Il cavallo è blindato; il conto, meno.",
+      "Sì. Il Centauro corre, soprattutto sul bilancio.",
+      "Certo. Venti Centauri: la cavalleria ha aggiornato il preventivo."
+    ],
+    "selection_reason": "Il rovesciamento nasce subito dal nome «Centauro»: sostituisce la blindo con il cavallo e chiude sul cannone.",
+    "fact_anchor": "Il Governo ha chiesto il parere parlamentare per acquisire venti piattaforme Nuova Blindo Centauro destinate all’Esercito, con supporto logistico decennale.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
