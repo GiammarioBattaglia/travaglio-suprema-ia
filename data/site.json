@@ -1,54 +1,54 @@
 {
   "current": {
-    "date": "2026-12-01",
-    "event_date": "2026-11-30",
-    "slug": "2026-12-01-prelievo-banche-conto-mutui",
+    "date": "2026-12-02",
+    "event_date": "2026-12-01",
+    "slug": "2026-12-02-centauro-cavalli-cannone",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
     "source": {
       "name": "Reuters",
-      "url": "https://www.reuters.com/business/finance/ecb-warns-italy-about-risks-higher-bank-taxes-2026-11-30/"
+      "url": "https://www.reuters.com/business/aerospace-defense/italy-seeks-lawmakers-approval-army-vehicle-purchase-2026-12-01/"
     },
     "sources": [
       {
         "name": "Reuters",
-        "url": "https://www.reuters.com/business/finance/ecb-warns-italy-about-risks-higher-bank-taxes-2026-11-30/"
+        "url": "https://www.reuters.com/business/aerospace-defense/italy-seeks-lawmakers-approval-army-vehicle-purchase-2026-12-01/"
       },
       {
-        "name": "ANSA",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html"
+        "name": "Camera dei deputati",
+        "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=documenti_seduta"
       }
     ],
-    "title": "Il conto sui mutui",
-    "headline": "La BCE avverte sui possibili effetti delle misure fiscali italiane per le banche",
-    "summary": "In un parere sulla manovra italiana, la Banca centrale europea ha avvertito che l’impatto combinato delle misure fiscali sul settore bancario potrebbe irrigidire le condizioni di credito e incidere sulla fiducia degli investitori.",
-    "news_text": "Il 30 novembre 2026 la Banca centrale europea ha pubblicato un parere sulle misure della manovra italiana riguardanti banche e crediti d’imposta. Reuters e ANSA hanno riferito che, secondo la BCE, l’impatto combinato delle misure potrebbe indurre gli istituti a inasprire le condizioni di finanziamento dell’economia, anche trasferendo parte degli oneri ai mutuatari, e richiede quindi un’attenta valutazione dei rischi.",
-    "question": "La BCE avverte: più tasse alle banche possono restringere il credito?",
-    "answer": "Certo. Il prelievo è sulle banche; il conto, sui mutui.",
+    "title": "I cavalli del Centauro",
+    "headline": "Il Governo chiede il parere parlamentare per venti nuove blindo Centauro",
+    "summary": "Il Ministero della Difesa ha trasmesso al Parlamento una richiesta di parere su un programma pluriennale per acquisire venti piattaforme Nuova Blindo Centauro destinate all’Esercito, con supporto logistico integrato decennale.",
+    "news_text": "Il 1° dicembre 2026 Reuters ha riferito che il Governo italiano ha chiesto l’approvazione parlamentare di un programma per acquisire venti ulteriori veicoli blindati destinati all’Esercito. Gli atti della Camera confermano che il Ministro della Difesa ha trasmesso la richiesta di parere sul programma pluriennale SMD 4/2026, relativo a venti piattaforme Nuova Blindo Centauro con supporto logistico integrato per dieci anni.",
+    "question": "Il Governo chiede al Parlamento altre venti blindo Centauro per l’Esercito?",
+    "answer": "Certo. I cavalli costavano meno, ma non avevano il cannone.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
       "Marco Travaglio, rappresentazione satirica",
-      "Banca centrale europea, rappresentazione satirica"
+      "Ministero della Difesa, rappresentazione satirica"
     ],
     "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
     "edition": "daily",
-    "visual_context": "Davanti a uno sportello bancario sobrio, una mano istituzionale effettua simbolicamente un prelievo dalla banca mentre un estratto conto scivola verso la sagoma di una casa con mutuo. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara, non aggressiva, con balloon tradizionali.",
+    "visual_context": "In una sobria sala parlamentare, una moderna blindo Centauro è affiancata per contrasto a un cavallo da cavalleria dall’aria perplessa. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara e non aggressiva, con balloon tradizionali.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
-      "selected_answer": "Certo. Il prelievo è sulle banche; il conto, sui mutui.",
+      "selected_answer": "Certo. I cavalli costavano meno, ma non avevano il cannone.",
       "alternatives": [
-        "Certo. Il prelievo è sulle banche; il conto, sui mutui.",
-        "Sì. Si tassa la banca, poi il credito presenta ricevuta.",
-        "Certo. La tassa è bancaria; la rata è domestica.",
-        "Sì. Il prelievo è straordinario; il mutuo si adegua ordinariamente.",
-        "Certo. Incassa lo Stato, ma il mutuo sa fare i conti."
+        "Certo. I cavalli costavano meno, ma non avevano il cannone.",
+        "Sì. Metà cavallo, tutto bilancio.",
+        "Certo. Il cavallo è blindato; il conto, meno.",
+        "Sì. Il Centauro corre, soprattutto sul bilancio.",
+        "Certo. Venti Centauri: la cavalleria ha aggiornato il preventivo."
       ],
-      "selection_reason": "Il contrasto «prelievo sulle banche / conto sui mutui» riprende direttamente il rischio BCE e chiude in un solo passaggio.",
-      "fact_anchor": "Il 30 novembre 2026 la BCE ha avvertito che le misure fiscali italiane sulle banche potrebbero irrigidire le condizioni del credito e trasferire parte degli oneri ai mutuatari.",
+      "selection_reason": "Il rovesciamento nasce subito dal nome «Centauro»: sostituisce la blindo con il cavallo e chiude sul cannone.",
+      "fact_anchor": "Il Governo ha chiesto il parere parlamentare per acquisire venti piattaforme Nuova Blindo Centauro destinate all’Esercito, con supporto logistico decennale.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
@@ -56,16 +56,82 @@
     },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-12-01-prelievo-banche-conto-mutui.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il conto sui mutui",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 30 novembre 2026 la Banca centrale europea ha pubblicato un parere sulle misure della manovra italiana riguardanti banche e crediti d’imposta. Reuters e ANSA hanno riferito che, secondo la BCE, l’impatto combinato delle misure potrebbe indurre gli istituti a inasprire le condizioni di finanziamento dell’economia, anche trasferendo parte degli oneri ai mutuatari, e richiede quindi un’attenta valutazione dei rischi.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-12-02-centauro-cavalli-cannone.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: I cavalli del Centauro",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 1° dicembre 2026 Reuters ha riferito che il Governo italiano ha chiesto l’approvazione parlamentare di un programma per acquisire venti ulteriori veicoli blindati destinati all’Esercito. Gli atti della Camera confermano che il Ministro della Difesa ha trasmesso la richiesta di parere sul programma pluriennale SMD 4/2026, relativo a venti piattaforme Nuova Blindo Centauro con supporto logistico integrato per dieci anni.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-12-01T09:27:24.754Z",
-    "image_generated_at": "2026-12-01T09:27:24.754Z",
-    "url": "/episodio/2026-12-01-prelievo-banche-conto-mutui/"
+    "published_at": "2026-12-02T09:23:25.644Z",
+    "image_generated_at": "2026-12-02T09:23:25.644Z",
+    "url": "/episodio/2026-12-02-centauro-cavalli-cannone/"
   },
   "archive": [
+    {
+      "date": "2026-12-01",
+      "event_date": "2026-11-30",
+      "slug": "2026-12-01-prelievo-banche-conto-mutui",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/business/finance/ecb-warns-italy-about-risks-higher-bank-taxes-2026-11-30/"
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/finance/ecb-warns-italy-about-risks-higher-bank-taxes-2026-11-30/"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/11/30/affondo-della-bce-sulla-manovra-con-la-stretta-sulle-banche-rischi_f5d8852a-2e3c-46a8-9016-396c884d7c61.html"
+        }
+      ],
+      "title": "Il conto sui mutui",
+      "headline": "La BCE avverte sui possibili effetti delle misure fiscali italiane per le banche",
+      "summary": "In un parere sulla manovra italiana, la Banca centrale europea ha avvertito che l’impatto combinato delle misure fiscali sul settore bancario potrebbe irrigidire le condizioni di credito e incidere sulla fiducia degli investitori.",
+      "news_text": "Il 30 novembre 2026 la Banca centrale europea ha pubblicato un parere sulle misure della manovra italiana riguardanti banche e crediti d’imposta. Reuters e ANSA hanno riferito che, secondo la BCE, l’impatto combinato delle misure potrebbe indurre gli istituti a inasprire le condizioni di finanziamento dell’economia, anche trasferendo parte degli oneri ai mutuatari, e richiede quindi un’attenta valutazione dei rischi.",
+      "question": "La BCE avverte: più tasse alle banche possono restringere il credito?",
+      "answer": "Certo. Il prelievo è sulle banche; il conto, sui mutui.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica",
+        "Banca centrale europea, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "Davanti a uno sportello bancario sobrio, una mano istituzionale effettua simbolicamente un prelievo dalla banca mentre un estratto conto scivola verso la sagoma di una casa con mutuo. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara, non aggressiva, con balloon tradizionali.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Certo. Il prelievo è sulle banche; il conto, sui mutui.",
+        "alternatives": [
+          "Certo. Il prelievo è sulle banche; il conto, sui mutui.",
+          "Sì. Si tassa la banca, poi il credito presenta ricevuta.",
+          "Certo. La tassa è bancaria; la rata è domestica.",
+          "Sì. Il prelievo è straordinario; il mutuo si adegua ordinariamente.",
+          "Certo. Incassa lo Stato, ma il mutuo sa fare i conti."
+        ],
+        "selection_reason": "Il contrasto «prelievo sulle banche / conto sui mutui» riprende direttamente il rischio BCE e chiude in un solo passaggio.",
+        "fact_anchor": "Il 30 novembre 2026 la BCE ha avvertito che le misure fiscali italiane sulle banche potrebbero irrigidire le condizioni del credito e trasferire parte degli oneri ai mutuatari.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-01-prelievo-banche-conto-mutui.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il conto sui mutui",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 30 novembre 2026 la Banca centrale europea ha pubblicato un parere sulle misure della manovra italiana riguardanti banche e crediti d’imposta. Reuters e ANSA hanno riferito che, secondo la BCE, l’impatto combinato delle misure potrebbe indurre gli istituti a inasprire le condizioni di finanziamento dell’economia, anche trasferendo parte degli oneri ai mutuatari, e richiede quindi un’attenta valutazione dei rischi.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-01T09:27:24.754Z",
+      "image_generated_at": "2026-12-01T09:27:24.754Z",
+      "url": "/episodio/2026-12-01-prelievo-banche-conto-mutui/"
+    },
     {
       "date": "2026-11-30",
       "event_date": "2026-11-29",
@@ -4327,6 +4393,72 @@
     }
   ],
   "all": [
+    {
+      "date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "slug": "2026-12-02-centauro-cavalli-cannone",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/business/aerospace-defense/italy-seeks-lawmakers-approval-army-vehicle-purchase-2026-12-01/"
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/italy-seeks-lawmakers-approval-army-vehicle-purchase-2026-12-01/"
+        },
+        {
+          "name": "Camera dei deputati",
+          "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=documenti_seduta"
+        }
+      ],
+      "title": "I cavalli del Centauro",
+      "headline": "Il Governo chiede il parere parlamentare per venti nuove blindo Centauro",
+      "summary": "Il Ministero della Difesa ha trasmesso al Parlamento una richiesta di parere su un programma pluriennale per acquisire venti piattaforme Nuova Blindo Centauro destinate all’Esercito, con supporto logistico integrato decennale.",
+      "news_text": "Il 1° dicembre 2026 Reuters ha riferito che il Governo italiano ha chiesto l’approvazione parlamentare di un programma per acquisire venti ulteriori veicoli blindati destinati all’Esercito. Gli atti della Camera confermano che il Ministro della Difesa ha trasmesso la richiesta di parere sul programma pluriennale SMD 4/2026, relativo a venti piattaforme Nuova Blindo Centauro con supporto logistico integrato per dieci anni.",
+      "question": "Il Governo chiede al Parlamento altre venti blindo Centauro per l’Esercito?",
+      "answer": "Certo. I cavalli costavano meno, ma non avevano il cannone.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica",
+        "Ministero della Difesa, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "In una sobria sala parlamentare, una moderna blindo Centauro è affiancata per contrasto a un cavallo da cavalleria dall’aria perplessa. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara e non aggressiva, con balloon tradizionali.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Certo. I cavalli costavano meno, ma non avevano il cannone.",
+        "alternatives": [
+          "Certo. I cavalli costavano meno, ma non avevano il cannone.",
+          "Sì. Metà cavallo, tutto bilancio.",
+          "Certo. Il cavallo è blindato; il conto, meno.",
+          "Sì. Il Centauro corre, soprattutto sul bilancio.",
+          "Certo. Venti Centauri: la cavalleria ha aggiornato il preventivo."
+        ],
+        "selection_reason": "Il rovesciamento nasce subito dal nome «Centauro»: sostituisce la blindo con il cavallo e chiude sul cannone.",
+        "fact_anchor": "Il Governo ha chiesto il parere parlamentare per acquisire venti piattaforme Nuova Blindo Centauro destinate all’Esercito, con supporto logistico decennale.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-02-centauro-cavalli-cannone.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: I cavalli del Centauro",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 1° dicembre 2026 Reuters ha riferito che il Governo italiano ha chiesto l’approvazione parlamentare di un programma per acquisire venti ulteriori veicoli blindati destinati all’Esercito. Gli atti della Camera confermano che il Ministro della Difesa ha trasmesso la richiesta di parere sul programma pluriennale SMD 4/2026, relativo a venti piattaforme Nuova Blindo Centauro con supporto logistico integrato per dieci anni.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-02T09:23:25.644Z",
+      "image_generated_at": "2026-12-02T09:23:25.644Z",
+      "url": "/episodio/2026-12-02-centauro-cavalli-cannone/"
+    },
     {
       "date": "2026-12-01",
       "event_date": "2026-11-30",
