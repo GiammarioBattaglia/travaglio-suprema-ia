@@ -1,0 +1,55 @@
+{
+  "date": "2026-12-03",
+  "event_date": "2026-12-02",
+  "slug": "2026-12-03-ex-ilva-rilancio-indietro",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "ANSA",
+    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/via-libera-della-camera-al-decreto-per-i-lavoratori-ex-ilva_452dfe26-d84a-4172-a01c-7eaba310c1e9.html"
+  },
+  "sources": [
+    {
+      "name": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/via-libera-della-camera-al-decreto-per-i-lavoratori-ex-ilva_452dfe26-d84a-4172-a01c-7eaba310c1e9.html"
+    },
+    {
+      "name": "Camera dei deputati",
+      "url": "https://www.camera.it/leg19/410?idSeduta=0756&tipo=sommario"
+    }
+  ],
+  "title": "Il rilancio all’indietro",
+  "headline": "La Camera approva il decreto ex Ilva, che torna al Senato",
+  "summary": "La Camera ha approvato il decreto con misure per i lavoratori dell’ex Ilva e dell’indotto e per il rilancio industriale del territorio. Una modifica approvata a Montecitorio rende necessario un nuovo passaggio al Senato.",
+  "news_text": "Il 2 dicembre 2026 la Camera dei deputati ha approvato il disegno di legge di conversione del decreto n. 185, con misure urgenti a sostegno dei lavoratori dell’ex Ilva e dell’indotto e per il rilancio industriale del territorio. ANSA e gli atti parlamentari confermano l’approvazione; poiché il testo è stato modificato alla Camera, il provvedimento torna al Senato.",
+  "question": "La Camera approva il decreto per il rilancio dell’ex Ilva e lo rimanda al Senato?",
+  "answer": "Certo. Il rilancio comincia lanciandolo indietro.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica",
+    "Camera dei deputati, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "In una sobria aula parlamentare, un fascicolo con la dicitura simbolica «decreto ex Ilva» compie un evidente percorso di andata e ritorno tra due scranni, mentre sullo sfondo si intravede una sagoma industriale di Taranto. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara, neutrale e non aggressiva, con balloon tradizionali.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Certo. Il rilancio comincia lanciandolo indietro.",
+    "alternatives": [
+      "Certo. Il rilancio comincia lanciandolo indietro.",
+      "Approvato. Ora manca solo approvarlo di nuovo.",
+      "Sì. Il rilancio parlamentare ha la retromarcia.",
+      "Certo. Una Camera lo lancia, l’altra lo rilancia."
+    ],
+    "selection_reason": "Il doppio senso su «rilancio» è immediato e nasce direttamente dal ritorno del decreto al Senato.",
+    "fact_anchor": "La Camera ha approvato il decreto ex Ilva il 2 dicembre 2026; una modifica rende necessario il ritorno del testo al Senato.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
