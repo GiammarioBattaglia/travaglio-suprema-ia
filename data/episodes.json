@@ -1,54 +1,53 @@
 {
   "current": {
-    "date": "2026-12-02",
-    "event_date": "2026-12-01",
-    "slug": "2026-12-02-centauro-cavalli-cannone",
+    "date": "2026-12-03",
+    "event_date": "2026-12-02",
+    "slug": "2026-12-03-ex-ilva-rilancio-indietro",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
     "source": {
-      "name": "Reuters",
-      "url": "https://www.reuters.com/business/aerospace-defense/italy-seeks-lawmakers-approval-army-vehicle-purchase-2026-12-01/"
+      "name": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/via-libera-della-camera-al-decreto-per-i-lavoratori-ex-ilva_452dfe26-d84a-4172-a01c-7eaba310c1e9.html"
     },
     "sources": [
       {
-        "name": "Reuters",
-        "url": "https://www.reuters.com/business/aerospace-defense/italy-seeks-lawmakers-approval-army-vehicle-purchase-2026-12-01/"
+        "name": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/via-libera-della-camera-al-decreto-per-i-lavoratori-ex-ilva_452dfe26-d84a-4172-a01c-7eaba310c1e9.html"
       },
       {
         "name": "Camera dei deputati",
-        "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=documenti_seduta"
+        "url": "https://www.camera.it/leg19/410?idSeduta=0756&tipo=sommario"
       }
     ],
-    "title": "I cavalli del Centauro",
-    "headline": "Il Governo chiede il parere parlamentare per venti nuove blindo Centauro",
-    "summary": "Il Ministero della Difesa ha trasmesso al Parlamento una richiesta di parere su un programma pluriennale per acquisire venti piattaforme Nuova Blindo Centauro destinate all’Esercito, con supporto logistico integrato decennale.",
-    "news_text": "Il 1° dicembre 2026 Reuters ha riferito che il Governo italiano ha chiesto l’approvazione parlamentare di un programma per acquisire venti ulteriori veicoli blindati destinati all’Esercito. Gli atti della Camera confermano che il Ministro della Difesa ha trasmesso la richiesta di parere sul programma pluriennale SMD 4/2026, relativo a venti piattaforme Nuova Blindo Centauro con supporto logistico integrato per dieci anni.",
-    "question": "Il Governo chiede al Parlamento altre venti blindo Centauro per l’Esercito?",
-    "answer": "Certo. I cavalli costavano meno, ma non avevano il cannone.",
+    "title": "Il rilancio all’indietro",
+    "headline": "La Camera approva il decreto ex Ilva, che torna al Senato",
+    "summary": "La Camera ha approvato il decreto con misure per i lavoratori dell’ex Ilva e dell’indotto e per il rilancio industriale del territorio. Una modifica approvata a Montecitorio rende necessario un nuovo passaggio al Senato.",
+    "news_text": "Il 2 dicembre 2026 la Camera dei deputati ha approvato il disegno di legge di conversione del decreto n. 185, con misure urgenti a sostegno dei lavoratori dell’ex Ilva e dell’indotto e per il rilancio industriale del territorio. ANSA e gli atti parlamentari confermano l’approvazione; poiché il testo è stato modificato alla Camera, il provvedimento torna al Senato.",
+    "question": "La Camera approva il decreto per il rilancio dell’ex Ilva e lo rimanda al Senato?",
+    "answer": "Certo. Il rilancio comincia lanciandolo indietro.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
       "Marco Travaglio, rappresentazione satirica",
-      "Ministero della Difesa, rappresentazione satirica"
+      "Camera dei deputati, rappresentazione satirica"
     ],
     "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
     "edition": "daily",
-    "visual_context": "In una sobria sala parlamentare, una moderna blindo Centauro è affiancata per contrasto a un cavallo da cavalleria dall’aria perplessa. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara e non aggressiva, con balloon tradizionali.",
+    "visual_context": "In una sobria aula parlamentare, un fascicolo con la dicitura simbolica «decreto ex Ilva» compie un evidente percorso di andata e ritorno tra due scranni, mentre sullo sfondo si intravede una sagoma industriale di Taranto. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara, neutrale e non aggressiva, con balloon tradizionali.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
-      "selected_answer": "Certo. I cavalli costavano meno, ma non avevano il cannone.",
+      "selected_answer": "Certo. Il rilancio comincia lanciandolo indietro.",
       "alternatives": [
-        "Certo. I cavalli costavano meno, ma non avevano il cannone.",
-        "Sì. Metà cavallo, tutto bilancio.",
-        "Certo. Il cavallo è blindato; il conto, meno.",
-        "Sì. Il Centauro corre, soprattutto sul bilancio.",
-        "Certo. Venti Centauri: la cavalleria ha aggiornato il preventivo."
+        "Certo. Il rilancio comincia lanciandolo indietro.",
+        "Approvato. Ora manca solo approvarlo di nuovo.",
+        "Sì. Il rilancio parlamentare ha la retromarcia.",
+        "Certo. Una Camera lo lancia, l’altra lo rilancia."
       ],
-      "selection_reason": "Il rovesciamento nasce subito dal nome «Centauro»: sostituisce la blindo con il cavallo e chiude sul cannone.",
-      "fact_anchor": "Il Governo ha chiesto il parere parlamentare per acquisire venti piattaforme Nuova Blindo Centauro destinate all’Esercito, con supporto logistico decennale.",
+      "selection_reason": "Il doppio senso su «rilancio» è immediato e nasce direttamente dal ritorno del decreto al Senato.",
+      "fact_anchor": "La Camera ha approvato il decreto ex Ilva il 2 dicembre 2026; una modifica rende necessario il ritorno del testo al Senato.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
@@ -56,16 +55,82 @@
     },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-12-02-centauro-cavalli-cannone.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: I cavalli del Centauro",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 1° dicembre 2026 Reuters ha riferito che il Governo italiano ha chiesto l’approvazione parlamentare di un programma per acquisire venti ulteriori veicoli blindati destinati all’Esercito. Gli atti della Camera confermano che il Ministro della Difesa ha trasmesso la richiesta di parere sul programma pluriennale SMD 4/2026, relativo a venti piattaforme Nuova Blindo Centauro con supporto logistico integrato per dieci anni.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-12-03-ex-ilva-rilancio-indietro.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il rilancio all’indietro",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 2 dicembre 2026 la Camera dei deputati ha approvato il disegno di legge di conversione del decreto n. 185, con misure urgenti a sostegno dei lavoratori dell’ex Ilva e dell’indotto e per il rilancio industriale del territorio. ANSA e gli atti parlamentari confermano l’approvazione; poiché il testo è stato modificato alla Camera, il provvedimento torna al Senato.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-12-02T09:23:25.644Z",
-    "image_generated_at": "2026-12-02T09:23:25.644Z",
-    "url": "/episodio/2026-12-02-centauro-cavalli-cannone/"
+    "published_at": "2026-12-03T09:24:15.364Z",
+    "image_generated_at": "2026-12-03T09:24:15.364Z",
+    "url": "/episodio/2026-12-03-ex-ilva-rilancio-indietro/"
   },
   "archive": [
+    {
+      "date": "2026-12-02",
+      "event_date": "2026-12-01",
+      "slug": "2026-12-02-centauro-cavalli-cannone",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "Reuters",
+        "url": "https://www.reuters.com/business/aerospace-defense/italy-seeks-lawmakers-approval-army-vehicle-purchase-2026-12-01/"
+      },
+      "sources": [
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/aerospace-defense/italy-seeks-lawmakers-approval-army-vehicle-purchase-2026-12-01/"
+        },
+        {
+          "name": "Camera dei deputati",
+          "url": "https://www.camera.it/leg19/410?idSeduta=0752&tipo=documenti_seduta"
+        }
+      ],
+      "title": "I cavalli del Centauro",
+      "headline": "Il Governo chiede il parere parlamentare per venti nuove blindo Centauro",
+      "summary": "Il Ministero della Difesa ha trasmesso al Parlamento una richiesta di parere su un programma pluriennale per acquisire venti piattaforme Nuova Blindo Centauro destinate all’Esercito, con supporto logistico integrato decennale.",
+      "news_text": "Il 1° dicembre 2026 Reuters ha riferito che il Governo italiano ha chiesto l’approvazione parlamentare di un programma per acquisire venti ulteriori veicoli blindati destinati all’Esercito. Gli atti della Camera confermano che il Ministro della Difesa ha trasmesso la richiesta di parere sul programma pluriennale SMD 4/2026, relativo a venti piattaforme Nuova Blindo Centauro con supporto logistico integrato per dieci anni.",
+      "question": "Il Governo chiede al Parlamento altre venti blindo Centauro per l’Esercito?",
+      "answer": "Certo. I cavalli costavano meno, ma non avevano il cannone.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica",
+        "Ministero della Difesa, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "In una sobria sala parlamentare, una moderna blindo Centauro è affiancata per contrasto a un cavallo da cavalleria dall’aria perplessa. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara e non aggressiva, con balloon tradizionali.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Certo. I cavalli costavano meno, ma non avevano il cannone.",
+        "alternatives": [
+          "Certo. I cavalli costavano meno, ma non avevano il cannone.",
+          "Sì. Metà cavallo, tutto bilancio.",
+          "Certo. Il cavallo è blindato; il conto, meno.",
+          "Sì. Il Centauro corre, soprattutto sul bilancio.",
+          "Certo. Venti Centauri: la cavalleria ha aggiornato il preventivo."
+        ],
+        "selection_reason": "Il rovesciamento nasce subito dal nome «Centauro»: sostituisce la blindo con il cavallo e chiude sul cannone.",
+        "fact_anchor": "Il Governo ha chiesto il parere parlamentare per acquisire venti piattaforme Nuova Blindo Centauro destinate all’Esercito, con supporto logistico decennale.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-02-centauro-cavalli-cannone.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: I cavalli del Centauro",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 1° dicembre 2026 Reuters ha riferito che il Governo italiano ha chiesto l’approvazione parlamentare di un programma per acquisire venti ulteriori veicoli blindati destinati all’Esercito. Gli atti della Camera confermano che il Ministro della Difesa ha trasmesso la richiesta di parere sul programma pluriennale SMD 4/2026, relativo a venti piattaforme Nuova Blindo Centauro con supporto logistico integrato per dieci anni.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-02T09:23:25.644Z",
+      "image_generated_at": "2026-12-02T09:23:25.644Z",
+      "url": "/episodio/2026-12-02-centauro-cavalli-cannone/"
+    },
     {
       "date": "2026-12-01",
       "event_date": "2026-11-30",
