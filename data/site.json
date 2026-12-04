@@ -1,53 +1,54 @@
 {
   "current": {
-    "date": "2026-12-03",
-    "event_date": "2026-12-02",
-    "slug": "2026-12-03-ex-ilva-rilancio-indietro",
+    "date": "2026-12-04",
+    "event_date": "2026-12-03",
+    "slug": "2026-12-04-codice-tributario-labirinto-indice",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
     "source": {
-      "name": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/via-libera-della-camera-al-decreto-per-i-lavoratori-ex-ilva_452dfe26-d84a-4172-a01c-7eaba310c1e9.html"
+      "name": "Presidenza del Consiglio dei ministri",
+      "url": "https://www.governo.it/"
     },
     "sources": [
       {
-        "name": "ANSA",
-        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/via-libera-della-camera-al-decreto-per-i-lavoratori-ex-ilva_452dfe26-d84a-4172-a01c-7eaba310c1e9.html"
+        "name": "Presidenza del Consiglio dei ministri",
+        "url": "https://www.governo.it/"
       },
       {
-        "name": "Camera dei deputati",
-        "url": "https://www.camera.it/leg19/410?idSeduta=0756&tipo=sommario"
+        "name": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/03/ansail-fisco-si-riorganizza-tutte-le-norme-nel-codice-tributario_e0fcd2de-b8b1-4e87-8b3b-a63f00ff9c34.html"
       }
     ],
-    "title": "Il rilancio all’indietro",
-    "headline": "La Camera approva il decreto ex Ilva, che torna al Senato",
-    "summary": "La Camera ha approvato il decreto con misure per i lavoratori dell’ex Ilva e dell’indotto e per il rilancio industriale del territorio. Una modifica approvata a Montecitorio rende necessario un nuovo passaggio al Senato.",
-    "news_text": "Il 2 dicembre 2026 la Camera dei deputati ha approvato il disegno di legge di conversione del decreto n. 185, con misure urgenti a sostegno dei lavoratori dell’ex Ilva e dell’indotto e per il rilancio industriale del territorio. ANSA e gli atti parlamentari confermano l’approvazione; poiché il testo è stato modificato alla Camera, il provvedimento torna al Senato.",
-    "question": "La Camera approva il decreto per il rilancio dell’ex Ilva e lo rimanda al Senato?",
-    "answer": "Certo. Il rilancio comincia lanciandolo indietro.",
+    "title": "Il labirinto con l’indice",
+    "headline": "Il Consiglio dei ministri approva in via preliminare il Codice tributario",
+    "summary": "Il Consiglio dei ministri ha approvato in esame preliminare lo schema del Codice tributario, destinato a riunire e coordinare in un unico quadro le norme comuni ai tributi.",
+    "news_text": "Il 3 dicembre 2026 il Consiglio dei ministri ha approvato in esame preliminare lo schema di decreto legislativo che adotta il Codice tributario, in attuazione della delega fiscale del 2023. Il comunicato di Palazzo Chigi e ANSA confermano che il progetto riordina in un unico quadro le regole comuni del rapporto tributario; ANSA riferisce che il testo supera i mille articoli ed è articolato in venti libri. Lo schema proseguirà ora l’iter istituzionale verso l’approvazione definitiva.",
+    "question": "Il governo semplifica il fisco con un Codice tributario di oltre mille articoli?",
+    "answer": "Certo. Il labirinto fiscale adesso ha l’indice.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
       "Marco Travaglio, rappresentazione satirica",
-      "Camera dei deputati, rappresentazione satirica"
+      "Governo italiano, rappresentazione satirica"
     ],
     "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
     "edition": "daily",
-    "visual_context": "In una sobria aula parlamentare, un fascicolo con la dicitura simbolica «decreto ex Ilva» compie un evidente percorso di andata e ritorno tra due scranni, mentre sullo sfondo si intravede una sagoma industriale di Taranto. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara, neutrale e non aggressiva, con balloon tradizionali.",
+    "visual_context": "In un sobrio ufficio istituzionale, un enorme volume intitolato simbolicamente «Codice tributario» apre la porta di un labirinto di faldoni fiscali, ora dotato di un grande indice alfabetico. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara, neutrale e non aggressiva, con balloon tradizionali.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
-      "selected_answer": "Certo. Il rilancio comincia lanciandolo indietro.",
+      "selected_answer": "Certo. Il labirinto fiscale adesso ha l’indice.",
       "alternatives": [
-        "Certo. Il rilancio comincia lanciandolo indietro.",
-        "Approvato. Ora manca solo approvarlo di nuovo.",
-        "Sì. Il rilancio parlamentare ha la retromarcia.",
-        "Certo. Una Camera lo lancia, l’altra lo rilancia."
+        "Certo. Il labirinto fiscale adesso ha l’indice.",
+        "Sì. Per trovare la semplicità, basta leggere mille articoli.",
+        "Certo. La semplicità fiscale, finalmente in venti libri.",
+        "Sì. Hanno accorciato il fisco: ora è largo venti volumi.",
+        "Certo. Il fisco è più semplice: il manuale è soltanto millenario."
       ],
-      "selection_reason": "Il doppio senso su «rilancio» è immediato e nasce direttamente dal ritorno del decreto al Senato.",
-      "fact_anchor": "La Camera ha approvato il decreto ex Ilva il 2 dicembre 2026; una modifica rende necessario il ritorno del testo al Senato.",
+      "selection_reason": "Il rovesciamento è immediato: il Codice promette ordine, ma la sua mole resta un labirinto; l’indice chiude la battuta in un solo passaggio.",
+      "fact_anchor": "Il 3 dicembre 2026 il Consiglio dei ministri ha approvato in esame preliminare un Codice tributario di oltre mille articoli, articolato in venti libri, per riordinare e semplificare le norme fiscali.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
@@ -55,16 +56,81 @@
     },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-12-03-ex-ilva-rilancio-indietro.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il rilancio all’indietro",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 2 dicembre 2026 la Camera dei deputati ha approvato il disegno di legge di conversione del decreto n. 185, con misure urgenti a sostegno dei lavoratori dell’ex Ilva e dell’indotto e per il rilancio industriale del territorio. ANSA e gli atti parlamentari confermano l’approvazione; poiché il testo è stato modificato alla Camera, il provvedimento torna al Senato.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-12-04-codice-tributario-labirinto-indice.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il labirinto con l’indice",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 3 dicembre 2026 il Consiglio dei ministri ha approvato in esame preliminare lo schema di decreto legislativo che adotta il Codice tributario, in attuazione della delega fiscale del 2023. Il comunicato di Palazzo Chigi e ANSA confermano che il progetto riordina in un unico quadro le regole comuni del rapporto tributario; ANSA riferisce che il testo supera i mille articoli ed è articolato in venti libri. Lo schema proseguirà ora l’iter istituzionale verso l’approvazione definitiva.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-12-03T09:24:15.364Z",
-    "image_generated_at": "2026-12-03T09:24:15.364Z",
-    "url": "/episodio/2026-12-03-ex-ilva-rilancio-indietro/"
+    "published_at": "2026-12-04T09:23:13.292Z",
+    "image_generated_at": "2026-12-04T09:23:13.292Z",
+    "url": "/episodio/2026-12-04-codice-tributario-labirinto-indice/"
   },
   "archive": [
+    {
+      "date": "2026-12-03",
+      "event_date": "2026-12-02",
+      "slug": "2026-12-03-ex-ilva-rilancio-indietro",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/via-libera-della-camera-al-decreto-per-i-lavoratori-ex-ilva_452dfe26-d84a-4172-a01c-7eaba310c1e9.html"
+      },
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/02/via-libera-della-camera-al-decreto-per-i-lavoratori-ex-ilva_452dfe26-d84a-4172-a01c-7eaba310c1e9.html"
+        },
+        {
+          "name": "Camera dei deputati",
+          "url": "https://www.camera.it/leg19/410?idSeduta=0756&tipo=sommario"
+        }
+      ],
+      "title": "Il rilancio all’indietro",
+      "headline": "La Camera approva il decreto ex Ilva, che torna al Senato",
+      "summary": "La Camera ha approvato il decreto con misure per i lavoratori dell’ex Ilva e dell’indotto e per il rilancio industriale del territorio. Una modifica approvata a Montecitorio rende necessario un nuovo passaggio al Senato.",
+      "news_text": "Il 2 dicembre 2026 la Camera dei deputati ha approvato il disegno di legge di conversione del decreto n. 185, con misure urgenti a sostegno dei lavoratori dell’ex Ilva e dell’indotto e per il rilancio industriale del territorio. ANSA e gli atti parlamentari confermano l’approvazione; poiché il testo è stato modificato alla Camera, il provvedimento torna al Senato.",
+      "question": "La Camera approva il decreto per il rilancio dell’ex Ilva e lo rimanda al Senato?",
+      "answer": "Certo. Il rilancio comincia lanciandolo indietro.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica",
+        "Camera dei deputati, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "In una sobria aula parlamentare, un fascicolo con la dicitura simbolica «decreto ex Ilva» compie un evidente percorso di andata e ritorno tra due scranni, mentre sullo sfondo si intravede una sagoma industriale di Taranto. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara, neutrale e non aggressiva, con balloon tradizionali.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Certo. Il rilancio comincia lanciandolo indietro.",
+        "alternatives": [
+          "Certo. Il rilancio comincia lanciandolo indietro.",
+          "Approvato. Ora manca solo approvarlo di nuovo.",
+          "Sì. Il rilancio parlamentare ha la retromarcia.",
+          "Certo. Una Camera lo lancia, l’altra lo rilancia."
+        ],
+        "selection_reason": "Il doppio senso su «rilancio» è immediato e nasce direttamente dal ritorno del decreto al Senato.",
+        "fact_anchor": "La Camera ha approvato il decreto ex Ilva il 2 dicembre 2026; una modifica rende necessario il ritorno del testo al Senato.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-03-ex-ilva-rilancio-indietro.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il rilancio all’indietro",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 2 dicembre 2026 la Camera dei deputati ha approvato il disegno di legge di conversione del decreto n. 185, con misure urgenti a sostegno dei lavoratori dell’ex Ilva e dell’indotto e per il rilancio industriale del territorio. ANSA e gli atti parlamentari confermano l’approvazione; poiché il testo è stato modificato alla Camera, il provvedimento torna al Senato.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-03T09:24:15.364Z",
+      "image_generated_at": "2026-12-03T09:24:15.364Z",
+      "url": "/episodio/2026-12-03-ex-ilva-rilancio-indietro/"
+    },
     {
       "date": "2026-12-02",
       "event_date": "2026-12-01",
@@ -4458,6 +4524,72 @@
     }
   ],
   "all": [
+    {
+      "date": "2026-12-04",
+      "event_date": "2026-12-03",
+      "slug": "2026-12-04-codice-tributario-labirinto-indice",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "Presidenza del Consiglio dei ministri",
+        "url": "https://www.governo.it/"
+      },
+      "sources": [
+        {
+          "name": "Presidenza del Consiglio dei ministri",
+          "url": "https://www.governo.it/"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/03/ansail-fisco-si-riorganizza-tutte-le-norme-nel-codice-tributario_e0fcd2de-b8b1-4e87-8b3b-a63f00ff9c34.html"
+        }
+      ],
+      "title": "Il labirinto con l’indice",
+      "headline": "Il Consiglio dei ministri approva in via preliminare il Codice tributario",
+      "summary": "Il Consiglio dei ministri ha approvato in esame preliminare lo schema del Codice tributario, destinato a riunire e coordinare in un unico quadro le norme comuni ai tributi.",
+      "news_text": "Il 3 dicembre 2026 il Consiglio dei ministri ha approvato in esame preliminare lo schema di decreto legislativo che adotta il Codice tributario, in attuazione della delega fiscale del 2023. Il comunicato di Palazzo Chigi e ANSA confermano che il progetto riordina in un unico quadro le regole comuni del rapporto tributario; ANSA riferisce che il testo supera i mille articoli ed è articolato in venti libri. Lo schema proseguirà ora l’iter istituzionale verso l’approvazione definitiva.",
+      "question": "Il governo semplifica il fisco con un Codice tributario di oltre mille articoli?",
+      "answer": "Certo. Il labirinto fiscale adesso ha l’indice.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica",
+        "Governo italiano, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "In un sobrio ufficio istituzionale, un enorme volume intitolato simbolicamente «Codice tributario» apre la porta di un labirinto di faldoni fiscali, ora dotato di un grande indice alfabetico. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara, neutrale e non aggressiva, con balloon tradizionali.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Certo. Il labirinto fiscale adesso ha l’indice.",
+        "alternatives": [
+          "Certo. Il labirinto fiscale adesso ha l’indice.",
+          "Sì. Per trovare la semplicità, basta leggere mille articoli.",
+          "Certo. La semplicità fiscale, finalmente in venti libri.",
+          "Sì. Hanno accorciato il fisco: ora è largo venti volumi.",
+          "Certo. Il fisco è più semplice: il manuale è soltanto millenario."
+        ],
+        "selection_reason": "Il rovesciamento è immediato: il Codice promette ordine, ma la sua mole resta un labirinto; l’indice chiude la battuta in un solo passaggio.",
+        "fact_anchor": "Il 3 dicembre 2026 il Consiglio dei ministri ha approvato in esame preliminare un Codice tributario di oltre mille articoli, articolato in venti libri, per riordinare e semplificare le norme fiscali.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-04-codice-tributario-labirinto-indice.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il labirinto con l’indice",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 3 dicembre 2026 il Consiglio dei ministri ha approvato in esame preliminare lo schema di decreto legislativo che adotta il Codice tributario, in attuazione della delega fiscale del 2023. Il comunicato di Palazzo Chigi e ANSA confermano che il progetto riordina in un unico quadro le regole comuni del rapporto tributario; ANSA riferisce che il testo supera i mille articoli ed è articolato in venti libri. Lo schema proseguirà ora l’iter istituzionale verso l’approvazione definitiva.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-04T09:23:13.292Z",
+      "image_generated_at": "2026-12-04T09:23:13.292Z",
+      "url": "/episodio/2026-12-04-codice-tributario-labirinto-indice/"
+    },
     {
       "date": "2026-12-03",
       "event_date": "2026-12-02",
