@@ -1,0 +1,56 @@
+{
+  "date": "2026-12-04",
+  "event_date": "2026-12-03",
+  "slug": "2026-12-04-codice-tributario-labirinto-indice",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "Presidenza del Consiglio dei ministri",
+    "url": "https://www.governo.it/"
+  },
+  "sources": [
+    {
+      "name": "Presidenza del Consiglio dei ministri",
+      "url": "https://www.governo.it/"
+    },
+    {
+      "name": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/pmi/2026/12/03/ansail-fisco-si-riorganizza-tutte-le-norme-nel-codice-tributario_e0fcd2de-b8b1-4e87-8b3b-a63f00ff9c34.html"
+    }
+  ],
+  "title": "Il labirinto con l’indice",
+  "headline": "Il Consiglio dei ministri approva in via preliminare il Codice tributario",
+  "summary": "Il Consiglio dei ministri ha approvato in esame preliminare lo schema del Codice tributario, destinato a riunire e coordinare in un unico quadro le norme comuni ai tributi.",
+  "news_text": "Il 3 dicembre 2026 il Consiglio dei ministri ha approvato in esame preliminare lo schema di decreto legislativo che adotta il Codice tributario, in attuazione della delega fiscale del 2023. Il comunicato di Palazzo Chigi e ANSA confermano che il progetto riordina in un unico quadro le regole comuni del rapporto tributario; ANSA riferisce che il testo supera i mille articoli ed è articolato in venti libri. Lo schema proseguirà ora l’iter istituzionale verso l’approvazione definitiva.",
+  "question": "Il governo semplifica il fisco con un Codice tributario di oltre mille articoli?",
+  "answer": "Certo. Il labirinto fiscale adesso ha l’indice.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica",
+    "Governo italiano, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "In un sobrio ufficio istituzionale, un enorme volume intitolato simbolicamente «Codice tributario» apre la porta di un labirinto di faldoni fiscali, ora dotato di un grande indice alfabetico. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara, neutrale e non aggressiva, con balloon tradizionali.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Certo. Il labirinto fiscale adesso ha l’indice.",
+    "alternatives": [
+      "Certo. Il labirinto fiscale adesso ha l’indice.",
+      "Sì. Per trovare la semplicità, basta leggere mille articoli.",
+      "Certo. La semplicità fiscale, finalmente in venti libri.",
+      "Sì. Hanno accorciato il fisco: ora è largo venti volumi.",
+      "Certo. Il fisco è più semplice: il manuale è soltanto millenario."
+    ],
+    "selection_reason": "Il rovesciamento è immediato: il Codice promette ordine, ma la sua mole resta un labirinto; l’indice chiude la battuta in un solo passaggio.",
+    "fact_anchor": "Il 3 dicembre 2026 il Consiglio dei ministri ha approvato in esame preliminare un Codice tributario di oltre mille articoli, articolato in venti libri, per riordinare e semplificare le norme fiscali.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
