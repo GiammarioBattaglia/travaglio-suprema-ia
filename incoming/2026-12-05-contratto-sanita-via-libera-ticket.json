@@ -1,6 +1,6 @@
 {
   "date": "2026-12-05",
-  "event_date": "2026-12-03",
+  "event_date": "2026-12-04",
   "slug": "2026-12-05-contratto-sanita-via-libera-ticket",
   "autonomous": true,
   "editorial_pass": true,
@@ -26,8 +26,8 @@
   ],
   "title": "Il via libera col ticket",
   "headline": "Il Governo dà il via libera condizionato al contratto Sanità 2025-2027",
-  "summary": "Il Consiglio dei ministri ha espresso parere favorevole sull’ipotesi di contratto del comparto Sanità 2025-2027, subordinando la firma definitiva al recepimento di indicazioni del Ministero dell’Economia.",
-  "news_text": "Il Consiglio dei ministri del 3 dicembre 2026 ha autorizzato il Ministro per la pubblica amministrazione a esprimere parere favorevole sull’ipotesi di contratto collettivo del comparto Sanità 2025-2027. Il via libera è condizionato al recepimento, nella sottoscrizione definitiva, delle indicazioni del Ministero dell’Economia su fondi, progressioni, indennità, premialità e condizioni di lavoro. ANSA, Palazzo Chigi e Sky TG24 riferiscono che il contratto riguarda oltre 590 mila dipendenti.",
+  "summary": "Il 4 dicembre la presidente del Consiglio ha rilanciato il via libera governativo all’ipotesi di contratto del comparto Sanità 2025-2027, condizionato al recepimento di indicazioni del Ministero dell’Economia.",
+  "news_text": "Il 4 dicembre 2026 la presidente del Consiglio ha comunicato il via libera governativo all’ipotesi di contratto collettivo del comparto Sanità 2025-2027, deliberato dal Consiglio dei ministri il giorno precedente. Il parere favorevole è condizionato al recepimento, nella sottoscrizione definitiva, delle indicazioni del Ministero dell’Economia su fondi, progressioni, indennità, premialità e condizioni di lavoro. ANSA, Palazzo Chigi e Sky TG24 riferiscono che il contratto riguarda oltre 590 mila dipendenti.",
   "question": "Il governo dà il via libera al contratto della sanità, ma con condizioni?",
   "answer": "Certo. Anche il via libera ha il ticket.",
   "characters": [
@@ -50,7 +50,7 @@
       "Sì. L’accordo è stato dimesso con prescrizioni."
     ],
     "selection_reason": "Il doppio senso sul ticket nasce direttamente dal via libera condizionato al contratto sanitario ed è comprensibile senza altro contesto.",
-    "fact_anchor": "Il Governo ha espresso parere favorevole condizionato sull’ipotesi di contratto del comparto Sanità 2025-2027.",
+    "fact_anchor": "Il 4 dicembre 2026 la presidente del Consiglio ha comunicato il via libera governativo condizionato all’ipotesi di contratto del comparto Sanità 2025-2027.",
     "self_contained_question": true,
     "inference_steps": 1,
     "needs_explanation": false,
