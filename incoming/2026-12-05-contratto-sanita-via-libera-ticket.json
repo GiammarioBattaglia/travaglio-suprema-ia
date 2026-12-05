@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-05",
+  "event_date": "2026-12-03",
+  "slug": "2026-12-05-contratto-sanita-via-libera-ticket",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "ANSA",
+    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/04/meloni-da-cdm-altro-passo-avanti-per-chi-lavora-nella-sanita._90a61fe8-1f84-4e4d-8abf-1cfc579549fe.html"
+  },
+  "sources": [
+    {
+      "name": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/04/meloni-da-cdm-altro-passo-avanti-per-chi-lavora-nella-sanita._90a61fe8-1f84-4e4d-8abf-1cfc579549fe.html"
+    },
+    {
+      "name": "Presidenza del Consiglio dei ministri",
+      "url": "https://www.governo.it/"
+    },
+    {
+      "name": "Sky TG24",
+      "url": "https://tg24.sky.it/economia/2026/12/05/rinnovo-contratto-sanita-aumenti"
+    }
+  ],
+  "title": "Il via libera col ticket",
+  "headline": "Il Governo dà il via libera condizionato al contratto Sanità 2025-2027",
+  "summary": "Il Consiglio dei ministri ha espresso parere favorevole sull’ipotesi di contratto del comparto Sanità 2025-2027, subordinando la firma definitiva al recepimento di indicazioni del Ministero dell’Economia.",
+  "news_text": "Il Consiglio dei ministri del 3 dicembre 2026 ha autorizzato il Ministro per la pubblica amministrazione a esprimere parere favorevole sull’ipotesi di contratto collettivo del comparto Sanità 2025-2027. Il via libera è condizionato al recepimento, nella sottoscrizione definitiva, delle indicazioni del Ministero dell’Economia su fondi, progressioni, indennità, premialità e condizioni di lavoro. ANSA, Palazzo Chigi e Sky TG24 riferiscono che il contratto riguarda oltre 590 mila dipendenti.",
+  "question": "Il governo dà il via libera al contratto della sanità, ma con condizioni?",
+  "answer": "Certo. Anche il via libera ha il ticket.",
+  "characters": [
+    "Marco Travaglio, rappresentazione satirica",
+    "Suprema IA",
+    "Governo italiano, rappresentazione satirica",
+    "Personale sanitario, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "In una sala istituzionale che richiama anche l’accettazione di un ospedale, un grande documento simbolico intitolato «Contratto Sanità» passa sotto un semaforo verde, ma accanto compare un piccolo distributore di ticket numerati. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara, neutrale, non aggressiva e con balloon tradizionali.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Certo. Anche il via libera ha il ticket.",
+    "alternatives": [
+      "Certo. Anche il via libera ha il ticket.",
+      "Sì. Il contratto è sano, ma resta in osservazione.",
+      "Certo. La firma è ancora in sala d’attesa.",
+      "Sì. L’accordo è stato dimesso con prescrizioni."
+    ],
+    "selection_reason": "Il doppio senso sul ticket nasce direttamente dal via libera condizionato al contratto sanitario ed è comprensibile senza altro contesto.",
+    "fact_anchor": "Il Governo ha espresso parere favorevole condizionato sull’ipotesi di contratto del comparto Sanità 2025-2027.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
