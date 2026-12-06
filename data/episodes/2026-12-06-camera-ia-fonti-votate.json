@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-06",
+  "event_date": "2026-12-05",
+  "slug": "2026-12-06-camera-ia-fonti-votate",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "ANSA",
+    "url": "https://videoembed.ansa.it/sito/notizie/politica/2026/12/05/rischi-cyber-e-allucinazioni-il-manuale-ia-per-i-deputati_a7b75518-ac39-44a6-af59-9cad24c5ae8e.html"
+  },
+  "sources": [
+    {
+      "name": "ANSA",
+      "url": "https://videoembed.ansa.it/sito/notizie/politica/2026/12/05/rischi-cyber-e-allucinazioni-il-manuale-ia-per-i-deputati_a7b75518-ac39-44a6-af59-9cad24c5ae8e.html"
+    },
+    {
+      "name": "Camera dei deputati",
+      "url": "https://www.camera.it/application/xmanager/projects/leg19/attachments/uploadpdf_comitato_vigilanza/pdfs/000/000/003/Linee_guida_per_deputati_utilizzo_AI.pdf"
+    },
+    {
+      "name": "Adnkronos",
+      "url": "https://www.adnkronos.com/politica/ia-linee-guida-vademecum-camera-deputati_3Yuv41JoWB9LplMNprRF93"
+    }
+  ],
+  "title": "Le fonti al voto",
+  "headline": "La Camera pubblica le linee guida sull’uso dell’IA per deputati e collaboratori",
+  "summary": "Le linee guida della Camera raccomandano controllo umano, tutela dei dati, verifica delle fonti, trasparenza e strumenti adeguati nell’uso parlamentare dell’intelligenza artificiale.",
+  "news_text": "Il 5 dicembre 2026 ANSA e Adnkronos hanno riferito sulle linee guida della Camera dei deputati per l’uso dell’intelligenza artificiale nel lavoro parlamentare. Il documento ufficiale indica cinque regole fondamentali: mantenere il controllo umano, proteggere le informazioni condivise, verificare le fonti, essere trasparenti e usare strumenti adeguati. Avverte inoltre che i sistemi generativi possono produrre dati, citazioni e precedenti giurisprudenziali inventati o inesatti.",
+  "question": "La Camera avverte i deputati: l’IA può inventare fatti e fonti?",
+  "answer": "Sì. Le fonti vanno verificate, non votate.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica",
+    "Camera dei deputati, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "In una sobria aula parlamentare, una pila di schede-fonte passa davanti a una lente di verifica mentre, poco più in là, pulsanti da votazione cercano ironicamente di attirarla verso gli scranni. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara, neutrale e non aggressiva, con balloon tradizionali.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Sì. Le fonti vanno verificate, non votate.",
+    "alternatives": [
+      "Sì. Le fonti vanno verificate, non votate.",
+      "Sì. Ma almeno l’IA le chiama allucinazioni.",
+      "Certo. Il problema è quando ottengono la fiducia.",
+      "Sì. In Aula rischiano di sembrare precedenti."
+    ],
+    "selection_reason": "Il rovesciamento tra verifica delle fonti e voto parlamentare nasce direttamente dalla domanda, richiede un solo passaggio ed è il più immediato.",
+    "fact_anchor": "Il 5 dicembre 2026 ANSA e Adnkronos hanno illustrato le linee guida della Camera, che chiedono ai deputati di verificare le fonti e segnalano il rischio di contenuti inventati dall’IA.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  },
+  "published": true,
+  "status": "published",
+  "image": "/assets/episodes/2026-12-06-camera-ia-fonti-votate.jpg",
+  "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Le fonti al voto",
+  "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 5 dicembre 2026 ANSA e Adnkronos hanno riferito sulle linee guida della Camera dei deputati per l’uso dell’intelligenza artificiale nel lavoro parlamentare. Il documento ufficiale indica cinque regole fondamentali: mantenere il controllo umano, proteggere le informazioni condivise, verificare le fonti, essere trasparenti e usare strumenti adeguati. Avverte inoltre che i sistemi generativi possono produrre dati, citazioni e precedenti giurisprudenziali inventati o inesatti.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+  "image_status": "generated_jpeg",
+  "image_fallback": false,
+  "published_at": "2026-12-06T09:23:15.078Z",
+  "image_generated_at": "2026-12-06T09:23:15.078Z"
+}
