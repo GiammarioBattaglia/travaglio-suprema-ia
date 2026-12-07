@@ -1,0 +1,65 @@
+{
+  "date": "2026-12-07",
+  "event_date": "2026-12-06",
+  "slug": "2026-12-07-bollette-stanzia-annuncio",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "ANSA",
+    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/il-caro-energia-affolla-lagenda-di-governo-tra-dl-bollette-bis-e-nuovo-intervento_16b1acfb-da7a-4d40-82f7-7776409ac731.html"
+  },
+  "sources": [
+    {
+      "name": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/06/il-caro-energia-affolla-lagenda-di-governo-tra-dl-bollette-bis-e-nuovo-intervento_16b1acfb-da7a-4d40-82f7-7776409ac731.html"
+    },
+    {
+      "name": "Quotidiano Nazionale",
+      "url": "https://www.quotidiano.net/politica/servono-oltre-3-miliardi-in-piu-per-finanziare-sanita-e-bollette-jncbi880"
+    }
+  ],
+  "title": "Lo stanziamento dell’annuncio",
+  "headline": "Il Governo prepara un intervento da circa 2,5 miliardi contro il caro-bollette",
+  "summary": "Il nuovo intervento annunciato per alleggerire le bollette elettriche delle famiglie vale circa 2,5 miliardi; coperture, beneficiari e dettagli operativi restano da definire.",
+  "news_text": "Il 6 dicembre 2026 ANSA ha riferito che il Governo sta lavorando a un nuovo intervento da circa 2,5 miliardi di euro contro il caro-bollette per le famiglie, da predisporre nelle prossime settimane. Il 7 dicembre Quotidiano Nazionale ha confermato la cifra e precisato che restano ancora da stabilire la provenienza delle risorse e la platea dei beneficiari. Il fatto documentato è dunque l’annuncio di un intervento in preparazione, non l’approvazione di un decreto già definito.",
+  "question": "Il governo annuncia 2,5 miliardi contro il caro-bollette, ma cerca ancora la copertura?",
+  "answer": "Certo. Prima si stanzia l’annuncio, poi la copertura.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica",
+    "Governo italiano, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "In un sobrio ufficio istituzionale, una grande busta a forma di bolletta è già illuminata dai riflettori, mentre accanto un salvadanaio aperto e un metro da sarto cercano ancora una copertura abbastanza grande. La rappresentazione satirica di Marco Travaglio pone la domanda e la Suprema IA risponde. Scena editoriale chiara, neutrale e non aggressiva, con balloon tradizionali.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Certo. Prima si stanzia l’annuncio, poi la copertura.",
+    "alternatives": [
+      "Certo. Prima si stanzia l’annuncio, poi la copertura.",
+      "Sì. I soldi arriveranno appena smettono di essere parole.",
+      "Certo. La copertura, intanto, resta scoperta.",
+      "Sì. La bolletta è pronta; il decreto si sta ancora caricando.",
+      "Certo. I 2,5 miliardi hanno già acceso il contatore."
+    ],
+    "selection_reason": "Il verbo «stanzia» trasforma subito l’annuncio in una voce di bilancio e chiude sul contrasto concreto con la copertura ancora da trovare.",
+    "fact_anchor": "Tra il 6 e il 7 dicembre 2026 ANSA e Quotidiano Nazionale hanno riferito del nuovo intervento da circa 2,5 miliardi contro il caro-bollette, precisando che coperture e beneficiari restano da definire.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  },
+  "published": true,
+  "status": "published",
+  "image": "/assets/episodes/2026-12-07-bollette-stanzia-annuncio.jpg",
+  "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Lo stanziamento dell’annuncio",
+  "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 6 dicembre 2026 ANSA ha riferito che il Governo sta lavorando a un nuovo intervento da circa 2,5 miliardi di euro contro il caro-bollette per le famiglie, da predisporre nelle prossime settimane. Il 7 dicembre Quotidiano Nazionale ha confermato la cifra e precisato che restano ancora da stabilire la provenienza delle risorse e la platea dei beneficiari. Il fatto documentato è dunque l’annuncio di un intervento in preparazione, non l’approvazione di un decreto già definito.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+  "image_status": "generated_jpeg",
+  "image_fallback": false,
+  "published_at": "2026-12-07T09:30:22.376Z",
+  "image_generated_at": "2026-12-07T09:30:22.376Z"
+}
