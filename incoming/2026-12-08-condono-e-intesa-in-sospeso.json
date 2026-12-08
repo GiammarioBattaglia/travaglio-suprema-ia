@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-08",
+  "event_date": "2026-12-07",
+  "slug": "2026-12-08-condono-e-intesa-in-sospeso",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "Camera dei deputati — proposta emendativa 4.07",
+    "url": "https://documenti.camera.it/apps/emendamenti/ostr/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&dataSeduta=20261123&idPropostaEmendativa=4.07.&position=20261123&sedeEsame=referente&tipoSeduta=1&urnTestoRiferimento=urn%3Aleg%3A19%3A3174%3Abis%3Anull%3Acom%3A05%3Areferente"
+  },
+  "sources": [
+    {
+      "name": "Camera dei deputati — proposta emendativa 4.07",
+      "url": "https://documenti.camera.it/apps/emendamenti/ostr/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&dataSeduta=20261123&idPropostaEmendativa=4.07.&position=20261123&sedeEsame=referente&tipoSeduta=1&urnTestoRiferimento=urn%3Aleg%3A19%3A3174%3Abis%3Anull%3Acom%3A05%3Areferente"
+    },
+    {
+      "name": "ANSA — Tensione nella maggioranza, si cerca l’intesa sul condono",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/07/tensione-nella-maggioranza-si-cerca-lintesa-sul-condono_ccfeaab6-6029-4d85-af9f-f34640d9bd6e.html"
+    },
+    {
+      "name": "la Repubblica — Manovra, la maggioranza si spacca sul condono",
+      "url": "https://www.repubblica.it/economia/2026/12/07/news/manovra_la_maggioranza_si_spacca_sul_condono_fdi_respinge_l_ultima_bozza_di_salvini-425778500/amp/"
+    },
+    {
+      "name": "Sky TG24 — Manovra al voto da mercoledì, scontro sul condono",
+      "url": "https://tg24.sky.it/economia/2026/12/07/manovra-2027-voto-condono-sanita-caro-bollette"
+    }
+  ],
+  "title": "Il disaccordo da sanare",
+  "headline": "Sul condono edilizio, la maggioranza cerca ancora un’intesa",
+  "summary": "Il 7 dicembre ANSA ha riferito che mancava ancora l’intesa finale della maggioranza sulla bozza di condono edilizio. Repubblica e Sky TG24 hanno riportato le divergenze sul testo. La Camera documenta una proposta emendativa di sanatoria.",
+  "news_text": "Il 7 dicembre 2026 ANSA ha riferito che la maggioranza stava ancora cercando l’intesa finale su una bozza di condono edilizio; Nello Musumeci ha segnalato criticità nella proposta. La Repubblica ha riportato le contestazioni di Fratelli d’Italia all’ultima bozza e Sky TG24 ha confermato divergenze nella maggioranza. Una proposta parlamentare di sanatoria edilizia è documentata negli atti della Camera.",
+  "question": "La maggioranza cerca ancora l’intesa sul condono edilizio: che cosa condona per prima?",
+  "answer": "Il disaccordo: è l’unico abuso senza condono.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio (rappresentazione satirica, non citazione del vero Marco Travaglio)"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità.",
+  "edition": "daily",
+  "visual_context": "Travaglio mostra una bozza di condono; la Suprema IA indica il disaccordo tra le righe, come l’unica cosa rimasta senza sanatoria.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1,
+    "alternatives": [
+      "Il disaccordo: è l’unico abuso senza condono.",
+      "Per sanare le case, prima va regolarizzato il dissenso.",
+      "La pratica dell’intesa è ferma: manca il timbro del consenso.",
+      "Ho cercato l’intesa nella bozza: l’IA l’ha trovata solo come parola.",
+      "Mettiamo il disaccordo in un fascicolo: almeno una pratica si chiude."
+    ],
+    "selected_answer": "Il disaccordo: è l’unico abuso senza condono.",
+    "selection_reason": "Gioca sul doppio significato di abuso e condono, si capisce leggendo domanda e risposta e non richiede spiegazioni.",
+    "fact_anchor": "Il 7 dicembre 2026 ANSA ha riferito che mancava ancora l’intesa finale della maggioranza sulla bozza di condono edilizio; la notizia è stata riportata anche da la Repubblica e Sky TG24."
+  }
+}
