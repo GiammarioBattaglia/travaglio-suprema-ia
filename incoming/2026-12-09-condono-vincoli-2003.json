@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-09",
+  "event_date": "2026-12-08",
+  "slug": "2026-12-09-condono-vincoli-2003",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "Camera dei deputati — proposta emendativa 125.029",
+    "url": "https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&dataSeduta=20261123&idPropostaEmendativa=125.029.&position=20261123&sedeEsame=referente&tipoSeduta=1&urnTestoRiferimento=urn%3Aleg%3A19%3A3174%3Abis%3Anull%3Acom%3A05%3Areferente"
+  },
+  "sources": [
+    {
+      "name": "Camera dei deputati — proposta emendativa 125.029",
+      "url": "https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&dataSeduta=20261123&idPropostaEmendativa=125.029.&position=20261123&sedeEsame=referente&tipoSeduta=1&urnTestoRiferimento=urn%3Aleg%3A19%3A3174%3Abis%3Anull%3Acom%3A05%3Areferente"
+    },
+    {
+      "name": "ANSA — FdI, “per sbloccare il condono stop ai vincoli successivi al 2003”",
+      "url": "https://www.ansa.it/amp/sito/notizie/politica/2026/12/08/fdi-per-sbloccare-il-condono-stop-ai-vincoli-successivi-al-2003_348dbc7d-87e1-49d6-93e5-9d716d52501d.html"
+    },
+    {
+      "name": "Il Fatto Quotidiano — Il condono spacca la maggioranza: Musumeci frena Salvini sui vincoli",
+      "url": "https://www.ilfattoquotidiano.it/2026/12/08/condono-edilizio-musumeci-salvini-notizie/8596126/"
+    },
+    {
+      "name": "Quotidiano Nazionale — FdI sul condono: via i vincoli dal 2003",
+      "url": "https://www.quotidiano.net/economia/fdi-sul-condono-via-i-vincoli-dal-2003-e-ora-spunta-lautocertificazione-jyfo6rvx"
+    }
+  ],
+  "title": "Travaglio & la Suprema IA — Il calendario vincolato",
+  "headline": "Per il condono, FdI propone di non considerare alcuni vincoli arrivati dopo il 2003.",
+  "summary": "L’8 dicembre, il deputato di FdI Massimo Milani ha spiegato che la sua proposta per il condono edilizio del 2003 mira a non tenere conto dei vincoli ambientali e paesaggistici sopraggiunti dopo la realizzazione dell’abuso, salvo alcune tutele. È una proposta, non una norma approvata.",
+  "news_text": "ANSA ha riportato l’8 dicembre la spiegazione di Massimo Milani sulla proposta legata al condono del 2003; Il Fatto Quotidiano ha riferito nello stesso giorno del confronto politico sui vincoli. La proposta emendativa di Milani è documentata negli atti della Camera.",
+  "question": "FdI propone di ignorare i vincoli arrivati dopo il 2003 per il condono: quale vincolo resta?",
+  "answer": "Il calendario: deve fermarsi al 2003.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità.",
+  "edition": "daily",
+  "visual_context": "Travaglio indica un calendario fermo al 2003; la Suprema IA lo consulta come fosse un atto ufficiale.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1,
+    "alternatives": [
+      "Il calendario: deve fermarsi al 2003.",
+      "La pratica è aggiornata: all’anno 2003.",
+      "Per sbloccare la pratica, blocchiamo il calendario.",
+      "Ho aggiornato i dati: adesso il futuro è fuori fascicolo.",
+      "L’ufficio mette il 2003 in cornice e ritira il calendario."
+    ],
+    "selected_answer": "Il calendario: deve fermarsi al 2003.",
+    "selection_reason": "La battuta trasforma i vincoli successivi in un vincolo letterale sul calendario: un solo rovesciamento, comprensibile senza spiegazioni.",
+    "fact_anchor": "L’8 dicembre 2026 Milani ha descritto la proposta di non considerare, per alcune pratiche del condono del 2003, i vincoli sopraggiunti in seguito."
+  }
+}
