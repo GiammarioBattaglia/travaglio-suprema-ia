@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-10",
+  "event_date": "2026-12-09",
+  "slug": "2026-12-10-ucraina-intesa-scadenza-giornaliera",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "Reuters — Italy vows to keep backing Ukraine despite coalition split",
+    "url": "https://www.reuters.com/world/italy-vows-keep-backing-ukraine-despite-coalition-split-2026-12-09/"
+  },
+  "sources": [
+    {
+      "name": "Reuters — Italy vows to keep backing Ukraine despite coalition split",
+      "url": "https://www.reuters.com/world/italy-vows-keep-backing-ukraine-despite-coalition-split-2026-12-09/"
+    },
+    {
+      "name": "ANSA — La bozza di risoluzione del centrodestra, sostegno finanziario all'Ucraina per il 2027",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/la-bozza-di-risoluzione-del-centrodestra-sostegno-finanziario-allucraina-per-il-2027_bee280bd-3148-4258-8b5c-2289cf4720ca.html"
+    },
+    {
+      "name": "Camera dei deputati — Il conflitto russo-ucraino",
+      "url": "https://temi.camera.it/leg19/temi/il-conflitto-russo-ucraino_d.html"
+    },
+    {
+      "name": "Sky TG24 — Guerra Ucraina-Russia, notizie del 9 dicembre 2026",
+      "url": "https://tg24.sky.it/mondo/2026/12/09/guerra-ucraina-russia-ultime-notizie-diretta"
+    }
+  ],
+  "title": "L’intesa a scadenza giornaliera",
+  "headline": "L’Italia conferma il sostegno all’Ucraina mentre nella maggioranza restano divisioni.",
+  "summary": "Il 9 dicembre Reuters ha riferito che l’Italia continuerà a sostenere l’Ucraina nonostante le divisioni nella coalizione. ANSA ha riportato una bozza di risoluzione della maggioranza che impegna il Governo al sostegno finanziario per il 2027. La Camera ricorda che l’autorizzazione vigente è estesa fino al 31 dicembre 2026.",
+  "news_text": "Il 9 dicembre 2026 Reuters ha riferito che il Governo italiano intende continuare a sostenere l’Ucraina, anche nei settori dell’energia e dei trasporti, pur in presenza di divisioni nella coalizione. Nello stesso giorno ANSA ha riportato una bozza di risoluzione del centrodestra con l’impegno al sostegno finanziario per il 2027; si tratta di una bozza parlamentare, non di un atto definitivo. La Camera dei deputati documenta che l’autorizzazione vigente è prorogata fino al 31 dicembre 2026.",
+  "question": "Il governo conferma il sostegno all’Ucraina, ma la maggioranza resta divisa?",
+  "answer": "Sì. Il sostegno è annuale, l’intesa a scadenza giornaliera.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "Travaglio indica un decreto con scadenza annuale; la Suprema IA mostra un piccolo calendario dell’intesa che cambia ogni giorno. Scena editoriale neutrale, con balloon tradizionali.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Sì. Il sostegno è annuale, l’intesa a scadenza giornaliera.",
+    "alternatives": [
+      "Sì. Il sostegno è annuale, l’intesa a scadenza giornaliera.",
+      "Certo. Si rinnova il decreto; l’unità politica no.",
+      "Sì. Gli aiuti hanno continuità; l’accordo, il rinnovo manuale.",
+      "Certo. Il sostegno dura un anno, l’intesa fino al prossimo vertice.",
+      "Sì. La proroga unisce le scadenze, non la maggioranza."
+    ],
+    "selection_reason": "Contrappone in un solo passaggio la durata annuale del sostegno alla fragilità quotidiana dell’intesa politica; è la più immediata.",
+    "fact_anchor": "Il 9 dicembre 2026 Reuters ha riferito che l’Italia continuerà a sostenere l’Ucraina nonostante divisioni nella coalizione; ANSA ha riportato una bozza della maggioranza con sostegno finanziario per il 2027.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
