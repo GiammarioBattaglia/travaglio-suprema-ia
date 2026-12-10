@@ -1,78 +1,151 @@
 {
   "current": {
-    "date": "2026-12-09",
-    "event_date": "2026-12-08",
-    "slug": "2026-12-09-condono-vincoli-2003",
+    "date": "2026-12-10",
+    "event_date": "2026-12-09",
+    "slug": "2026-12-10-ucraina-intesa-scadenza-giornaliera",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
     "source": {
-      "name": "Camera dei deputati — proposta emendativa 125.029",
-      "url": "https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&dataSeduta=20261123&idPropostaEmendativa=125.029.&position=20261123&sedeEsame=referente&tipoSeduta=1&urnTestoRiferimento=urn%3Aleg%3A19%3A3174%3Abis%3Anull%3Acom%3A05%3Areferente"
+      "name": "Reuters — Italy vows to keep backing Ukraine despite coalition split",
+      "url": "https://www.reuters.com/world/italy-vows-keep-backing-ukraine-despite-coalition-split-2026-12-09/"
     },
     "sources": [
       {
-        "name": "Camera dei deputati — proposta emendativa 125.029",
-        "url": "https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&dataSeduta=20261123&idPropostaEmendativa=125.029.&position=20261123&sedeEsame=referente&tipoSeduta=1&urnTestoRiferimento=urn%3Aleg%3A19%3A3174%3Abis%3Anull%3Acom%3A05%3Areferente"
+        "name": "Reuters — Italy vows to keep backing Ukraine despite coalition split",
+        "url": "https://www.reuters.com/world/italy-vows-keep-backing-ukraine-despite-coalition-split-2026-12-09/"
       },
       {
-        "name": "ANSA — FdI, “per sbloccare il condono stop ai vincoli successivi al 2003”",
-        "url": "https://www.ansa.it/amp/sito/notizie/politica/2026/12/08/fdi-per-sbloccare-il-condono-stop-ai-vincoli-successivi-al-2003_348dbc7d-87e1-49d6-93e5-9d716d52501d.html"
+        "name": "ANSA — La bozza di risoluzione del centrodestra, sostegno finanziario all'Ucraina per il 2027",
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/la-bozza-di-risoluzione-del-centrodestra-sostegno-finanziario-allucraina-per-il-2027_bee280bd-3148-4258-8b5c-2289cf4720ca.html"
       },
       {
-        "name": "Il Fatto Quotidiano — Il condono spacca la maggioranza: Musumeci frena Salvini sui vincoli",
-        "url": "https://www.ilfattoquotidiano.it/2026/12/08/condono-edilizio-musumeci-salvini-notizie/8596126/"
+        "name": "Camera dei deputati — Il conflitto russo-ucraino",
+        "url": "https://temi.camera.it/leg19/temi/il-conflitto-russo-ucraino_d.html"
       },
       {
-        "name": "Quotidiano Nazionale — FdI sul condono: via i vincoli dal 2003",
-        "url": "https://www.quotidiano.net/economia/fdi-sul-condono-via-i-vincoli-dal-2003-e-ora-spunta-lautocertificazione-jyfo6rvx"
+        "name": "Sky TG24 — Guerra Ucraina-Russia, notizie del 9 dicembre 2026",
+        "url": "https://tg24.sky.it/mondo/2026/12/09/guerra-ucraina-russia-ultime-notizie-diretta"
       }
     ],
-    "title": "Travaglio & la Suprema IA — Il calendario vincolato",
-    "headline": "Per il condono, FdI propone di non considerare alcuni vincoli arrivati dopo il 2003.",
-    "summary": "L’8 dicembre, il deputato di FdI Massimo Milani ha spiegato che la sua proposta per il condono edilizio del 2003 mira a non tenere conto dei vincoli ambientali e paesaggistici sopraggiunti dopo la realizzazione dell’abuso, salvo alcune tutele. È una proposta, non una norma approvata.",
-    "news_text": "ANSA ha riportato l’8 dicembre la spiegazione di Massimo Milani sulla proposta legata al condono del 2003; Il Fatto Quotidiano ha riferito nello stesso giorno del confronto politico sui vincoli. La proposta emendativa di Milani è documentata negli atti della Camera.",
-    "question": "FdI propone di ignorare i vincoli arrivati dopo il 2003 per il condono: quale vincolo resta?",
-    "answer": "Il calendario: deve fermarsi al 2003.",
+    "title": "L’intesa a scadenza giornaliera",
+    "headline": "L’Italia conferma il sostegno all’Ucraina mentre nella maggioranza restano divisioni.",
+    "summary": "Il 9 dicembre Reuters ha riferito che l’Italia continuerà a sostenere l’Ucraina nonostante le divisioni nella coalizione. ANSA ha riportato una bozza di risoluzione della maggioranza che impegna il Governo al sostegno finanziario per il 2027. La Camera ricorda che l’autorizzazione vigente è estesa fino al 31 dicembre 2026.",
+    "news_text": "Il 9 dicembre 2026 Reuters ha riferito che il Governo italiano intende continuare a sostenere l’Ucraina, anche nei settori dell’energia e dei trasporti, pur in presenza di divisioni nella coalizione. Nello stesso giorno ANSA ha riportato una bozza di risoluzione del centrodestra con l’impegno al sostegno finanziario per il 2027; si tratta di una bozza parlamentare, non di un atto definitivo. La Camera dei deputati documenta che l’autorizzazione vigente è prorogata fino al 31 dicembre 2026.",
+    "question": "Il governo conferma il sostegno all’Ucraina, ma la maggioranza resta divisa?",
+    "answer": "Sì. Il sostegno è annuale, l’intesa a scadenza giornaliera.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
       "Marco Travaglio, rappresentazione satirica"
     ],
-    "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità.",
+    "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
     "edition": "daily",
-    "visual_context": "Travaglio indica un calendario fermo al 2003; la Suprema IA lo consulta come fosse un atto ufficiale.",
+    "visual_context": "Travaglio indica un decreto con scadenza annuale; la Suprema IA mostra un piccolo calendario dell’intesa che cambia ogni giorno. Scena editoriale neutrale, con balloon tradizionali.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
+      "selected_answer": "Sì. Il sostegno è annuale, l’intesa a scadenza giornaliera.",
+      "alternatives": [
+        "Sì. Il sostegno è annuale, l’intesa a scadenza giornaliera.",
+        "Certo. Si rinnova il decreto; l’unità politica no.",
+        "Sì. Gli aiuti hanno continuità; l’accordo, il rinnovo manuale.",
+        "Certo. Il sostegno dura un anno, l’intesa fino al prossimo vertice.",
+        "Sì. La proroga unisce le scadenze, non la maggioranza."
+      ],
+      "selection_reason": "Contrappone in un solo passaggio la durata annuale del sostegno alla fragilità quotidiana dell’intesa politica; è la più immediata.",
+      "fact_anchor": "Il 9 dicembre 2026 Reuters ha riferito che l’Italia continuerà a sostenere l’Ucraina nonostante divisioni nella coalizione; ANSA ha riportato una bozza della maggioranza con sostegno finanziario per il 2027.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
-      "twist_count": 1,
-      "alternatives": [
-        "Il calendario: deve fermarsi al 2003.",
-        "La pratica è aggiornata: all’anno 2003.",
-        "Per sbloccare la pratica, blocchiamo il calendario.",
-        "Ho aggiornato i dati: adesso il futuro è fuori fascicolo.",
-        "L’ufficio mette il 2003 in cornice e ritira il calendario."
-      ],
-      "selected_answer": "Il calendario: deve fermarsi al 2003.",
-      "selection_reason": "La battuta trasforma i vincoli successivi in un vincolo letterale sul calendario: un solo rovesciamento, comprensibile senza spiegazioni.",
-      "fact_anchor": "L’8 dicembre 2026 Milani ha descritto la proposta di non considerare, per alcune pratiche del condono del 2003, i vincoli sopraggiunti in seguito."
+      "twist_count": 1
     },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-12-09-condono-vincoli-2003.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Travaglio & la Suprema IA — Il calendario vincolato",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: ANSA ha riportato l’8 dicembre la spiegazione di Massimo Milani sulla proposta legata al condono del 2003; Il Fatto Quotidiano ha riferito nello stesso giorno del confronto politico sui vincoli. La proposta emendativa di Milani è documentata negli atti della Camera.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-12-10-ucraina-intesa-scadenza-giornaliera.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: L’intesa a scadenza giornaliera",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 9 dicembre 2026 Reuters ha riferito che il Governo italiano intende continuare a sostenere l’Ucraina, anche nei settori dell’energia e dei trasporti, pur in presenza di divisioni nella coalizione. Nello stesso giorno ANSA ha riportato una bozza di risoluzione del centrodestra con l’impegno al sostegno finanziario per il 2027; si tratta di una bozza parlamentare, non di un atto definitivo. La Camera dei deputati documenta che l’autorizzazione vigente è prorogata fino al 31 dicembre 2026.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-12-09T04:46:12.956Z",
-    "image_generated_at": "2026-12-09T04:46:12.957Z",
-    "url": "/episodio/2026-12-09-condono-vincoli-2003/"
+    "published_at": "2026-12-10T09:32:18.259Z",
+    "image_generated_at": "2026-12-10T09:32:18.259Z",
+    "url": "/episodio/2026-12-10-ucraina-intesa-scadenza-giornaliera/"
   },
   "archive": [
+    {
+      "date": "2026-12-09",
+      "event_date": "2026-12-08",
+      "slug": "2026-12-09-condono-vincoli-2003",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "Camera dei deputati — proposta emendativa 125.029",
+        "url": "https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&dataSeduta=20261123&idPropostaEmendativa=125.029.&position=20261123&sedeEsame=referente&tipoSeduta=1&urnTestoRiferimento=urn%3Aleg%3A19%3A3174%3Abis%3Anull%3Acom%3A05%3Areferente"
+      },
+      "sources": [
+        {
+          "name": "Camera dei deputati — proposta emendativa 125.029",
+          "url": "https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&dataSeduta=20261123&idPropostaEmendativa=125.029.&position=20261123&sedeEsame=referente&tipoSeduta=1&urnTestoRiferimento=urn%3Aleg%3A19%3A3174%3Abis%3Anull%3Acom%3A05%3Areferente"
+        },
+        {
+          "name": "ANSA — FdI, “per sbloccare il condono stop ai vincoli successivi al 2003”",
+          "url": "https://www.ansa.it/amp/sito/notizie/politica/2026/12/08/fdi-per-sbloccare-il-condono-stop-ai-vincoli-successivi-al-2003_348dbc7d-87e1-49d6-93e5-9d716d52501d.html"
+        },
+        {
+          "name": "Il Fatto Quotidiano — Il condono spacca la maggioranza: Musumeci frena Salvini sui vincoli",
+          "url": "https://www.ilfattoquotidiano.it/2026/12/08/condono-edilizio-musumeci-salvini-notizie/8596126/"
+        },
+        {
+          "name": "Quotidiano Nazionale — FdI sul condono: via i vincoli dal 2003",
+          "url": "https://www.quotidiano.net/economia/fdi-sul-condono-via-i-vincoli-dal-2003-e-ora-spunta-lautocertificazione-jyfo6rvx"
+        }
+      ],
+      "title": "Travaglio & la Suprema IA — Il calendario vincolato",
+      "headline": "Per il condono, FdI propone di non considerare alcuni vincoli arrivati dopo il 2003.",
+      "summary": "L’8 dicembre, il deputato di FdI Massimo Milani ha spiegato che la sua proposta per il condono edilizio del 2003 mira a non tenere conto dei vincoli ambientali e paesaggistici sopraggiunti dopo la realizzazione dell’abuso, salvo alcune tutele. È una proposta, non una norma approvata.",
+      "news_text": "ANSA ha riportato l’8 dicembre la spiegazione di Massimo Milani sulla proposta legata al condono del 2003; Il Fatto Quotidiano ha riferito nello stesso giorno del confronto politico sui vincoli. La proposta emendativa di Milani è documentata negli atti della Camera.",
+      "question": "FdI propone di ignorare i vincoli arrivati dopo il 2003 per il condono: quale vincolo resta?",
+      "answer": "Il calendario: deve fermarsi al 2003.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità.",
+      "edition": "daily",
+      "visual_context": "Travaglio indica un calendario fermo al 2003; la Suprema IA lo consulta come fosse un atto ufficiale.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1,
+        "alternatives": [
+          "Il calendario: deve fermarsi al 2003.",
+          "La pratica è aggiornata: all’anno 2003.",
+          "Per sbloccare la pratica, blocchiamo il calendario.",
+          "Ho aggiornato i dati: adesso il futuro è fuori fascicolo.",
+          "L’ufficio mette il 2003 in cornice e ritira il calendario."
+        ],
+        "selected_answer": "Il calendario: deve fermarsi al 2003.",
+        "selection_reason": "La battuta trasforma i vincoli successivi in un vincolo letterale sul calendario: un solo rovesciamento, comprensibile senza spiegazioni.",
+        "fact_anchor": "L’8 dicembre 2026 Milani ha descritto la proposta di non considerare, per alcune pratiche del condono del 2003, i vincoli sopraggiunti in seguito."
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-09-condono-vincoli-2003.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Travaglio & la Suprema IA — Il calendario vincolato",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: ANSA ha riportato l’8 dicembre la spiegazione di Massimo Milani sulla proposta legata al condono del 2003; Il Fatto Quotidiano ha riferito nello stesso giorno del confronto politico sui vincoli. La proposta emendativa di Milani è documentata negli atti della Camera.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-09T04:46:12.956Z",
+      "image_generated_at": "2026-12-09T04:46:12.957Z",
+      "url": "/episodio/2026-12-09-condono-vincoli-2003/"
+    },
     {
       "date": "2026-12-08",
       "event_date": "2026-12-07",
