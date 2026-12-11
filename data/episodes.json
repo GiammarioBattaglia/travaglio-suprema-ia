@@ -1,61 +1,62 @@
 {
   "current": {
-    "date": "2026-12-10",
-    "event_date": "2026-12-09",
-    "slug": "2026-12-10-ucraina-intesa-scadenza-giornaliera",
+    "date": "2026-12-11",
+    "event_date": "2026-12-10",
+    "slug": "2026-12-11-superbonus-retromarcia-spalmata",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
     "source": {
-      "name": "Reuters — Italy vows to keep backing Ukraine despite coalition split",
-      "url": "https://www.reuters.com/world/italy-vows-keep-backing-ukraine-despite-coalition-split-2026-12-09/"
+      "name": "Camera dei deputati — Commissione Bilancio, emendamento 37.43 del Governo",
+      "url": "https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/10/leg.19.bol0777.data20261210.pdf#page=34"
     },
     "sources": [
       {
-        "name": "Reuters — Italy vows to keep backing Ukraine despite coalition split",
-        "url": "https://www.reuters.com/world/italy-vows-keep-backing-ukraine-despite-coalition-split-2026-12-09/"
+        "name": "Camera dei deputati — Commissione Bilancio, emendamento 37.43 del Governo",
+        "url": "https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/10/leg.19.bol0777.data20261210.pdf#page=34"
       },
       {
-        "name": "ANSA — La bozza di risoluzione del centrodestra, sostegno finanziario all'Ucraina per il 2027",
-        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/la-bozza-di-risoluzione-del-centrodestra-sostegno-finanziario-allucraina-per-il-2027_bee280bd-3148-4258-8b5c-2289cf4720ca.html"
+        "name": "Reuters — Italy backtracks on curbs to bank-held home renovation tax credits",
+        "url": "https://www.reuters.com/business/finance/italy-backtracks-curbs-bank-held-home-renovation-tax-credits-2026-12-10/"
       },
       {
-        "name": "Camera dei deputati — Il conflitto russo-ucraino",
-        "url": "https://temi.camera.it/leg19/temi/il-conflitto-russo-ucraino_d.html"
+        "name": "ANSA — Manovra: depositati 5 emendamenti del governo, dal Superbonus all’IA",
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/10/manovra-depositati-5-emendamenti-del-governo-dal-superbonus-allia_fa34124c-3498-48b8-9fcb-89702eaa21b5.html"
       },
       {
-        "name": "Sky TG24 — Guerra Ucraina-Russia, notizie del 9 dicembre 2026",
-        "url": "https://tg24.sky.it/mondo/2026/12/09/guerra-ucraina-russia-ultime-notizie-diretta"
+        "name": "RaiNews — Il governo cancella lo spalmacrediti del Superbonus",
+        "url": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html"
       }
     ],
-    "title": "L’intesa a scadenza giornaliera",
-    "headline": "L’Italia conferma il sostegno all’Ucraina mentre nella maggioranza restano divisioni.",
-    "summary": "Il 9 dicembre Reuters ha riferito che l’Italia continuerà a sostenere l’Ucraina nonostante le divisioni nella coalizione. ANSA ha riportato una bozza di risoluzione della maggioranza che impegna il Governo al sostegno finanziario per il 2027. La Camera ricorda che l’autorizzazione vigente è estesa fino al 31 dicembre 2026.",
-    "news_text": "Il 9 dicembre 2026 Reuters ha riferito che il Governo italiano intende continuare a sostenere l’Ucraina, anche nei settori dell’energia e dei trasporti, pur in presenza di divisioni nella coalizione. Nello stesso giorno ANSA ha riportato una bozza di risoluzione del centrodestra con l’impegno al sostegno finanziario per il 2027; si tratta di una bozza parlamentare, non di un atto definitivo. La Camera dei deputati documenta che l’autorizzazione vigente è prorogata fino al 31 dicembre 2026.",
-    "question": "Il governo conferma il sostegno all’Ucraina, ma la maggioranza resta divisa?",
-    "answer": "Sì. Il sostegno è annuale, l’intesa a scadenza giornaliera.",
+    "title": "La retromarcia spalmata",
+    "headline": "Il governo propone di cancellare la ripartizione decennale dei crediti Superbonus.",
+    "summary": "Il 10 dicembre il Governo ha depositato in Commissione Bilancio alla Camera l’emendamento 37.43, che sopprime la norma prevista dalla manovra per ripartire su dieci anni alcuni crediti Superbonus utilizzabili nel 2027. Reuters e ANSA hanno riferito il deposito. È una proposta emendativa, non una norma già approvata.",
+    "news_text": "Gli atti della Commissione Bilancio della Camera documentano che il 10 dicembre 2026 il Governo ha presentato l’emendamento 37.43 per sopprimere il comma 1 dell’articolo 37 della manovra, relativo alla ripartizione in dieci rate annuali di crediti Superbonus utilizzabili nel 2027. Reuters e ANSA hanno confermato il deposito e la portata della proposta. La cancellazione dovrà completare l’iter parlamentare: non è ancora una disposizione definitiva.",
+    "question": "Il governo ritira lo spalma-crediti del Superbonus: che cosa spalma adesso?",
+    "answer": "La retromarcia. Su dieci anni, per coerenza.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
-      "Marco Travaglio, rappresentazione satirica"
+      "Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio)",
+      "Governo italiano, rappresentazione satirica"
     ],
     "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
     "edition": "daily",
-    "visual_context": "Travaglio indica un decreto con scadenza annuale; la Suprema IA mostra un piccolo calendario dell’intesa che cambia ogni giorno. Scena editoriale neutrale, con balloon tradizionali.",
+    "visual_context": "Travaglio indica un fascicolo intitolato «spalma-crediti»; la Suprema IA osserva una lunga corsia di retromarcia divisa in dieci caselle annuali. Scena editoriale neutrale, con balloon tradizionali.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
-      "selected_answer": "Sì. Il sostegno è annuale, l’intesa a scadenza giornaliera.",
+      "selected_answer": "La retromarcia. Su dieci anni, per coerenza.",
       "alternatives": [
-        "Sì. Il sostegno è annuale, l’intesa a scadenza giornaliera.",
-        "Certo. Si rinnova il decreto; l’unità politica no.",
-        "Sì. Gli aiuti hanno continuità; l’accordo, il rinnovo manuale.",
-        "Certo. Il sostegno dura un anno, l’intesa fino al prossimo vertice.",
-        "Sì. La proroga unisce le scadenze, non la maggioranza."
+        "La retromarcia. Su dieci anni, per coerenza.",
+        "Solo la retromarcia: quella non pesa sul deficit.",
+        "La marcia indietro. Almeno entra tutta nel 2027.",
+        "Il dietrofront: dieci rate di prudenza politica.",
+        "Niente. Persino la retromarcia è utilizzabile subito."
       ],
-      "selection_reason": "Contrappone in un solo passaggio la durata annuale del sostegno alla fragilità quotidiana dell’intesa politica; è la più immediata.",
-      "fact_anchor": "Il 9 dicembre 2026 Reuters ha riferito che l’Italia continuerà a sostenere l’Ucraina nonostante divisioni nella coalizione; ANSA ha riportato una bozza della maggioranza con sostegno finanziario per il 2027.",
+      "selection_reason": "Riprende direttamente «spalma» e trasforma la cancellazione della misura in una retromarcia rateizzata; un solo passaggio, chiusura immediata.",
+      "fact_anchor": "Il 10 dicembre 2026 il Governo ha depositato alla Camera l’emendamento 37.43, che propone di sopprimere la ripartizione decennale di alcuni crediti Superbonus utilizzabili nel 2027.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
@@ -63,16 +64,89 @@
     },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-12-10-ucraina-intesa-scadenza-giornaliera.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: L’intesa a scadenza giornaliera",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 9 dicembre 2026 Reuters ha riferito che il Governo italiano intende continuare a sostenere l’Ucraina, anche nei settori dell’energia e dei trasporti, pur in presenza di divisioni nella coalizione. Nello stesso giorno ANSA ha riportato una bozza di risoluzione del centrodestra con l’impegno al sostegno finanziario per il 2027; si tratta di una bozza parlamentare, non di un atto definitivo. La Camera dei deputati documenta che l’autorizzazione vigente è prorogata fino al 31 dicembre 2026.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-12-11-superbonus-retromarcia-spalmata.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: La retromarcia spalmata",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio).\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Gli atti della Commissione Bilancio della Camera documentano che il 10 dicembre 2026 il Governo ha presentato l’emendamento 37.43 per sopprimere il comma 1 dell’articolo 37 della manovra, relativo alla ripartizione in dieci rate annuali di crediti Superbonus utilizzabili nel 2027. Reuters e ANSA hanno confermato il deposito e la portata della proposta. La cancellazione dovrà completare l’iter parlamentare: non è ancora una disposizione definitiva.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-12-10T09:32:18.259Z",
-    "image_generated_at": "2026-12-10T09:32:18.259Z",
-    "url": "/episodio/2026-12-10-ucraina-intesa-scadenza-giornaliera/"
+    "published_at": "2026-12-11T09:24:37.179Z",
+    "image_generated_at": "2026-12-11T09:24:37.179Z",
+    "url": "/episodio/2026-12-11-superbonus-retromarcia-spalmata/"
   },
   "archive": [
+    {
+      "date": "2026-12-10",
+      "event_date": "2026-12-09",
+      "slug": "2026-12-10-ucraina-intesa-scadenza-giornaliera",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "Reuters — Italy vows to keep backing Ukraine despite coalition split",
+        "url": "https://www.reuters.com/world/italy-vows-keep-backing-ukraine-despite-coalition-split-2026-12-09/"
+      },
+      "sources": [
+        {
+          "name": "Reuters — Italy vows to keep backing Ukraine despite coalition split",
+          "url": "https://www.reuters.com/world/italy-vows-keep-backing-ukraine-despite-coalition-split-2026-12-09/"
+        },
+        {
+          "name": "ANSA — La bozza di risoluzione del centrodestra, sostegno finanziario all'Ucraina per il 2027",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/09/la-bozza-di-risoluzione-del-centrodestra-sostegno-finanziario-allucraina-per-il-2027_bee280bd-3148-4258-8b5c-2289cf4720ca.html"
+        },
+        {
+          "name": "Camera dei deputati — Il conflitto russo-ucraino",
+          "url": "https://temi.camera.it/leg19/temi/il-conflitto-russo-ucraino_d.html"
+        },
+        {
+          "name": "Sky TG24 — Guerra Ucraina-Russia, notizie del 9 dicembre 2026",
+          "url": "https://tg24.sky.it/mondo/2026/12/09/guerra-ucraina-russia-ultime-notizie-diretta"
+        }
+      ],
+      "title": "L’intesa a scadenza giornaliera",
+      "headline": "L’Italia conferma il sostegno all’Ucraina mentre nella maggioranza restano divisioni.",
+      "summary": "Il 9 dicembre Reuters ha riferito che l’Italia continuerà a sostenere l’Ucraina nonostante le divisioni nella coalizione. ANSA ha riportato una bozza di risoluzione della maggioranza che impegna il Governo al sostegno finanziario per il 2027. La Camera ricorda che l’autorizzazione vigente è estesa fino al 31 dicembre 2026.",
+      "news_text": "Il 9 dicembre 2026 Reuters ha riferito che il Governo italiano intende continuare a sostenere l’Ucraina, anche nei settori dell’energia e dei trasporti, pur in presenza di divisioni nella coalizione. Nello stesso giorno ANSA ha riportato una bozza di risoluzione del centrodestra con l’impegno al sostegno finanziario per il 2027; si tratta di una bozza parlamentare, non di un atto definitivo. La Camera dei deputati documenta che l’autorizzazione vigente è prorogata fino al 31 dicembre 2026.",
+      "question": "Il governo conferma il sostegno all’Ucraina, ma la maggioranza resta divisa?",
+      "answer": "Sì. Il sostegno è annuale, l’intesa a scadenza giornaliera.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "Travaglio indica un decreto con scadenza annuale; la Suprema IA mostra un piccolo calendario dell’intesa che cambia ogni giorno. Scena editoriale neutrale, con balloon tradizionali.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Sì. Il sostegno è annuale, l’intesa a scadenza giornaliera.",
+        "alternatives": [
+          "Sì. Il sostegno è annuale, l’intesa a scadenza giornaliera.",
+          "Certo. Si rinnova il decreto; l’unità politica no.",
+          "Sì. Gli aiuti hanno continuità; l’accordo, il rinnovo manuale.",
+          "Certo. Il sostegno dura un anno, l’intesa fino al prossimo vertice.",
+          "Sì. La proroga unisce le scadenze, non la maggioranza."
+        ],
+        "selection_reason": "Contrappone in un solo passaggio la durata annuale del sostegno alla fragilità quotidiana dell’intesa politica; è la più immediata.",
+        "fact_anchor": "Il 9 dicembre 2026 Reuters ha riferito che l’Italia continuerà a sostenere l’Ucraina nonostante divisioni nella coalizione; ANSA ha riportato una bozza della maggioranza con sostegno finanziario per il 2027.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-10-ucraina-intesa-scadenza-giornaliera.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: L’intesa a scadenza giornaliera",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 9 dicembre 2026 Reuters ha riferito che il Governo italiano intende continuare a sostenere l’Ucraina, anche nei settori dell’energia e dei trasporti, pur in presenza di divisioni nella coalizione. Nello stesso giorno ANSA ha riportato una bozza di risoluzione del centrodestra con l’impegno al sostegno finanziario per il 2027; si tratta di una bozza parlamentare, non di un atto definitivo. La Camera dei deputati documenta che l’autorizzazione vigente è prorogata fino al 31 dicembre 2026.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-10T09:32:18.259Z",
+      "image_generated_at": "2026-12-10T09:32:18.259Z",
+      "url": "/episodio/2026-12-10-ucraina-intesa-scadenza-giornaliera/"
+    },
     {
       "date": "2026-12-09",
       "event_date": "2026-12-08",
