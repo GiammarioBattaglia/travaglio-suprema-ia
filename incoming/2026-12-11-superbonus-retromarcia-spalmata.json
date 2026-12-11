@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-11",
+  "event_date": "2026-12-10",
+  "slug": "2026-12-11-superbonus-retromarcia-spalmata",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "Camera dei deputati — Commissione Bilancio, emendamento 37.43 del Governo",
+    "url": "https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/10/leg.19.bol0777.data20261210.pdf#page=34"
+  },
+  "sources": [
+    {
+      "name": "Camera dei deputati — Commissione Bilancio, emendamento 37.43 del Governo",
+      "url": "https://documenti.camera.it/leg19/resoconti/commissioni/bollettini/pdf/2026/12/10/leg.19.bol0777.data20261210.pdf#page=34"
+    },
+    {
+      "name": "Reuters — Italy backtracks on curbs to bank-held home renovation tax credits",
+      "url": "https://www.reuters.com/business/finance/italy-backtracks-curbs-bank-held-home-renovation-tax-credits-2026-12-10/"
+    },
+    {
+      "name": "ANSA — Manovra: depositati 5 emendamenti del governo, dal Superbonus all’IA",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/10/manovra-depositati-5-emendamenti-del-governo-dal-superbonus-allia_fa34124c-3498-48b8-9fcb-89702eaa21b5.html"
+    },
+    {
+      "name": "RaiNews — Il governo cancella lo spalmacrediti del Superbonus",
+      "url": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html"
+    }
+  ],
+  "title": "La retromarcia spalmata",
+  "headline": "Il governo propone di cancellare la ripartizione decennale dei crediti Superbonus.",
+  "summary": "Il 10 dicembre il Governo ha depositato in Commissione Bilancio alla Camera l’emendamento 37.43, che sopprime la norma prevista dalla manovra per ripartire su dieci anni alcuni crediti Superbonus utilizzabili nel 2027. Reuters e ANSA hanno riferito il deposito. È una proposta emendativa, non una norma già approvata.",
+  "news_text": "Gli atti della Commissione Bilancio della Camera documentano che il 10 dicembre 2026 il Governo ha presentato l’emendamento 37.43 per sopprimere il comma 1 dell’articolo 37 della manovra, relativo alla ripartizione in dieci rate annuali di crediti Superbonus utilizzabili nel 2027. Reuters e ANSA hanno confermato il deposito e la portata della proposta. La cancellazione dovrà completare l’iter parlamentare: non è ancora una disposizione definitiva.",
+  "question": "Il governo ritira lo spalma-crediti del Superbonus: che cosa spalma adesso?",
+  "answer": "La retromarcia. Su dieci anni, per coerenza.",
+  "characters": [
+    "Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio)",
+    "Suprema IA",
+    "Governo italiano, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "Travaglio indica un fascicolo intitolato «spalma-crediti»; la Suprema IA osserva una lunga corsia di retromarcia divisa in dieci caselle annuali. Scena editoriale neutrale, con balloon tradizionali.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "La retromarcia. Su dieci anni, per coerenza.",
+    "alternatives": [
+      "La retromarcia. Su dieci anni, per coerenza.",
+      "Solo la retromarcia: quella non pesa sul deficit.",
+      "La marcia indietro. Almeno entra tutta nel 2027.",
+      "Il dietrofront: dieci rate di prudenza politica.",
+      "Niente. Persino la retromarcia è utilizzabile subito."
+    ],
+    "selection_reason": "Riprende direttamente «spalma» e trasforma la cancellazione della misura in una retromarcia rateizzata; un solo passaggio, chiusura immediata.",
+    "fact_anchor": "Il 10 dicembre 2026 il Governo ha depositato alla Camera l’emendamento 37.43, che propone di sopprimere la ripartizione decennale di alcuni crediti Superbonus utilizzabili nel 2027.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
