@@ -1,0 +1,63 @@
+{
+  "date": "2026-12-13",
+  "event_date": "2026-12-12",
+  "slug": "2026-12-13-sanita-coperture-lista-attesa",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "ANSA — Schillaci: il Mef cerca coperture, fondi aggiuntivi o da altri provvedimenti",
+    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/schillaci-mef-cerca-coperture-fondi-aggiuntivi-o-da-altri-provvedimenti_0213c49a-01bc-437e-8e29-7e55091f9747.html"
+  },
+  "sources": [
+    {
+      "name": "ANSA — Schillaci: il Mef cerca coperture, fondi aggiuntivi o da altri provvedimenti",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/schillaci-mef-cerca-coperture-fondi-aggiuntivi-o-da-altri-provvedimenti_0213c49a-01bc-437e-8e29-7e55091f9747.html"
+    },
+    {
+      "name": "Adnkronos — Manovra, ipotesi sconto sperimentale sul superbollo per il 2027",
+      "url": "https://www.adnkronos.com/economia/manovra-ipotesi-sconto-superbollo-aggiornamento_43Iprsf2wbEFRrrZEaKCQQ"
+    },
+    {
+      "name": "RaiNews — Manovra, si lavora per aggiungere altri 600 milioni alla sanità",
+      "url": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html"
+    },
+    {
+      "name": "Ministero della Salute — Iniziative per incrementare le risorse del Servizio sanitario nazionale",
+      "url": "https://www.salute.gov.it/new/it/question-time/iniziative-incrementare-le-risorse-del-servizio-sanitario-nazionale-nonche-migliorare/"
+    }
+  ],
+  "title": "Coperture in lista d’attesa",
+  "headline": "Schillaci indica quattro miliardi per la sanità, mentre il Mef definisce ancora le coperture.",
+  "summary": "Il 12 dicembre il ministro della Salute Orazio Schillaci ha dichiarato che l’incremento complessivo destinato alla sanità dovrebbe arrivare a quattro miliardi. Ha aggiunto che il Ministero dell’Economia sta ancora cercando le coperture e valutando se usare risorse aggiuntive o provenienti da altri provvedimenti. La misura resta nell’iter della manovra e non è ancora definitiva.",
+  "news_text": "ANSA ha riportato il 12 dicembre 2026 che il ministro della Salute Orazio Schillaci ha indicato in quattro miliardi l’incremento complessivo previsto per la sanità, precisando che il Mef sta ancora lavorando alle coperture. Adnkronos e RaiNews hanno riferito separatamente il lavoro per finalizzare 600 milioni aggiuntivi rispetto ai 3,4 miliardi già considerati. Le risorse dovrebbero riguardare personale del Servizio sanitario nazionale, medicina territoriale e prevenzione. Il testo della manovra è ancora in esame parlamentare.",
+  "question": "Il ministro annuncia quattro miliardi alla sanità, ma il Mef cerca ancora le coperture?",
+  "answer": "Certo. Le coperture sono in lista d’attesa.",
+  "characters": [
+    "Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio)",
+    "Suprema IA",
+    "Ministro della Salute, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "Travaglio mostra un fascicolo sui fondi sanitari; la Suprema IA indica una pratica contabile che attende il proprio turno davanti a uno sportello sanitario. Scena editoriale neutrale, con balloon tradizionali.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Certo. Le coperture sono in lista d’attesa.",
+    "alternatives": [
+      "Certo. Le coperture sono in lista d’attesa.",
+      "Sì. Prima curano la cifra, poi trovano i soldi.",
+      "Esatto. Il finanziamento ha la ricetta, non ancora la farmacia.",
+      "Certo. I miliardi sono prenotati; manca la disponibilità.",
+      "Sì. Il bilancio ha prescritto quattro miliardi, senza impegnativa."
+    ],
+    "selection_reason": "Lega direttamente «coperture» alla contraddizione sanitaria delle liste d’attesa; un solo doppio senso, immediato e più breve delle alternative.",
+    "fact_anchor": "Il 12 dicembre 2026 Schillaci ha indicato l’obiettivo di quattro miliardi per la sanità, precisando che il Mef sta ancora definendo le coperture.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
