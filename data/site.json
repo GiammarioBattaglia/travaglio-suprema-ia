@@ -1,62 +1,62 @@
 {
   "current": {
-    "date": "2026-12-13",
-    "event_date": "2026-12-12",
-    "slug": "2026-12-13-sanita-coperture-lista-attesa",
+    "date": "2026-12-14",
+    "event_date": "2026-12-14",
+    "slug": "2026-12-14-g20-bilaterale-unilaterale",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
     "source": {
-      "name": "ANSA — Schillaci: il Mef cerca coperture, fondi aggiuntivi o da altri provvedimenti",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/schillaci-mef-cerca-coperture-fondi-aggiuntivi-o-da-altri-provvedimenti_0213c49a-01bc-437e-8e29-7e55091f9747.html"
+      "name": "Reuters — Trump says he will meet the leaders of France and Italy at the G20",
+      "url": "https://www.reuters.com/world/europe/g20-gathering-trump-says-he-will-meet-with-leaders-france-italy-saudi-defense-2026-12-13/"
     },
     "sources": [
       {
-        "name": "ANSA — Schillaci: il Mef cerca coperture, fondi aggiuntivi o da altri provvedimenti",
-        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/schillaci-mef-cerca-coperture-fondi-aggiuntivi-o-da-altri-provvedimenti_0213c49a-01bc-437e-8e29-7e55091f9747.html"
+        "name": "Reuters — Trump says he will meet the leaders of France and Italy at the G20",
+        "url": "https://www.reuters.com/world/europe/g20-gathering-trump-says-he-will-meet-with-leaders-france-italy-saudi-defense-2026-12-13/"
       },
       {
-        "name": "Adnkronos — Manovra, ipotesi sconto sperimentale sul superbollo per il 2027",
-        "url": "https://www.adnkronos.com/economia/manovra-ipotesi-sconto-superbollo-aggiornamento_43Iprsf2wbEFRrrZEaKCQQ"
+        "name": "RaiNews — G20, Trump conferma che vedrà Meloni e Macron a Miami",
+        "url": "https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-1c3e935f-b5eb-4b6b-99c9-045771861c09.html"
       },
       {
-        "name": "RaiNews — Manovra, si lavora per aggiungere altri 600 milioni alla sanità",
-        "url": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html"
+        "name": "Adnkronos — G20 a Miami, resta da definire il faccia a faccia Trump-Meloni",
+        "url": "https://www.adnkronos.com/internazionale/esteri/g20-vertice-miami-lavori-al-via-trump-meloni_JA75n8rn9YicfydlAAdr6"
       },
       {
-        "name": "Ministero della Salute — Iniziative per incrementare le risorse del Servizio sanitario nazionale",
-        "url": "https://www.salute.gov.it/new/it/question-time/iniziative-incrementare-le-risorse-del-servizio-sanitario-nazionale-nonche-migliorare/"
+        "name": "Presidenza del Consiglio — Agenda: Vertice dei leader del G20, 14-15 dicembre",
+        "url": "https://www.governo.it/it"
       }
     ],
-    "title": "Coperture in lista d’attesa",
-    "headline": "Schillaci indica quattro miliardi per la sanità, mentre il Mef definisce ancora le coperture.",
-    "summary": "Il 12 dicembre il ministro della Salute Orazio Schillaci ha dichiarato che l’incremento complessivo destinato alla sanità dovrebbe arrivare a quattro miliardi. Ha aggiunto che il Ministero dell’Economia sta ancora cercando le coperture e valutando se usare risorse aggiuntive o provenienti da altri provvedimenti. La misura resta nell’iter della manovra e non è ancora definitiva.",
-    "news_text": "ANSA ha riportato il 12 dicembre 2026 che il ministro della Salute Orazio Schillaci ha indicato in quattro miliardi l’incremento complessivo previsto per la sanità, precisando che il Mef sta ancora lavorando alle coperture. Adnkronos e RaiNews hanno riferito separatamente il lavoro per finalizzare 600 milioni aggiuntivi rispetto ai 3,4 miliardi già considerati. Le risorse dovrebbero riguardare personale del Servizio sanitario nazionale, medicina territoriale e prevenzione. Il testo della manovra è ancora in esame parlamentare.",
-    "question": "Il ministro annuncia quattro miliardi alla sanità, ma il Mef cerca ancora le coperture?",
-    "answer": "Certo. Le coperture sono in lista d’attesa.",
+    "title": "Il bilaterale unilaterale",
+    "headline": "Trump annuncia un incontro con Meloni al G20, mentre il faccia a faccia resta da definire nell’agenda italiana.",
+    "summary": "Nella notte tra il 13 e il 14 dicembre Donald Trump ha dichiarato che incontrerà Giorgia Meloni al G20 di Miami. Reuters e RaiNews hanno riportato l’annuncio. Adnkronos ha precisato che, dal lato italiano, il faccia a faccia non risultava ancora definito nell’agenda, mentre Palazzo Chigi conferma la partecipazione della presidente del Consiglio al vertice del 14 e 15 dicembre.",
+    "news_text": "Reuters ha riferito il 14 dicembre 2026 che Donald Trump ha annunciato incontri con i leader di Francia e Italia durante il G20 di Miami. RaiNews ha riportato separatamente la conferma del presidente statunitense. Adnkronos ha segnalato che il bilaterale con Giorgia Meloni non risultava ancora definito nell’agenda italiana, pur essendo stata espressa la disponibilità americana. La Presidenza del Consiglio indica la partecipazione di Meloni al vertice del 14 e 15 dicembre. Il fatto documentato è quindi l’annuncio statunitense, non l’avvenuto incontro.",
+    "question": "Trump annuncia il bilaterale con Meloni, ma dall’Italia resta ancora da definire?",
+    "answer": "Certo. È un bilaterale unilaterale.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
       "Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio)",
-      "Ministro della Salute, rappresentazione satirica"
+      "Donald Trump e Giorgia Meloni, rappresentazioni satiriche"
     ],
     "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
     "edition": "daily",
-    "visual_context": "Travaglio mostra un fascicolo sui fondi sanitari; la Suprema IA indica una pratica contabile che attende il proprio turno davanti a uno sportello sanitario. Scena editoriale neutrale, con balloon tradizionali.",
+    "visual_context": "Travaglio mostra due cartelline diplomatiche: una già timbrata «annunciato» sul lato americano e una ancora aperta sul lato italiano; la Suprema IA indica un tavolo bilaterale con una sola sedia occupata. Scena editoriale neutrale, con balloon tradizionali.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
-      "selected_answer": "Certo. Le coperture sono in lista d’attesa.",
+      "selected_answer": "Certo. È un bilaterale unilaterale.",
       "alternatives": [
-        "Certo. Le coperture sono in lista d’attesa.",
-        "Sì. Prima curano la cifra, poi trovano i soldi.",
-        "Esatto. Il finanziamento ha la ricetta, non ancora la farmacia.",
-        "Certo. I miliardi sono prenotati; manca la disponibilità.",
-        "Sì. Il bilancio ha prescritto quattro miliardi, senza impegnativa."
+        "Certo. È un bilaterale unilaterale.",
+        "Sì. Per ora si incontrano soltanto le agende.",
+        "Certo. Il faccia a faccia ha una faccia sola.",
+        "Sì. L’incontro è confermato da metà tavolo.",
+        "Esatto. Due leader, una sola conferma."
       ],
-      "selection_reason": "Lega direttamente «coperture» alla contraddizione sanitaria delle liste d’attesa; un solo doppio senso, immediato e più breve delle alternative.",
-      "fact_anchor": "Il 12 dicembre 2026 Schillaci ha indicato l’obiettivo di quattro miliardi per la sanità, precisando che il Mef sta ancora definendo le coperture.",
+      "selection_reason": "Rovescia direttamente la parola «bilaterale» nella contraddizione tra annuncio americano e agenda italiana; cinque parole, un solo passaggio e chiusura immediata.",
+      "fact_anchor": "Il 14 dicembre 2026 Reuters e RaiNews hanno riportato l’annuncio di Trump di un incontro con Meloni al G20; Adnkronos ha segnalato che il faccia a faccia non risultava ancora definito nell’agenda italiana.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
@@ -64,16 +64,90 @@
     },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-12-13-sanita-coperture-lista-attesa.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Coperture in lista d’attesa",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio).\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: ANSA ha riportato il 12 dicembre 2026 che il ministro della Salute Orazio Schillaci ha indicato in quattro miliardi l’incremento complessivo previsto per la sanità, precisando che il Mef sta ancora lavorando alle coperture. Adnkronos e RaiNews hanno riferito separatamente il lavoro per finalizzare 600 milioni aggiuntivi rispetto ai 3,4 miliardi già considerati. Le risorse dovrebbero riguardare personale del Servizio sanitario nazionale, medicina territoriale e prevenzione. Il testo della manovra è ancora in esame parlamentare.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-12-14-g20-bilaterale-unilaterale.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il bilaterale unilaterale",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio).\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Reuters ha riferito il 14 dicembre 2026 che Donald Trump ha annunciato incontri con i leader di Francia e Italia durante il G20 di Miami. RaiNews ha riportato separatamente la conferma del presidente statunitense. Adnkronos ha segnalato che il bilaterale con Giorgia Meloni non risultava ancora definito nell’agenda italiana, pur essendo stata espressa la disponibilità americana. La Presidenza del Consiglio indica la partecipazione di Meloni al vertice del 14 e 15 dicembre. Il fatto documentato è quindi l’annuncio statunitense, non l’avvenuto incontro.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-12-13T09:30:30.082Z",
-    "image_generated_at": "2026-12-13T09:30:30.082Z",
-    "url": "/episodio/2026-12-13-sanita-coperture-lista-attesa/"
+    "published_at": "2026-12-14T09:26:31.595Z",
+    "image_generated_at": "2026-12-14T09:26:31.595Z",
+    "url": "/episodio/2026-12-14-g20-bilaterale-unilaterale/"
   },
   "archive": [
+    {
+      "date": "2026-12-13",
+      "event_date": "2026-12-12",
+      "slug": "2026-12-13-sanita-coperture-lista-attesa",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "ANSA — Schillaci: il Mef cerca coperture, fondi aggiuntivi o da altri provvedimenti",
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/schillaci-mef-cerca-coperture-fondi-aggiuntivi-o-da-altri-provvedimenti_0213c49a-01bc-437e-8e29-7e55091f9747.html"
+      },
+      "sources": [
+        {
+          "name": "ANSA — Schillaci: il Mef cerca coperture, fondi aggiuntivi o da altri provvedimenti",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/12/schillaci-mef-cerca-coperture-fondi-aggiuntivi-o-da-altri-provvedimenti_0213c49a-01bc-437e-8e29-7e55091f9747.html"
+        },
+        {
+          "name": "Adnkronos — Manovra, ipotesi sconto sperimentale sul superbollo per il 2027",
+          "url": "https://www.adnkronos.com/economia/manovra-ipotesi-sconto-superbollo-aggiornamento_43Iprsf2wbEFRrrZEaKCQQ"
+        },
+        {
+          "name": "RaiNews — Manovra, si lavora per aggiungere altri 600 milioni alla sanità",
+          "url": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html"
+        },
+        {
+          "name": "Ministero della Salute — Iniziative per incrementare le risorse del Servizio sanitario nazionale",
+          "url": "https://www.salute.gov.it/new/it/question-time/iniziative-incrementare-le-risorse-del-servizio-sanitario-nazionale-nonche-migliorare/"
+        }
+      ],
+      "title": "Coperture in lista d’attesa",
+      "headline": "Schillaci indica quattro miliardi per la sanità, mentre il Mef definisce ancora le coperture.",
+      "summary": "Il 12 dicembre il ministro della Salute Orazio Schillaci ha dichiarato che l’incremento complessivo destinato alla sanità dovrebbe arrivare a quattro miliardi. Ha aggiunto che il Ministero dell’Economia sta ancora cercando le coperture e valutando se usare risorse aggiuntive o provenienti da altri provvedimenti. La misura resta nell’iter della manovra e non è ancora definitiva.",
+      "news_text": "ANSA ha riportato il 12 dicembre 2026 che il ministro della Salute Orazio Schillaci ha indicato in quattro miliardi l’incremento complessivo previsto per la sanità, precisando che il Mef sta ancora lavorando alle coperture. Adnkronos e RaiNews hanno riferito separatamente il lavoro per finalizzare 600 milioni aggiuntivi rispetto ai 3,4 miliardi già considerati. Le risorse dovrebbero riguardare personale del Servizio sanitario nazionale, medicina territoriale e prevenzione. Il testo della manovra è ancora in esame parlamentare.",
+      "question": "Il ministro annuncia quattro miliardi alla sanità, ma il Mef cerca ancora le coperture?",
+      "answer": "Certo. Le coperture sono in lista d’attesa.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio)",
+        "Ministro della Salute, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "Travaglio mostra un fascicolo sui fondi sanitari; la Suprema IA indica una pratica contabile che attende il proprio turno davanti a uno sportello sanitario. Scena editoriale neutrale, con balloon tradizionali.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Certo. Le coperture sono in lista d’attesa.",
+        "alternatives": [
+          "Certo. Le coperture sono in lista d’attesa.",
+          "Sì. Prima curano la cifra, poi trovano i soldi.",
+          "Esatto. Il finanziamento ha la ricetta, non ancora la farmacia.",
+          "Certo. I miliardi sono prenotati; manca la disponibilità.",
+          "Sì. Il bilancio ha prescritto quattro miliardi, senza impegnativa."
+        ],
+        "selection_reason": "Lega direttamente «coperture» alla contraddizione sanitaria delle liste d’attesa; un solo doppio senso, immediato e più breve delle alternative.",
+        "fact_anchor": "Il 12 dicembre 2026 Schillaci ha indicato l’obiettivo di quattro miliardi per la sanità, precisando che il Mef sta ancora definendo le coperture.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-13-sanita-coperture-lista-attesa.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Coperture in lista d’attesa",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio).\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: ANSA ha riportato il 12 dicembre 2026 che il ministro della Salute Orazio Schillaci ha indicato in quattro miliardi l’incremento complessivo previsto per la sanità, precisando che il Mef sta ancora lavorando alle coperture. Adnkronos e RaiNews hanno riferito separatamente il lavoro per finalizzare 600 milioni aggiuntivi rispetto ai 3,4 miliardi già considerati. Le risorse dovrebbero riguardare personale del Servizio sanitario nazionale, medicina territoriale e prevenzione. Il testo della manovra è ancora in esame parlamentare.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-13T09:30:30.082Z",
+      "image_generated_at": "2026-12-13T09:30:30.082Z",
+      "url": "/episodio/2026-12-13-sanita-coperture-lista-attesa/"
+    },
     {
       "date": "2026-12-12",
       "event_date": "2026-12-11",
@@ -5170,6 +5244,80 @@
     }
   ],
   "all": [
+    {
+      "date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "slug": "2026-12-14-g20-bilaterale-unilaterale",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "Reuters — Trump says he will meet the leaders of France and Italy at the G20",
+        "url": "https://www.reuters.com/world/europe/g20-gathering-trump-says-he-will-meet-with-leaders-france-italy-saudi-defense-2026-12-13/"
+      },
+      "sources": [
+        {
+          "name": "Reuters — Trump says he will meet the leaders of France and Italy at the G20",
+          "url": "https://www.reuters.com/world/europe/g20-gathering-trump-says-he-will-meet-with-leaders-france-italy-saudi-defense-2026-12-13/"
+        },
+        {
+          "name": "RaiNews — G20, Trump conferma che vedrà Meloni e Macron a Miami",
+          "url": "https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-1c3e935f-b5eb-4b6b-99c9-045771861c09.html"
+        },
+        {
+          "name": "Adnkronos — G20 a Miami, resta da definire il faccia a faccia Trump-Meloni",
+          "url": "https://www.adnkronos.com/internazionale/esteri/g20-vertice-miami-lavori-al-via-trump-meloni_JA75n8rn9YicfydlAAdr6"
+        },
+        {
+          "name": "Presidenza del Consiglio — Agenda: Vertice dei leader del G20, 14-15 dicembre",
+          "url": "https://www.governo.it/it"
+        }
+      ],
+      "title": "Il bilaterale unilaterale",
+      "headline": "Trump annuncia un incontro con Meloni al G20, mentre il faccia a faccia resta da definire nell’agenda italiana.",
+      "summary": "Nella notte tra il 13 e il 14 dicembre Donald Trump ha dichiarato che incontrerà Giorgia Meloni al G20 di Miami. Reuters e RaiNews hanno riportato l’annuncio. Adnkronos ha precisato che, dal lato italiano, il faccia a faccia non risultava ancora definito nell’agenda, mentre Palazzo Chigi conferma la partecipazione della presidente del Consiglio al vertice del 14 e 15 dicembre.",
+      "news_text": "Reuters ha riferito il 14 dicembre 2026 che Donald Trump ha annunciato incontri con i leader di Francia e Italia durante il G20 di Miami. RaiNews ha riportato separatamente la conferma del presidente statunitense. Adnkronos ha segnalato che il bilaterale con Giorgia Meloni non risultava ancora definito nell’agenda italiana, pur essendo stata espressa la disponibilità americana. La Presidenza del Consiglio indica la partecipazione di Meloni al vertice del 14 e 15 dicembre. Il fatto documentato è quindi l’annuncio statunitense, non l’avvenuto incontro.",
+      "question": "Trump annuncia il bilaterale con Meloni, ma dall’Italia resta ancora da definire?",
+      "answer": "Certo. È un bilaterale unilaterale.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio)",
+        "Donald Trump e Giorgia Meloni, rappresentazioni satiriche"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "Travaglio mostra due cartelline diplomatiche: una già timbrata «annunciato» sul lato americano e una ancora aperta sul lato italiano; la Suprema IA indica un tavolo bilaterale con una sola sedia occupata. Scena editoriale neutrale, con balloon tradizionali.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Certo. È un bilaterale unilaterale.",
+        "alternatives": [
+          "Certo. È un bilaterale unilaterale.",
+          "Sì. Per ora si incontrano soltanto le agende.",
+          "Certo. Il faccia a faccia ha una faccia sola.",
+          "Sì. L’incontro è confermato da metà tavolo.",
+          "Esatto. Due leader, una sola conferma."
+        ],
+        "selection_reason": "Rovescia direttamente la parola «bilaterale» nella contraddizione tra annuncio americano e agenda italiana; cinque parole, un solo passaggio e chiusura immediata.",
+        "fact_anchor": "Il 14 dicembre 2026 Reuters e RaiNews hanno riportato l’annuncio di Trump di un incontro con Meloni al G20; Adnkronos ha segnalato che il faccia a faccia non risultava ancora definito nell’agenda italiana.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-14-g20-bilaterale-unilaterale.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il bilaterale unilaterale",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio).\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Reuters ha riferito il 14 dicembre 2026 che Donald Trump ha annunciato incontri con i leader di Francia e Italia durante il G20 di Miami. RaiNews ha riportato separatamente la conferma del presidente statunitense. Adnkronos ha segnalato che il bilaterale con Giorgia Meloni non risultava ancora definito nell’agenda italiana, pur essendo stata espressa la disponibilità americana. La Presidenza del Consiglio indica la partecipazione di Meloni al vertice del 14 e 15 dicembre. Il fatto documentato è quindi l’annuncio statunitense, non l’avvenuto incontro.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-14T09:26:31.595Z",
+      "image_generated_at": "2026-12-14T09:26:31.595Z",
+      "url": "/episodio/2026-12-14-g20-bilaterale-unilaterale/"
+    },
     {
       "date": "2026-12-13",
       "event_date": "2026-12-12",
