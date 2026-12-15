@@ -1,79 +1,148 @@
 {
   "current": {
-    "date": "2026-12-14",
+    "date": "2026-12-15",
     "event_date": "2026-12-14",
-    "slug": "2026-12-14-g20-bilaterale-unilaterale",
+    "slug": "2026-12-15-conte-schlein-compromesso-rinviato",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
     "source": {
-      "name": "Reuters — Trump says he will meet the leaders of France and Italy at the G20",
-      "url": "https://www.reuters.com/world/europe/g20-gathering-trump-says-he-will-meet-with-leaders-france-italy-saudi-defense-2026-12-13/"
+      "name": "Agenzia Vista — riprese delle dichiarazioni di Conte e Schlein dopo l’incontro",
+      "url": "https://www.agenziavista.it/slider/conte-e-schlein-dopo-incontro-su-ucraina-volonta-ferrea-di-andare-avanti-insieme/?lng=ita"
     },
     "sources": [
       {
-        "name": "Reuters — Trump says he will meet the leaders of France and Italy at the G20",
-        "url": "https://www.reuters.com/world/europe/g20-gathering-trump-says-he-will-meet-with-leaders-france-italy-saudi-defense-2026-12-13/"
+        "name": "Agenzia Vista — fonte primaria, riprese delle dichiarazioni al termine dell’incontro",
+        "url": "https://www.agenziavista.it/slider/conte-e-schlein-dopo-incontro-su-ucraina-volonta-ferrea-di-andare-avanti-insieme/?lng=ita"
       },
       {
-        "name": "RaiNews — G20, Trump conferma che vedrà Meloni e Macron a Miami",
-        "url": "https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-1c3e935f-b5eb-4b6b-99c9-045771861c09.html"
+        "name": "ANSA — resoconto dell’incontro e dell’esito",
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/14/conte-schlein-il-lavoro-costruttivo-prosegue-ce-volonta-di-andare-avanti-insieme_dd46973d-0644-4d0d-947a-0818fad54596.html"
       },
       {
-        "name": "Adnkronos — G20 a Miami, resta da definire il faccia a faccia Trump-Meloni",
-        "url": "https://www.adnkronos.com/internazionale/esteri/g20-vertice-miami-lavori-al-via-trump-meloni_JA75n8rn9YicfydlAAdr6"
-      },
-      {
-        "name": "Presidenza del Consiglio — Agenda: Vertice dei leader del G20, 14-15 dicembre",
-        "url": "https://www.governo.it/it"
+        "name": "la Repubblica — resoconto indipendente dell’incontro",
+        "url": "https://www.repubblica.it/politica/2026/12/14/news/schlein_conte_riunione_campo_largo_ucraina_primarie-425795699/"
       }
     ],
-    "title": "Il bilaterale unilaterale",
-    "headline": "Trump annuncia un incontro con Meloni al G20, mentre il faccia a faccia resta da definire nell’agenda italiana.",
-    "summary": "Nella notte tra il 13 e il 14 dicembre Donald Trump ha dichiarato che incontrerà Giorgia Meloni al G20 di Miami. Reuters e RaiNews hanno riportato l’annuncio. Adnkronos ha precisato che, dal lato italiano, il faccia a faccia non risultava ancora definito nell’agenda, mentre Palazzo Chigi conferma la partecipazione della presidente del Consiglio al vertice del 14 e 15 dicembre.",
-    "news_text": "Reuters ha riferito il 14 dicembre 2026 che Donald Trump ha annunciato incontri con i leader di Francia e Italia durante il G20 di Miami. RaiNews ha riportato separatamente la conferma del presidente statunitense. Adnkronos ha segnalato che il bilaterale con Giorgia Meloni non risultava ancora definito nell’agenda italiana, pur essendo stata espressa la disponibilità americana. La Presidenza del Consiglio indica la partecipazione di Meloni al vertice del 14 e 15 dicembre. Il fatto documentato è quindi l’annuncio statunitense, non l’avvenuto incontro.",
-    "question": "Trump annuncia il bilaterale con Meloni, ma dall’Italia resta ancora da definire?",
-    "answer": "Certo. È un bilaterale unilaterale.",
+    "title": "Travaglio & la Suprema IA",
+    "headline": "Quattro ore e mezza, un compromesso rinviato",
+    "summary": "Il 14 dicembre Conte e Schlein si sono incontrati alla Camera per oltre quattro ore. Hanno detto che il lavoro prosegue e che vogliono andare avanti insieme; l’intesa non è stata annunciata.",
+    "news_text": "L’incontro tra Giuseppe Conte ed Elly Schlein alla Camera è durato circa quattro ore e mezza. Al termine, entrambi hanno parlato di lavoro che prosegue e di volontà di andare avanti insieme; il confronto sarebbe continuato nei giorni successivi.",
+    "question": "Conte e Schlein, dopo quattro ore e mezza di incontro, hanno detto che il lavoro continua. Che accordo hanno trovato?",
+    "answer": "Il compromesso è rinviare il compromesso.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
-      "Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio)",
-      "Donald Trump e Giorgia Meloni, rappresentazioni satiriche"
+      "Marco Travaglio, rappresentazione satirica"
     ],
-    "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+    "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità.",
     "edition": "daily",
-    "visual_context": "Travaglio mostra due cartelline diplomatiche: una già timbrata «annunciato» sul lato americano e una ancora aperta sul lato italiano; la Suprema IA indica un tavolo bilaterale con una sola sedia occupata. Scena editoriale neutrale, con balloon tradizionali.",
+    "visual_context": "Due fumetti essenziali: Travaglio pone la domanda; la Suprema IA risponde. Nessuna citazione inventata è attribuita a persone reali.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
-      "selected_answer": "Certo. È un bilaterale unilaterale.",
-      "alternatives": [
-        "Certo. È un bilaterale unilaterale.",
-        "Sì. Per ora si incontrano soltanto le agende.",
-        "Certo. Il faccia a faccia ha una faccia sola.",
-        "Sì. L’incontro è confermato da metà tavolo.",
-        "Esatto. Due leader, una sola conferma."
-      ],
-      "selection_reason": "Rovescia direttamente la parola «bilaterale» nella contraddizione tra annuncio americano e agenda italiana; cinque parole, un solo passaggio e chiusura immediata.",
-      "fact_anchor": "Il 14 dicembre 2026 Reuters e RaiNews hanno riportato l’annuncio di Trump di un incontro con Meloni al G20; Adnkronos ha segnalato che il faccia a faccia non risultava ancora definito nell’agenda italiana.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
-      "twist_count": 1
+      "twist_count": 1,
+      "alternatives": [
+        "Hanno trovato un punto d’incontro: fissare il prossimo incontro.",
+        "Il compromesso è rinviare il compromesso.",
+        "L’intesa è in istruttoria: si aggiorna domani.",
+        "Anche la mia IA ha concluso: «Riprova domani». Almeno io ci metto un secondo.",
+        "Dopo quattro ore, il tavolo ha chiesto di essere riconvocato."
+      ],
+      "selected_answer": "Il compromesso è rinviare il compromesso.",
+      "selection_reason": "È il rovesciamento più immediato: trasforma la prosecuzione del confronto nel suo stesso compromesso, senza aggiungere fatti o richiedere spiegazioni.",
+      "fact_anchor": "L’incontro del 14 dicembre è durato circa quattro ore e mezza; al termine i due leader hanno detto che il lavoro prosegue, senza annunciare un’intesa."
     },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-12-14-g20-bilaterale-unilaterale.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il bilaterale unilaterale",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio).\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Reuters ha riferito il 14 dicembre 2026 che Donald Trump ha annunciato incontri con i leader di Francia e Italia durante il G20 di Miami. RaiNews ha riportato separatamente la conferma del presidente statunitense. Adnkronos ha segnalato che il bilaterale con Giorgia Meloni non risultava ancora definito nell’agenda italiana, pur essendo stata espressa la disponibilità americana. La Presidenza del Consiglio indica la partecipazione di Meloni al vertice del 14 e 15 dicembre. Il fatto documentato è quindi l’annuncio statunitense, non l’avvenuto incontro.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-12-15-conte-schlein-compromesso-rinviato.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Travaglio & la Suprema IA",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: L’incontro tra Giuseppe Conte ed Elly Schlein alla Camera è durato circa quattro ore e mezza. Al termine, entrambi hanno parlato di lavoro che prosegue e di volontà di andare avanti insieme; il confronto sarebbe continuato nei giorni successivi.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-12-14T09:26:31.595Z",
-    "image_generated_at": "2026-12-14T09:26:31.595Z",
-    "url": "/episodio/2026-12-14-g20-bilaterale-unilaterale/"
+    "published_at": "2026-12-15T06:33:54.521Z",
+    "image_generated_at": "2026-12-15T06:33:54.521Z",
+    "url": "/episodio/2026-12-15-conte-schlein-compromesso-rinviato/"
   },
   "archive": [
+    {
+      "date": "2026-12-14",
+      "event_date": "2026-12-14",
+      "slug": "2026-12-14-g20-bilaterale-unilaterale",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "Reuters — Trump says he will meet the leaders of France and Italy at the G20",
+        "url": "https://www.reuters.com/world/europe/g20-gathering-trump-says-he-will-meet-with-leaders-france-italy-saudi-defense-2026-12-13/"
+      },
+      "sources": [
+        {
+          "name": "Reuters — Trump says he will meet the leaders of France and Italy at the G20",
+          "url": "https://www.reuters.com/world/europe/g20-gathering-trump-says-he-will-meet-with-leaders-france-italy-saudi-defense-2026-12-13/"
+        },
+        {
+          "name": "RaiNews — G20, Trump conferma che vedrà Meloni e Macron a Miami",
+          "url": "https://www.rainews.it/maratona/2026/12/g20-von-der-leyen-costa-e-burnham-in-sala-per-putin-per-condannare-linvasione-1c3e935f-b5eb-4b6b-99c9-045771861c09.html"
+        },
+        {
+          "name": "Adnkronos — G20 a Miami, resta da definire il faccia a faccia Trump-Meloni",
+          "url": "https://www.adnkronos.com/internazionale/esteri/g20-vertice-miami-lavori-al-via-trump-meloni_JA75n8rn9YicfydlAAdr6"
+        },
+        {
+          "name": "Presidenza del Consiglio — Agenda: Vertice dei leader del G20, 14-15 dicembre",
+          "url": "https://www.governo.it/it"
+        }
+      ],
+      "title": "Il bilaterale unilaterale",
+      "headline": "Trump annuncia un incontro con Meloni al G20, mentre il faccia a faccia resta da definire nell’agenda italiana.",
+      "summary": "Nella notte tra il 13 e il 14 dicembre Donald Trump ha dichiarato che incontrerà Giorgia Meloni al G20 di Miami. Reuters e RaiNews hanno riportato l’annuncio. Adnkronos ha precisato che, dal lato italiano, il faccia a faccia non risultava ancora definito nell’agenda, mentre Palazzo Chigi conferma la partecipazione della presidente del Consiglio al vertice del 14 e 15 dicembre.",
+      "news_text": "Reuters ha riferito il 14 dicembre 2026 che Donald Trump ha annunciato incontri con i leader di Francia e Italia durante il G20 di Miami. RaiNews ha riportato separatamente la conferma del presidente statunitense. Adnkronos ha segnalato che il bilaterale con Giorgia Meloni non risultava ancora definito nell’agenda italiana, pur essendo stata espressa la disponibilità americana. La Presidenza del Consiglio indica la partecipazione di Meloni al vertice del 14 e 15 dicembre. Il fatto documentato è quindi l’annuncio statunitense, non l’avvenuto incontro.",
+      "question": "Trump annuncia il bilaterale con Meloni, ma dall’Italia resta ancora da definire?",
+      "answer": "Certo. È un bilaterale unilaterale.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio)",
+        "Donald Trump e Giorgia Meloni, rappresentazioni satiriche"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "Travaglio mostra due cartelline diplomatiche: una già timbrata «annunciato» sul lato americano e una ancora aperta sul lato italiano; la Suprema IA indica un tavolo bilaterale con una sola sedia occupata. Scena editoriale neutrale, con balloon tradizionali.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Certo. È un bilaterale unilaterale.",
+        "alternatives": [
+          "Certo. È un bilaterale unilaterale.",
+          "Sì. Per ora si incontrano soltanto le agende.",
+          "Certo. Il faccia a faccia ha una faccia sola.",
+          "Sì. L’incontro è confermato da metà tavolo.",
+          "Esatto. Due leader, una sola conferma."
+        ],
+        "selection_reason": "Rovescia direttamente la parola «bilaterale» nella contraddizione tra annuncio americano e agenda italiana; cinque parole, un solo passaggio e chiusura immediata.",
+        "fact_anchor": "Il 14 dicembre 2026 Reuters e RaiNews hanno riportato l’annuncio di Trump di un incontro con Meloni al G20; Adnkronos ha segnalato che il faccia a faccia non risultava ancora definito nell’agenda italiana.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-14-g20-bilaterale-unilaterale.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il bilaterale unilaterale",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica (non citazione del vero Marco Travaglio).\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Reuters ha riferito il 14 dicembre 2026 che Donald Trump ha annunciato incontri con i leader di Francia e Italia durante il G20 di Miami. RaiNews ha riportato separatamente la conferma del presidente statunitense. Adnkronos ha segnalato che il bilaterale con Giorgia Meloni non risultava ancora definito nell’agenda italiana, pur essendo stata espressa la disponibilità americana. La Presidenza del Consiglio indica la partecipazione di Meloni al vertice del 14 e 15 dicembre. Il fatto documentato è quindi l’annuncio statunitense, non l’avvenuto incontro.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-14T09:26:31.595Z",
+      "image_generated_at": "2026-12-14T09:26:31.595Z",
+      "url": "/episodio/2026-12-14-g20-bilaterale-unilaterale/"
+    },
     {
       "date": "2026-12-13",
       "event_date": "2026-12-12",
