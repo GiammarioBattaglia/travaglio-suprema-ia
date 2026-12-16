@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-16",
+  "event_date": "2026-12-15",
+  "slug": "2026-12-16-manovra-banche-aumento-conto",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "ANSA — emendamento governativo sulla tassazione di banche e assicurazioni",
+    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/15/emendamento-governo-cancella-laumento-dellires-per-banche-e-assicurazioni_9ec78197-aac7-45b7-aa95-e23806b13675.html"
+  },
+  "sources": [
+    {
+      "name": "ANSA — soppressione dell’aumento di tre punti e nuova disciplina delle deduzioni",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/15/emendamento-governo-cancella-laumento-dellires-per-banche-e-assicurazioni_9ec78197-aac7-45b7-aa95-e23806b13675.html"
+    },
+    {
+      "name": "Reuters — stima del maggiore gettito 2027 dal settore finanziario",
+      "url": "https://www.reuters.com/business/finance/italy-collect-an-extra-555-mln-financial-sector-2027-2026-12-15/"
+    },
+    {
+      "name": "Adnkronos — pacchetto di sette emendamenti governativi alla manovra",
+      "url": "https://www.adnkronos.com/economia/manovra-emendamenti-governo-pensioni-banche-tfr_3kFJB0R4pupvetMxp9A3H1"
+    }
+  ],
+  "title": "Travaglio & la Suprema IA",
+  "headline": "Banche, salta l’aumento ma cresce il gettito",
+  "summary": "Il 15 dicembre il governo ha depositato emendamenti alla manovra che eliminano l’aumento fiscale di tre punti previsto per banche e assicurazioni e modificano le deduzioni. Reuters stima per il 2027 un gettito dal settore superiore di 555 milioni di euro.",
+  "news_text": "Gli emendamenti governativi alla legge di bilancio cambiano il prelievo su banche e assicurazioni: viene eliminato l’aumento fiscale di tre punti previsto dal testo e viene introdotta una stretta sulla deducibilità di alcuni costi. Secondo Reuters, il nuovo assetto dovrebbe generare nel 2027 circa 555 milioni di euro in più rispetto alla versione precedente.",
+  "question": "Il governo cancella l’aumento fiscale alle banche, ma conta di incassare di più. Come?",
+  "answer": "Toglie l’aumento e lascia il conto.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità.",
+  "edition": "daily",
+  "visual_context": "Due fumetti essenziali: il personaggio satirico di Travaglio espone il fatto; la Suprema IA risponde. Nessuna frase inventata è attribuita al vero Marco Travaglio.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1,
+    "alternatives": [
+      "Toglie l’aumento e lascia il conto.",
+      "L’aliquota scende. Il conto sale.",
+      "La tassa sparisce; la ricevuta resta.",
+      "Niente aumento: il conto è già aumentato."
+    ],
+    "selected_answer": "Toglie l’aumento e lascia il conto.",
+    "selection_reason": "È la più breve e immediata: rovescia la cancellazione dell’aumento nel doppio senso bancario di «conto», senza aggiungere fatti.",
+    "fact_anchor": "Il governo ha eliminato l’aumento fiscale di tre punti previsto per banche e assicurazioni, sostituendolo con modifiche alle deduzioni; Reuters stima 555 milioni di euro di gettito aggiuntivo nel 2027."
+  }
+}
