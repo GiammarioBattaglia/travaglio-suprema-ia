@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-18",
+  "event_date": "2026-12-17",
+  "slug": "2026-12-18-manovra-rinvio-gia-approvato",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "Camera dei deputati — convocazioni della V Commissione",
+    "url": "https://mobile.camera.it/convocazioni-commissioni-permanenti/convocazioni?idlegislatura=19&shadow_organo_parlamentare=3505"
+  },
+  "sources": [
+    {
+      "name": "Camera dei deputati — convocazioni della V Commissione (fonte primaria)",
+      "url": "https://mobile.camera.it/convocazioni-commissioni-permanenti/convocazioni?idlegislatura=19&shadow_organo_parlamentare=3505"
+    },
+    {
+      "name": "ANSA — Manovra: ancora nessun voto oggi in commissione, nuovo rinvio della seduta alle 18.30",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/17/manovra-ancora-nessun-voto-oggi-in-commissione-nuovo-rinvio-della-seduta_60733e51-f020-4442-b130-5d490c5e70e4.html"
+    },
+    {
+      "name": "RaiNews — Slitta ancora l'esame della manovra alla Camera",
+      "url": "https://www.rainews.it/amp/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html"
+    }
+  ],
+  "title": "La misura già approvata",
+  "headline": "La commissione Bilancio rinvia l’avvio dell’esame della manovra",
+  "summary": "Il 17 dicembre l’avvio dell’esame della manovra in Commissione Bilancio è stato rinviato più volte, in attesa di emendamenti e riformulazioni. La Camera ha aggiornato la convocazione alle 18.30; ANSA e RaiNews hanno riferito dei ritardi. ([mobile.camera.it](https://mobile.camera.it/convocazioni-commissioni-permanenti/convocazioni?idlegislatura=19&shadow_organo_parlamentare=3505&utm_source=openai))",
+  "news_text": "Fatto verificato: la Commissione Bilancio della Camera ha rinviato più volte l’avvio dell’esame della manovra, mentre attendeva emendamenti e riformulazioni. La convocazione ufficiale è stata aggiornata alle 18.30. ([mobile.camera.it](https://mobile.camera.it/convocazioni-commissioni-permanenti/convocazioni?idlegislatura=19&shadow_organo_parlamentare=3505&utm_source=openai))",
+  "question": "La commissione Bilancio ha rinviato l’esame della manovra aspettando gli emendamenti: che cosa ha già approvato?",
+  "answer": "Il rinvio: è l’unica misura della manovra già approvata.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità.",
+  "edition": "daily",
+  "visual_context": "Un calendario parlamentare mostra la convocazione delle 18.30; accanto, la Suprema IA indica la casella «rinvio» già spuntata.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1,
+    "alternatives": [
+      "Il rinvio: è l’unica misura della manovra già approvata.",
+      "Il calendario: finalmente un testo senza emendamenti.",
+      "Ha approvato l’attesa: non richiedeva copertura.",
+      "Un emendamento al calendario, per rinviare anche il prossimo rinvio.",
+      "La seduta slitta; almeno il rinvio è arrivato puntuale."
+    ],
+    "selected_answer": "Il rinvio: è l’unica misura della manovra già approvata.",
+    "selection_reason": "Scelta per il rovesciamento immediato tra l’esame rinviato e una misura che risulta già «approvata», senza bisogno di spiegazioni.",
+    "fact_anchor": "Il 17 dicembre 2026 la Commissione Bilancio della Camera ha aggiornato la convocazione delle 18.30; ANSA ha riferito i rinvii dell’avvio in attesa di emendamenti e riformulazioni."
+  }
+}
