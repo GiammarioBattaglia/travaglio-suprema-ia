@@ -31,8 +31,9 @@
   "question": "Dopo 17 ore, la commissione Bilancio ha dato il via libera alla manovra: è arrivata?",
   "answer": "No: ha solo trovato il prossimo semaforo.",
   "characters": [
-    "Marco Travaglio, rappresentazione satirica",
-    "Suprema IA"
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica"
   ],
   "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
   "edition": "daily",
