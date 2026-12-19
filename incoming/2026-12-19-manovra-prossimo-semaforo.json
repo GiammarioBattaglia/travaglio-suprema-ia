@@ -1,0 +1,57 @@
+{
+  "date": "2026-12-19",
+  "event_date": "2026-12-19",
+  "slug": "2026-12-19-manovra-prossimo-semaforo",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "ANSA — Ok della commissione Bilancio alla manovra, domani in Aula",
+    "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_d5db3131-2877-447d-9374-ff1add2e0f24.html"
+  },
+  "sources": [
+    {
+      "name": "ANSA — via libera della Commissione Bilancio e passaggio in Aula",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_d5db3131-2877-447d-9374-ff1add2e0f24.html"
+    },
+    {
+      "name": "Agenzia Nova — via libera dopo una maratona di 17 ore",
+      "url": "https://www.agenzianova.com/news/legge-bilancio-via-libera-della-commissione-della-camera/"
+    },
+    {
+      "name": "Camera dei deputati — agenda dei lavori sul disegno di legge di bilancio 2027",
+      "url": "https://www.camera.it/Leg19/76?active_tab_3806=4184&ldt-d=21-09-2026&s-d=1"
+    }
+  ],
+  "title": "Il prossimo semaforo",
+  "headline": "La Commissione Bilancio dà il via libera alla manovra, ora attesa in Aula",
+  "summary": "Il 19 dicembre, dopo una maratona di 17 ore, la Commissione Bilancio della Camera ha dato mandato ai relatori sul disegno di legge di bilancio 2027. Il testo è atteso in Aula domenica alle 16.",
+  "news_text": "Fatto verificato: la Commissione Bilancio della Camera ha concluso l’esame della manovra e dato mandato ai relatori dopo una maratona di 17 ore. Il disegno di legge deve ora proseguire il suo iter in Aula, dove la discussione generale è prevista domenica alle 16.",
+  "question": "Dopo 17 ore, la commissione Bilancio ha dato il via libera alla manovra: è arrivata?",
+  "answer": "No: ha solo trovato il prossimo semaforo.",
+  "characters": [
+    "Marco Travaglio, rappresentazione satirica",
+    "Suprema IA"
+  ],
+  "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "La rappresentazione satirica di Travaglio indica un semaforo parlamentare appena diventato verde; davanti alla Suprema IA se ne vede subito un altro, con l’Aula sullo sfondo. Due balloon tradizionali, scena pulita e immediata.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "No: ha solo trovato il prossimo semaforo.",
+    "alternatives": [
+      "No: ha solo trovato il prossimo semaforo.",
+      "Via libera: fino al prossimo via libera.",
+      "È arrivata al traguardo della prossima partenza.",
+      "Ha finito la maratona. Ora comincia il percorso."
+    ],
+    "selection_reason": "La parola «via libera» diventa subito un semaforo: un solo rovesciamento visivo, comprensibile senza contesto aggiuntivo.",
+    "fact_anchor": "Il 19 dicembre 2026 la Commissione Bilancio della Camera ha dato mandato ai relatori dopo 17 ore di lavori; il testo è atteso in Aula domenica alle 16.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
