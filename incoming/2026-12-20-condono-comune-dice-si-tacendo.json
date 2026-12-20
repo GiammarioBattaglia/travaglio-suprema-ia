@@ -1,0 +1,58 @@
+{
+  "date": "2026-12-20",
+  "event_date": "2026-12-19",
+  "slug": "2026-12-20-condono-comune-dice-si-tacendo",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "ANSA — Meloni: nessun condono per nuovi abusi, silenzio-assenso sulle pratiche pendenti",
+    "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_f9cb6680-796f-4e0f-a9cc-1f26c55601c4.html"
+  },
+  "sources": [
+    {
+      "name": "ANSA — dichiarazioni della premier e procedura del silenzio-assenso",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_f9cb6680-796f-4e0f-a9cc-1f26c55601c4.html"
+    },
+    {
+      "name": "RaiNews — misura sulle pratiche pendenti e dichiarazioni di Meloni",
+      "url": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html"
+    },
+    {
+      "name": "Adnkronos — nessun nuovo condono e tempi del silenzio-assenso",
+      "url": "https://www.adnkronos.com/politica/manovra-condono-sanatoria-meloni_18JPI6zE0qgoHzjY24OyeH"
+    }
+  ],
+  "title": "Il Comune dice sì stando zitto",
+  "headline": "Meloni: nessun nuovo condono; silenzio-assenso sulle vecchie pratiche",
+  "summary": "Il 19 dicembre Giorgia Meloni ha dichiarato che la misura inserita nella manovra non introduce un nuovo condono, ma punta a chiudere oltre quattro milioni di pratiche relative ai condoni del 1985, 1994 e 2003. Se il Comune non risponde entro 12 o 24 mesi, opera il silenzio-assenso, con le esclusioni previste per sicurezza, territorio e altri impedimenti.",
+  "news_text": "Fatto verificato: la misura riguarda domande già presentate in base ai condoni del 1985, 1994 e 2003. Gli interessati potranno riattivare la pratica entro la fine del 2027; i Comuni avranno 12 mesi, o 24 nei casi più complessi, per rispondere. Decorso il termine senza risposta, si applicherà il silenzio-assenso, salvo le esclusioni stabilite dal testo.",
+  "question": "La premier dice «nessun nuovo condono», ma se il Comune tace scatta il sì?",
+  "answer": "Non è un condono: è il Comune che dice sì stando zitto.",
+  "characters": [
+    "Marco Travaglio, rappresentazione satirica",
+    "Suprema IA"
+  ],
+  "satire_notice": "Satira indipendente. La domanda del personaggio satirico e la risposta della Suprema IA sono invenzioni umoristiche; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "La rappresentazione satirica di Travaglio mostra una pratica edilizia davanti allo sportello comunale chiuso; la Suprema IA indica un grande timbro «sì» che scende mentre dietro lo sportello nessuno parla. Due balloon tradizionali, scena pulita.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Non è un condono: è il Comune che dice sì stando zitto.",
+    "alternatives": [
+      "Non è un condono: è il Comune che dice sì stando zitto.",
+      "È silenzio-assenso: la pratica parla quando il Comune tace.",
+      "Nessun condono: soltanto un sì pronunciato dal silenzio.",
+      "Il Comune non risponde. La pratica, invece, si sente approvata.",
+      "Dopo quarant’anni, anche il silenzio ha ottenuto una firma."
+    ],
+    "selection_reason": "Rovescia in un solo passaggio il silenzio-assenso: il Comune esprime un sì proprio non dicendo nulla.",
+    "fact_anchor": "Il 19 dicembre 2026 la premier ha spiegato che, per le vecchie pratiche dei condoni 1985, 1994 e 2003, dopo 12 o 24 mesi senza risposta comunale opera il silenzio-assenso, salve le esclusioni previste.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
