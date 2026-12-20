@@ -1,56 +1,57 @@
 {
   "current": {
-    "date": "2026-12-19",
+    "date": "2026-12-20",
     "event_date": "2026-12-19",
-    "slug": "2026-12-19-manovra-prossimo-semaforo",
+    "slug": "2026-12-20-condono-comune-dice-si-tacendo",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
     "source": {
-      "name": "ANSA — Ok della commissione Bilancio alla manovra, domani in Aula",
-      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_d5db3131-2877-447d-9374-ff1add2e0f24.html"
+      "name": "ANSA — Meloni: nessun condono per nuovi abusi, silenzio-assenso sulle pratiche pendenti",
+      "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_f9cb6680-796f-4e0f-a9cc-1f26c55601c4.html"
     },
     "sources": [
       {
-        "name": "ANSA — via libera della Commissione Bilancio e passaggio in Aula",
-        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_d5db3131-2877-447d-9374-ff1add2e0f24.html"
+        "name": "ANSA — dichiarazioni della premier e procedura del silenzio-assenso",
+        "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_f9cb6680-796f-4e0f-a9cc-1f26c55601c4.html"
       },
       {
-        "name": "Agenzia Nova — via libera dopo una maratona di 17 ore",
-        "url": "https://www.agenzianova.com/news/legge-bilancio-via-libera-della-commissione-della-camera/"
+        "name": "RaiNews — misura sulle pratiche pendenti e dichiarazioni di Meloni",
+        "url": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html"
       },
       {
-        "name": "Camera dei deputati — agenda dei lavori sul disegno di legge di bilancio 2027",
-        "url": "https://www.camera.it/Leg19/76?active_tab_3806=4184&ldt-d=21-09-2026&s-d=1"
+        "name": "Adnkronos — nessun nuovo condono e tempi del silenzio-assenso",
+        "url": "https://www.adnkronos.com/politica/manovra-condono-sanatoria-meloni_18JPI6zE0qgoHzjY24OyeH"
       }
     ],
-    "title": "Il prossimo semaforo",
-    "headline": "La Commissione Bilancio dà il via libera alla manovra, ora attesa in Aula",
-    "summary": "Il 19 dicembre, dopo una maratona di 17 ore, la Commissione Bilancio della Camera ha dato mandato ai relatori sul disegno di legge di bilancio 2027. Il testo è atteso in Aula domenica alle 16.",
-    "news_text": "Fatto verificato: la Commissione Bilancio della Camera ha concluso l’esame della manovra e dato mandato ai relatori dopo una maratona di 17 ore. Il disegno di legge deve ora proseguire il suo iter in Aula, dove la discussione generale è prevista domenica alle 16.",
-    "question": "Dopo 17 ore, la commissione Bilancio ha dato il via libera alla manovra: è arrivata?",
-    "answer": "No: ha solo trovato il prossimo semaforo.",
+    "title": "Il Comune dice sì stando zitto",
+    "headline": "Meloni: nessun nuovo condono; silenzio-assenso sulle vecchie pratiche",
+    "summary": "Il 19 dicembre Giorgia Meloni ha dichiarato che la misura inserita nella manovra non introduce un nuovo condono, ma punta a chiudere oltre quattro milioni di pratiche relative ai condoni del 1985, 1994 e 2003. Se il Comune non risponde entro 12 o 24 mesi, opera il silenzio-assenso, con le esclusioni previste per sicurezza, territorio e altri impedimenti.",
+    "news_text": "Fatto verificato: la misura riguarda domande già presentate in base ai condoni del 1985, 1994 e 2003. Gli interessati potranno riattivare la pratica entro la fine del 2027; i Comuni avranno 12 mesi, o 24 nei casi più complessi, per rispondere. Decorso il termine senza risposta, si applicherà il silenzio-assenso, salvo le esclusioni stabilite dal testo.",
+    "question": "La premier dice «nessun nuovo condono», ma se il Comune tace scatta il sì?",
+    "answer": "Non è un condono: è il Comune che dice sì stando zitto.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
       "Marco Travaglio, rappresentazione satirica"
     ],
-    "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+    "satire_notice": "Satira indipendente. La domanda del personaggio satirico e la risposta della Suprema IA sono invenzioni umoristiche; nessuna frase è attribuita al vero Marco Travaglio.",
     "edition": "daily",
-    "visual_context": "La rappresentazione satirica di Travaglio indica un semaforo parlamentare appena diventato verde; davanti alla Suprema IA se ne vede subito un altro, con l’Aula sullo sfondo. Due balloon tradizionali, scena pulita e immediata.",
+    "visual_context": "La rappresentazione satirica di Travaglio mostra una pratica edilizia davanti allo sportello comunale chiuso; la Suprema IA indica un grande timbro «sì» che scende mentre dietro lo sportello nessuno parla. Due balloon tradizionali, scena pulita.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
-      "selected_answer": "No: ha solo trovato il prossimo semaforo.",
+      "selected_answer": "Non è un condono: è il Comune che dice sì stando zitto.",
       "alternatives": [
-        "No: ha solo trovato il prossimo semaforo.",
-        "Via libera: fino al prossimo via libera.",
-        "È arrivata al traguardo della prossima partenza.",
-        "Ha finito la maratona. Ora comincia il percorso."
+        "Non è un condono: è il Comune che dice sì stando zitto.",
+        "È silenzio-assenso: la pratica parla quando il Comune tace.",
+        "Nessun condono: soltanto un sì pronunciato dal silenzio.",
+        "Il Comune non risponde. La pratica, invece, si sente approvata.",
+        "Dopo quarant’anni, anche il silenzio ha ottenuto una firma."
       ],
-      "selection_reason": "La parola «via libera» diventa subito un semaforo: un solo rovesciamento visivo, comprensibile senza contesto aggiuntivo.",
-      "fact_anchor": "Il 19 dicembre 2026 la Commissione Bilancio della Camera ha dato mandato ai relatori dopo 17 ore di lavori; il testo è atteso in Aula domenica alle 16.",
+      "selection_reason": "Rovescia in un solo passaggio il silenzio-assenso: il Comune esprime un sì proprio non dicendo nulla.",
+      "fact_anchor": "Il 19 dicembre 2026 la premier ha spiegato che, per le vecchie pratiche dei condoni 1985, 1994 e 2003, dopo 12 o 24 mesi senza risposta comunale opera il silenzio-assenso, salve le esclusioni previste.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
@@ -58,16 +59,84 @@
     },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-12-19-manovra-prossimo-semaforo.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il prossimo semaforo",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Fatto verificato: la Commissione Bilancio della Camera ha concluso l’esame della manovra e dato mandato ai relatori dopo una maratona di 17 ore. Il disegno di legge deve ora proseguire il suo iter in Aula, dove la discussione generale è prevista domenica alle 16.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-12-20-condono-comune-dice-si-tacendo.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il Comune dice sì stando zitto",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Fatto verificato: la misura riguarda domande già presentate in base ai condoni del 1985, 1994 e 2003. Gli interessati potranno riattivare la pratica entro la fine del 2027; i Comuni avranno 12 mesi, o 24 nei casi più complessi, per rispondere. Decorso il termine senza risposta, si applicherà il silenzio-assenso, salvo le esclusioni stabilite dal testo.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-12-19T09:30:42.735Z",
-    "image_generated_at": "2026-12-19T09:30:42.736Z",
-    "url": "/episodio/2026-12-19-manovra-prossimo-semaforo/"
+    "published_at": "2026-12-20T09:28:01.559Z",
+    "image_generated_at": "2026-12-20T09:28:01.560Z",
+    "url": "/episodio/2026-12-20-condono-comune-dice-si-tacendo/"
   },
   "archive": [
+    {
+      "date": "2026-12-19",
+      "event_date": "2026-12-19",
+      "slug": "2026-12-19-manovra-prossimo-semaforo",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "ANSA — Ok della commissione Bilancio alla manovra, domani in Aula",
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_d5db3131-2877-447d-9374-ff1add2e0f24.html"
+      },
+      "sources": [
+        {
+          "name": "ANSA — via libera della Commissione Bilancio e passaggio in Aula",
+          "url": "https://www.ansa.it/sito/notizie/economia/2026/12/19/ok-della-commissione-bilancio-alla-manovra-domani-in-aula_d5db3131-2877-447d-9374-ff1add2e0f24.html"
+        },
+        {
+          "name": "Agenzia Nova — via libera dopo una maratona di 17 ore",
+          "url": "https://www.agenzianova.com/news/legge-bilancio-via-libera-della-commissione-della-camera/"
+        },
+        {
+          "name": "Camera dei deputati — agenda dei lavori sul disegno di legge di bilancio 2027",
+          "url": "https://www.camera.it/Leg19/76?active_tab_3806=4184&ldt-d=21-09-2026&s-d=1"
+        }
+      ],
+      "title": "Il prossimo semaforo",
+      "headline": "La Commissione Bilancio dà il via libera alla manovra, ora attesa in Aula",
+      "summary": "Il 19 dicembre, dopo una maratona di 17 ore, la Commissione Bilancio della Camera ha dato mandato ai relatori sul disegno di legge di bilancio 2027. Il testo è atteso in Aula domenica alle 16.",
+      "news_text": "Fatto verificato: la Commissione Bilancio della Camera ha concluso l’esame della manovra e dato mandato ai relatori dopo una maratona di 17 ore. Il disegno di legge deve ora proseguire il suo iter in Aula, dove la discussione generale è prevista domenica alle 16.",
+      "question": "Dopo 17 ore, la commissione Bilancio ha dato il via libera alla manovra: è arrivata?",
+      "answer": "No: ha solo trovato il prossimo semaforo.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. Dialoghi e scene sono invenzioni umoristiche ispirate all’attualità; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "La rappresentazione satirica di Travaglio indica un semaforo parlamentare appena diventato verde; davanti alla Suprema IA se ne vede subito un altro, con l’Aula sullo sfondo. Due balloon tradizionali, scena pulita e immediata.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "No: ha solo trovato il prossimo semaforo.",
+        "alternatives": [
+          "No: ha solo trovato il prossimo semaforo.",
+          "Via libera: fino al prossimo via libera.",
+          "È arrivata al traguardo della prossima partenza.",
+          "Ha finito la maratona. Ora comincia il percorso."
+        ],
+        "selection_reason": "La parola «via libera» diventa subito un semaforo: un solo rovesciamento visivo, comprensibile senza contesto aggiuntivo.",
+        "fact_anchor": "Il 19 dicembre 2026 la Commissione Bilancio della Camera ha dato mandato ai relatori dopo 17 ore di lavori; il testo è atteso in Aula domenica alle 16.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-19-manovra-prossimo-semaforo.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il prossimo semaforo",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Fatto verificato: la Commissione Bilancio della Camera ha concluso l’esame della manovra e dato mandato ai relatori dopo una maratona di 17 ore. Il disegno di legge deve ora proseguire il suo iter in Aula, dove la discussione generale è prevista domenica alle 16.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-19T09:30:42.735Z",
+      "image_generated_at": "2026-12-19T09:30:42.736Z",
+      "url": "/episodio/2026-12-19-manovra-prossimo-semaforo/"
+    },
     {
       "date": "2026-12-18",
       "event_date": "2026-12-17",
@@ -5518,6 +5587,75 @@
     }
   ],
   "all": [
+    {
+      "date": "2026-12-20",
+      "event_date": "2026-12-19",
+      "slug": "2026-12-20-condono-comune-dice-si-tacendo",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "ANSA — Meloni: nessun condono per nuovi abusi, silenzio-assenso sulle pratiche pendenti",
+        "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_f9cb6680-796f-4e0f-a9cc-1f26c55601c4.html"
+      },
+      "sources": [
+        {
+          "name": "ANSA — dichiarazioni della premier e procedura del silenzio-assenso",
+          "url": "https://www.ansa.it/sito/notizie/topnews/2026/12/19/meloni-nessun-condono-per-nuovi-abusi-solo-ordine-dove-altri_f9cb6680-796f-4e0f-a9cc-1f26c55601c4.html"
+        },
+        {
+          "name": "RaiNews — misura sulle pratiche pendenti e dichiarazioni di Meloni",
+          "url": "https://www.rainews.it/maratona/2026/12/manovra-legge-bilancio-esame-emendamenti-commissione-intesa-governo-condono-fddd8f83-7444-4995-8c07-57590300f54e.html"
+        },
+        {
+          "name": "Adnkronos — nessun nuovo condono e tempi del silenzio-assenso",
+          "url": "https://www.adnkronos.com/politica/manovra-condono-sanatoria-meloni_18JPI6zE0qgoHzjY24OyeH"
+        }
+      ],
+      "title": "Il Comune dice sì stando zitto",
+      "headline": "Meloni: nessun nuovo condono; silenzio-assenso sulle vecchie pratiche",
+      "summary": "Il 19 dicembre Giorgia Meloni ha dichiarato che la misura inserita nella manovra non introduce un nuovo condono, ma punta a chiudere oltre quattro milioni di pratiche relative ai condoni del 1985, 1994 e 2003. Se il Comune non risponde entro 12 o 24 mesi, opera il silenzio-assenso, con le esclusioni previste per sicurezza, territorio e altri impedimenti.",
+      "news_text": "Fatto verificato: la misura riguarda domande già presentate in base ai condoni del 1985, 1994 e 2003. Gli interessati potranno riattivare la pratica entro la fine del 2027; i Comuni avranno 12 mesi, o 24 nei casi più complessi, per rispondere. Decorso il termine senza risposta, si applicherà il silenzio-assenso, salvo le esclusioni stabilite dal testo.",
+      "question": "La premier dice «nessun nuovo condono», ma se il Comune tace scatta il sì?",
+      "answer": "Non è un condono: è il Comune che dice sì stando zitto.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. La domanda del personaggio satirico e la risposta della Suprema IA sono invenzioni umoristiche; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "La rappresentazione satirica di Travaglio mostra una pratica edilizia davanti allo sportello comunale chiuso; la Suprema IA indica un grande timbro «sì» che scende mentre dietro lo sportello nessuno parla. Due balloon tradizionali, scena pulita.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Non è un condono: è il Comune che dice sì stando zitto.",
+        "alternatives": [
+          "Non è un condono: è il Comune che dice sì stando zitto.",
+          "È silenzio-assenso: la pratica parla quando il Comune tace.",
+          "Nessun condono: soltanto un sì pronunciato dal silenzio.",
+          "Il Comune non risponde. La pratica, invece, si sente approvata.",
+          "Dopo quarant’anni, anche il silenzio ha ottenuto una firma."
+        ],
+        "selection_reason": "Rovescia in un solo passaggio il silenzio-assenso: il Comune esprime un sì proprio non dicendo nulla.",
+        "fact_anchor": "Il 19 dicembre 2026 la premier ha spiegato che, per le vecchie pratiche dei condoni 1985, 1994 e 2003, dopo 12 o 24 mesi senza risposta comunale opera il silenzio-assenso, salve le esclusioni previste.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-20-condono-comune-dice-si-tacendo.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il Comune dice sì stando zitto",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Fatto verificato: la misura riguarda domande già presentate in base ai condoni del 1985, 1994 e 2003. Gli interessati potranno riattivare la pratica entro la fine del 2027; i Comuni avranno 12 mesi, o 24 nei casi più complessi, per rispondere. Decorso il termine senza risposta, si applicherà il silenzio-assenso, salvo le esclusioni stabilite dal testo.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-20T09:28:01.559Z",
+      "image_generated_at": "2026-12-20T09:28:01.560Z",
+      "url": "/episodio/2026-12-20-condono-comune-dice-si-tacendo/"
+    },
     {
       "date": "2026-12-19",
       "event_date": "2026-12-19",
