@@ -1,0 +1,68 @@
+{
+  "date": "2026-12-21",
+  "event_date": "2026-12-20",
+  "slug": "2026-12-21-prima-fiducia-poi-conti",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "ANSA — Il Governo pone la fiducia sulla manovra alla Camera",
+    "url": "https://www.ansa.it/sito/notizie/flash/2026/12/20/il-governo-pone-la-fiducia-in-aula-alla-camera-sulla-manovra-martedi-il-voto_981cf582-23f6-46f8-a0b3-5b30d52d46c1.html"
+  },
+  "sources": [
+    {
+      "name": "ANSA — fiducia posta sulla manovra e calendario parlamentare",
+      "url": "https://www.ansa.it/sito/notizie/flash/2026/12/20/il-governo-pone-la-fiducia-in-aula-alla-camera-sulla-manovra-martedi-il-voto_981cf582-23f6-46f8-a0b3-5b30d52d46c1.html"
+    },
+    {
+      "name": "Reuters — voto di fiducia alla Camera sulla legge di bilancio 2027",
+      "url": "https://www.reuters.com/business/finance/italy-hold-budget-confidence-vote-after-voter-friendly-revisions-2026-12-21/"
+    },
+    {
+      "name": "Camera dei deputati — seduta del 21 dicembre e fiducia sull’articolo 1",
+      "url": "https://www.camera.it/leg19/1/1?active=26&active_tab_27538=27545"
+    }
+  ],
+  "title": "Prima la fiducia, poi i conti",
+  "headline": "Il Governo pone la fiducia sulla manovra alla Camera",
+  "summary": "Il 20 dicembre il Governo ha posto alla Camera la questione di fiducia sulla legge di bilancio 2027. La Camera ha convocato per il 21 dicembre le dichiarazioni di voto e la votazione per appello nominale; il voto finale sul provvedimento è previsto successivamente.",
+  "news_text": "Fatto verificato: il Governo ha posto la fiducia sull’approvazione dell’articolo 1 della legge di bilancio 2027, senza emendamenti, subemendamenti o articoli aggiuntivi. ANSA, Reuters e la Camera dei deputati confermano il passaggio parlamentare e la votazione prevista il 21 dicembre.",
+  "question": "Il governo mette la fiducia sulla manovra: prima la fiducia o i conti?",
+  "answer": "Prima la fiducia. I conti si fanno dopo.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. La domanda del personaggio satirico e la risposta della Suprema IA sono invenzioni umoristiche; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "La rappresentazione satirica di Travaglio tiene una calcolatrice ancora spenta davanti a un fascicolo della manovra; la Suprema IA porge per prima una grande scheda simbolica con la parola «fiducia». Due balloon tradizionali, scena pulita e immediata.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Prima la fiducia. I conti si fanno dopo.",
+    "alternatives": [
+      "Prima la fiducia. I conti si fanno dopo.",
+      "La fiducia è preventiva. I conti, consuntivi.",
+      "Prima ci si fida. Poi si apre la calcolatrice.",
+      "I conti aspettino: oggi si vota la fiducia.",
+      "La manovra fa i conti. La fiducia salta la fila."
+    ],
+    "selection_reason": "Usa il doppio senso immediato tra fiducia parlamentare e fidarsi prima di fare i conti, con un solo rovesciamento.",
+    "fact_anchor": "Il 20 dicembre 2026 il Governo ha posto alla Camera la fiducia sulla legge di bilancio 2027; il voto per appello nominale è previsto il 21 dicembre.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  },
+  "published": true,
+  "status": "published",
+  "image": "/assets/episodes/2026-12-21-prima-fiducia-poi-conti.jpg",
+  "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Prima la fiducia, poi i conti",
+  "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Fatto verificato: il Governo ha posto la fiducia sull’approvazione dell’articolo 1 della legge di bilancio 2027, senza emendamenti, subemendamenti o articoli aggiuntivi. ANSA, Reuters e la Camera dei deputati confermano il passaggio parlamentare e la votazione prevista il 21 dicembre.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+  "image_status": "generated_jpeg",
+  "image_fallback": false,
+  "published_at": "2026-12-21T09:25:03.454Z",
+  "image_generated_at": "2026-12-21T09:25:03.454Z"
+}
