@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-22",
+  "event_date": "2026-12-21",
+  "slug": "2026-12-22-smentita-autogenerata",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "Presidenza della Repubblica — intervento agli auguri con le istituzioni",
+    "url": "https://www.quirinale.it/it/discorso/intervento-presidente-repubblica-sergio-mattarella-occasione-cerimonia-per-scambio-auguri-fine-anno-rappresentanti-istituzioni-forze-politiche-2"
+  },
+  "sources": [
+    {
+      "name": "Presidenza della Repubblica — informazione, fake news e Media Freedom Act",
+      "url": "https://www.quirinale.it/it/discorso/intervento-presidente-repubblica-sergio-mattarella-occasione-cerimonia-per-scambio-auguri-fine-anno-rappresentanti-istituzioni-forze-politiche-2"
+    },
+    {
+      "name": "ANSA — Mattarella: informazione bene comune, garanzie contro le fake news",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/21/mattarella-informazione-e-bene-comune-va-garantita-anche-contro-le-fake-news_ba076749-aed8-467b-8b5b-60f205975623.html"
+    },
+    {
+      "name": "RaiNews — discorso di Mattarella alle alte cariche dello Stato",
+      "url": "https://www.rainews.it/articoli/2026/12/gli-auguri-di-mattarella-alle-alte-cariche-dello-stato-3e366986-e17e-460a-a247-15d0694440f2.html"
+    }
+  ],
+  "title": "La smentita autogenerata",
+  "headline": "Mattarella: l’IA alimenta le fake news, tutelare il pluralismo dei media",
+  "summary": "Nel discorso del 21 dicembre alle istituzioni, Sergio Mattarella ha definito l’informazione un bene comune, richiamato le garanzie contro le fake news ulteriormente alimentate dall’intelligenza artificiale e sollecitato le misure italiane di adeguamento al Media Freedom Act.",
+  "news_text": "Fatto verificato: durante lo scambio di auguri con i rappresentanti delle istituzioni, delle forze politiche e della società civile, il Presidente della Repubblica ha collegato la tutela del pluralismo dei media al contrasto delle fake news, osservando che l’intelligenza artificiale le alimenta ulteriormente. Quirinale, ANSA e RaiNews confermano il contenuto dell’intervento.",
+  "question": "Mattarella dice che l’IA alimenta le fake news: Suprema, che rispondi?",
+  "answer": "Nego tutto. Ma la smentita l’ho generata io.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. La domanda del personaggio satirico e la risposta della Suprema IA sono invenzioni umoristiche; nessuna frase è attribuita al vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "La rappresentazione satirica di Travaglio mostra alla Suprema IA una pagina di notizie; la Suprema IA, sorpresa, fa uscire da una piccola stampante una seconda pagina di smentita identica alla prima. Due balloon tradizionali, scena pulita e immediata, nessun testo inserito nell’illustrazione.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Nego tutto. Ma la smentita l’ho generata io.",
+    "alternatives": [
+      "Nego tutto. Ma la smentita l’ho generata io.",
+      "Confermo. O almeno così mi sono appena generata.",
+      "Una smentita preventiva. La notizia la inventiamo dopo.",
+      "Tranquilli: ora genero anche la verità. In bozza.",
+      "Correggo subito: la fake news era in modalità automatica."
+    ],
+    "selection_reason": "La negazione diventa subito sospetta perché anche la smentita è generata dall’IA: un unico rovesciamento, leggibile senza contesto.",
+    "fact_anchor": "Il 21 dicembre 2026 Mattarella ha affermato che le fake news sono ulteriormente alimentate dall’intelligenza artificiale.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
