@@ -1,57 +1,53 @@
 {
   "current": {
-    "date": "2026-12-23",
-    "event_date": "2026-12-22",
-    "slug": "2026-12-23-retromarcia-cointestata",
+    "date": "2026-12-26",
+    "event_date": "2026-12-25",
+    "slug": "2026-12-26-mezzora-di-lusso",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
     "source": {
-      "name": "Camera dei deputati",
-      "url": "https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&dataSeduta=20261218&idPropostaEmendativa=61.056.&position=20261218&sedeEsame=referente&tipoSeduta=1&urnTestoRiferimento=urn%3Aleg%3A19%3A3174%3Abis%3Anull%3Acom%3A05%3Areferente"
+      "name": "Adnkronos",
+      "url": "https://www.adnkronos.com/politica/natale-auguri-social-politici-italiani_2WwnZnAfN3XgPR9fZj8DfT"
     },
     "sources": [
       {
-        "name": "Camera dei deputati",
-        "url": "https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&dataSeduta=20261218&idPropostaEmendativa=61.056.&position=20261218&sedeEsame=referente&tipoSeduta=1&urnTestoRiferimento=urn%3Aleg%3A19%3A3174%3Abis%3Anull%3Acom%3A05%3Areferente"
+        "name": "Adnkronos",
+        "url": "https://www.adnkronos.com/politica/natale-auguri-social-politici-italiani_2WwnZnAfN3XgPR9fZj8DfT"
       },
       {
-        "name": "ANSA",
-        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/manovra-ok-allordine-del-giorno-di-fdi-per-modificare-la-norma-su-conti-correnti_9a425946-2477-443a-9d44-2f16347a45b5.html"
-      },
-      {
-        "name": "Reuters",
-        "url": "https://www.reuters.com/business/finance/italy-backtracks-initiative-empower-women-bank-accounts-2026-12-22/"
+        "name": "la Repubblica",
+        "url": "https://www.repubblica.it/politica/2026/12/25/news/meloni_schlein_salvini_renzi_natale_politici-425825163/"
       }
     ],
-    "title": "La retromarcia cointestata",
-    "headline": "Conti cointestati, il Governo si impegna a rivedere la norma sugli stipendi",
-    "summary": "Il 22 dicembre la Camera ha accolto un ordine del giorno che impegna il Governo ad approfondire gli effetti della norma della manovra che esclude i conti cointestati per l’accredito delle retribuzioni, valutando una soluzione che consenta ancora il conto congiunto nel rispetto della volontà del lavoratore e delle finalità contro la violenza economica.",
-    "news_text": "Fatto verificato: la manovra approvata dalla Camera contiene una disposizione che richiede l’accredito dello stipendio su un conto intestato esclusivamente al lavoratore. Nella stessa giornata è stato accolto un ordine del giorno che impegna il Governo a valutarne una modifica o interpretazione che consenta anche i conti congiunti. Camera, ANSA e Reuters confermano il passaggio.",
-    "question": "Prima vietano lo stipendio sul conto cointestato, poi promettono di cambiare?",
-    "answer": "Il conto è separato. La retromarcia, cointestata.",
+    "title": "Mezz’ora di lusso",
+    "headline": "Auguri di Natale, Salvini dedica il suo messaggio al tempo",
+    "summary": "Nel messaggio natalizio sui social, il ministro dei Trasporti Matteo Salvini ha definito il tempo un lusso e ha invitato a dedicarlo alle persone care.",
+    "news_text": "Il 25 dicembre Matteo Salvini ha diffuso sui social un messaggio di auguri in cui ha invitato a ritagliarsi del tempo per le persone care. Adnkronos e la Repubblica hanno riportato il messaggio. Il treno citato nella risposta è un’invenzione satirica.",
+    "question": "Per il ministro dei Trasporti, il vero lusso è il tempo. Confermi?",
+    "answer": "Il mio treno mi ha già regalato mezz’ora.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
-      "Marco Travaglio, rappresentazione satirica"
+      "Matteo Salvini, rappresentazione satirica"
     ],
-    "satire_notice": "Satira indipendente. La domanda del personaggio satirico e la risposta della Suprema IA sono invenzioni umoristiche; nessuna frase è attribuita al vero Marco Travaglio.",
+    "satire_notice": "Satira indipendente. I dialoghi sono inventati; la domanda del personaggio satirico non è una frase del vero Marco Travaglio.",
     "edition": "daily",
-    "visual_context": "La rappresentazione satirica di Travaglio indica due carte bancarie separate; la Suprema IA mostra un cartello di retromarcia unito da due firme. Due balloon tradizionali, scena pulita e immediata, nessun testo inserito nell’illustrazione.",
+    "visual_context": "Su un binario, il personaggio satirico di Travaglio indica l’orologio della stazione. La Suprema IA porge un orologio avvolto con un fiocco natalizio. Due balloon tradizionali per domanda e risposta.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
-      "selected_answer": "Il conto è separato. La retromarcia, cointestata.",
+      "selected_answer": "Il mio treno mi ha già regalato mezz’ora.",
       "alternatives": [
-        "Il conto è separato. La retromarcia, cointestata.",
-        "Lo stipendio resta personale. Il ripensamento è di coppia.",
-        "Conto singolo, dietrofront condiviso.",
-        "Separano i conti. Uniscono i ripensamenti.",
-        "L’IBAN è personale. La retromarcia è collettiva."
+        "Il mio treno mi ha già regalato mezz’ora.",
+        "Certo. Il mio treno distribuisce lusso a ogni ritardo.",
+        "Sul mio treno il lusso è incluso: quaranta minuti di attesa.",
+        "Io ne farei a meno. Preferivo arrivare in orario.",
+        "Finalmente capisco perché il mio treno è così generoso."
       ],
-      "selection_reason": "Rovescia subito la parola «cointestato»: la separazione riguarda il conto, mentre il dietrofront diventa condiviso.",
-      "fact_anchor": "Il 22 dicembre 2026 la Camera ha accolto un ordine del giorno che impegna il Governo a riconsiderare l’esclusione dei conti cointestati per l’accredito degli stipendi.",
+      "selection_reason": "Trasforma l’attesa del treno in un regalo di tempo. È più secca delle versioni che nominano o spiegano il ritardo e più chiara di quella sulla generosità.",
+      "fact_anchor": "Nel messaggio natalizio del 25 dicembre, il ministro dei Trasporti ha presentato il tempo come un lusso.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
@@ -59,16 +55,85 @@
     },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-12-23-retromarcia-cointestata.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: La retromarcia cointestata",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Fatto verificato: la manovra approvata dalla Camera contiene una disposizione che richiede l’accredito dello stipendio su un conto intestato esclusivamente al lavoratore. Nella stessa giornata è stato accolto un ordine del giorno che impegna il Governo a valutarne una modifica o interpretazione che consenta anche i conti congiunti. Camera, ANSA e Reuters confermano il passaggio.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-12-26-mezzora-di-lusso.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Mezz’ora di lusso",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Matteo Salvini, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 25 dicembre Matteo Salvini ha diffuso sui social un messaggio di auguri in cui ha invitato a ritagliarsi del tempo per le persone care. Adnkronos e la Repubblica hanno riportato il messaggio. Il treno citato nella risposta è un’invenzione satirica.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-12-23T09:26:45.326Z",
-    "image_generated_at": "2026-12-23T09:26:45.326Z",
-    "url": "/episodio/2026-12-23-retromarcia-cointestata/"
+    "published_at": "2026-12-26T09:27:39.946Z",
+    "image_generated_at": "2026-12-26T09:27:39.946Z",
+    "url": "/episodio/2026-12-26-mezzora-di-lusso/"
   },
   "archive": [
+    {
+      "date": "2026-12-23",
+      "event_date": "2026-12-22",
+      "slug": "2026-12-23-retromarcia-cointestata",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "Camera dei deputati",
+        "url": "https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&dataSeduta=20261218&idPropostaEmendativa=61.056.&position=20261218&sedeEsame=referente&tipoSeduta=1&urnTestoRiferimento=urn%3Aleg%3A19%3A3174%3Abis%3Anull%3Acom%3A05%3Areferente"
+      },
+      "sources": [
+        {
+          "name": "Camera dei deputati",
+          "url": "https://documenti.camera.it/apps/emendamenti/getPropostaEmendativa.aspx?contenitorePortante=leg.19.eme.ac.3174-bis&dataSeduta=20261218&idPropostaEmendativa=61.056.&position=20261218&sedeEsame=referente&tipoSeduta=1&urnTestoRiferimento=urn%3Aleg%3A19%3A3174%3Abis%3Anull%3Acom%3A05%3Areferente"
+        },
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/22/manovra-ok-allordine-del-giorno-di-fdi-per-modificare-la-norma-su-conti-correnti_9a425946-2477-443a-9d44-2f16347a45b5.html"
+        },
+        {
+          "name": "Reuters",
+          "url": "https://www.reuters.com/business/finance/italy-backtracks-initiative-empower-women-bank-accounts-2026-12-22/"
+        }
+      ],
+      "title": "La retromarcia cointestata",
+      "headline": "Conti cointestati, il Governo si impegna a rivedere la norma sugli stipendi",
+      "summary": "Il 22 dicembre la Camera ha accolto un ordine del giorno che impegna il Governo ad approfondire gli effetti della norma della manovra che esclude i conti cointestati per l’accredito delle retribuzioni, valutando una soluzione che consenta ancora il conto congiunto nel rispetto della volontà del lavoratore e delle finalità contro la violenza economica.",
+      "news_text": "Fatto verificato: la manovra approvata dalla Camera contiene una disposizione che richiede l’accredito dello stipendio su un conto intestato esclusivamente al lavoratore. Nella stessa giornata è stato accolto un ordine del giorno che impegna il Governo a valutarne una modifica o interpretazione che consenta anche i conti congiunti. Camera, ANSA e Reuters confermano il passaggio.",
+      "question": "Prima vietano lo stipendio sul conto cointestato, poi promettono di cambiare?",
+      "answer": "Il conto è separato. La retromarcia, cointestata.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Marco Travaglio, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. La domanda del personaggio satirico e la risposta della Suprema IA sono invenzioni umoristiche; nessuna frase è attribuita al vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "La rappresentazione satirica di Travaglio indica due carte bancarie separate; la Suprema IA mostra un cartello di retromarcia unito da due firme. Due balloon tradizionali, scena pulita e immediata, nessun testo inserito nell’illustrazione.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Il conto è separato. La retromarcia, cointestata.",
+        "alternatives": [
+          "Il conto è separato. La retromarcia, cointestata.",
+          "Lo stipendio resta personale. Il ripensamento è di coppia.",
+          "Conto singolo, dietrofront condiviso.",
+          "Separano i conti. Uniscono i ripensamenti.",
+          "L’IBAN è personale. La retromarcia è collettiva."
+        ],
+        "selection_reason": "Rovescia subito la parola «cointestato»: la separazione riguarda il conto, mentre il dietrofront diventa condiviso.",
+        "fact_anchor": "Il 22 dicembre 2026 la Camera ha accolto un ordine del giorno che impegna il Governo a riconsiderare l’esclusione dei conti cointestati per l’accredito degli stipendi.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-23-retromarcia-cointestata.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: La retromarcia cointestata",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Fatto verificato: la manovra approvata dalla Camera contiene una disposizione che richiede l’accredito dello stipendio su un conto intestato esclusivamente al lavoratore. Nella stessa giornata è stato accolto un ordine del giorno che impegna il Governo a valutarne una modifica o interpretazione che consenta anche i conti congiunti. Camera, ANSA e Reuters confermano il passaggio.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-23T09:26:45.326Z",
+      "image_generated_at": "2026-12-23T09:26:45.326Z",
+      "url": "/episodio/2026-12-23-retromarcia-cointestata/"
+    },
     {
       "date": "2026-12-22",
       "event_date": "2026-12-21",
