@@ -1,0 +1,54 @@
+{
+  "date": "2026-12-27",
+  "event_date": "2026-12-26",
+  "slug": "2026-12-27-notizia-gia-a-fumetti",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "ANSA",
+    "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/la-russa-ricorda-la-fondazione-del-msi-una-storia-meravigliosa_ab697752-d80a-492c-8392-e9806a343470.html"
+  },
+  "sources": [
+    {
+      "name": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/la-russa-ricorda-la-fondazione-del-msi-una-storia-meravigliosa_ab697752-d80a-492c-8392-e9806a343470.html"
+    },
+    {
+      "name": "Domani",
+      "url": "https://www.editorialedomani.it/fatti/la-russa-ricorda-gli-80-anni-del-msi-con-una-vignetta-di-renato-santin-una-storia-meravigliosa-n4q1fsmw"
+    }
+  ],
+  "title": "La notizia è già a fumetti",
+  "headline": "La Russa ricorda gli 80 anni del MSI con una vignetta",
+  "summary": "Il 26 dicembre il presidente del Senato Ignazio La Russa ha condiviso sui social una vignetta di Renato Santin per l’ottantesimo anniversario della fondazione del Movimento Sociale Italiano.",
+  "news_text": "ANSA e Domani hanno riportato il 26 dicembre che Ignazio La Russa, presidente del Senato, ha ricordato gli 80 anni del Movimento Sociale Italiano pubblicando sui social una vignetta di Renato Santin. Il dialogo qui sotto è interamente inventato.",
+  "question": "La Russa ha ricordato gli 80 anni del MSI con una vignetta. E noi?",
+  "answer": "Se la notizia è già una vignetta, mi pagano lo stesso?",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Ignazio La Russa, rappresentazione satirica"
+  ],
+  "satire_notice": "Satira indipendente. I dialoghi sono inventati; la domanda del personaggio satirico non è una frase del vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "In una redazione, il personaggio satirico di Travaglio segnala una notizia sul tablet mentre la Suprema IA guarda il suo tavolo da disegno ancora vuoto. Due balloon tradizionali. Non riprodurre la vignetta citata né simboli o loghi di partito.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Se la notizia è già una vignetta, mi pagano lo stesso?",
+    "alternatives": [
+      "Se la notizia è già una vignetta, mi pagano lo stesso?",
+      "Mi hanno consegnato la notizia col fumetto già montato.",
+      "Facciamo il contrario: della vignetta facciamo un comunicato.",
+      "Io avevo un lavoro. Poi la notizia s’è disegnata da sola."
+    ],
+    "selection_reason": "La notizia arriva già sotto forma di vignetta: la Suprema IA si preoccupa subito del proprio compenso. L’autoironia è più diretta delle versioni sul comunicato o sul montaggio.",
+    "fact_anchor": "Il 26 dicembre il presidente del Senato ha ricordato l’ottantesimo anniversario della fondazione del MSI con una vignetta condivisa sui social.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
