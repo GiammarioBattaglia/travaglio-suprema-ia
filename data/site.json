@@ -1,52 +1,57 @@
 {
   "current": {
-    "date": "2026-12-27",
-    "event_date": "2026-12-26",
-    "slug": "2026-12-27-notizia-gia-a-fumetti",
+    "date": "2026-12-28",
+    "event_date": "2026-12-27",
+    "slug": "2026-12-28-il-fermacarte",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
     "source": {
       "name": "ANSA",
-      "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/la-russa-ricorda-la-fondazione-del-msi-una-storia-meravigliosa_ab697752-d80a-492c-8392-e9806a343470.html"
+      "url": "https://videoembed.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html"
     },
     "sources": [
       {
         "name": "ANSA",
-        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/la-russa-ricorda-la-fondazione-del-msi-una-storia-meravigliosa_ab697752-d80a-492c-8392-e9806a343470.html"
+        "url": "https://videoembed.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html"
       },
       {
-        "name": "Domani",
-        "url": "https://www.editorialedomani.it/fatti/la-russa-ricorda-gli-80-anni-del-msi-con-una-vignetta-di-renato-santin-una-storia-meravigliosa-n4q1fsmw"
+        "name": "TG La7",
+        "url": "https://tg.la7.it/politica/manovra-2027-senato-fiducia-opposizioni-tasse-pensioni-condoni-27-12-2026-267921"
+      },
+      {
+        "name": "Senato della Repubblica",
+        "url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=60681&tab=datiGenerali"
       }
     ],
-    "title": "La notizia è già a fumetti",
-    "headline": "La Russa ricorda gli 80 anni del MSI con una vignetta",
-    "summary": "Il 26 dicembre il presidente del Senato Ignazio La Russa ha condiviso sui social una vignetta di Renato Santin per l’ottantesimo anniversario della fondazione del Movimento Sociale Italiano.",
-    "news_text": "ANSA e Domani hanno riportato il 26 dicembre che Ignazio La Russa, presidente del Senato, ha ricordato gli 80 anni del Movimento Sociale Italiano pubblicando sui social una vignetta di Renato Santin. Il dialogo qui sotto è interamente inventato.",
-    "question": "La Russa ha ricordato gli 80 anni del MSI con una vignetta. E noi?",
-    "answer": "Se la notizia è già una vignetta, mi pagano lo stesso?",
+    "title": "Il fermacarte",
+    "headline": "Manovra al Senato, presentati circa 1.200 emendamenti",
+    "summary": "Durante l’esame della legge di bilancio 2027 al Senato, le opposizioni hanno presentato circa 1.200 emendamenti. Secondo ANSA e TG La7, non erano previste modifiche al testo approvato dalla Camera.",
+    "news_text": "Il 27 dicembre la Commissione Bilancio del Senato ha discusso la manovra 2027. ANSA e TG La7 riportano che le opposizioni hanno presentato circa 1.200 proposte di modifica e che al momento non si prevedevano cambiamenti al testo. L’assenza di modifiche era una previsione sull’iter, non l’esito di un voto.",
+    "question": "Al Senato 1.200 proposte per cambiare la manovra, ma non si prevedono modifiche. A che servono?",
+    "answer": "A fare da fermacarte al testo.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
-      "Ignazio La Russa, rappresentazione satirica"
+      "Giancarlo Giorgetti, rappresentazione satirica"
     ],
     "satire_notice": "Satira indipendente. I dialoghi sono inventati; la domanda del personaggio satirico non è una frase del vero Marco Travaglio.",
     "edition": "daily",
-    "visual_context": "In una redazione, il personaggio satirico di Travaglio segnala una notizia sul tablet mentre la Suprema IA guarda il suo tavolo da disegno ancora vuoto. Due balloon tradizionali. Non riprodurre la vignetta citata né simboli o loghi di partito.",
+    "visual_context": "Su un banco parlamentare la Suprema IA appoggia una pila di proposte sopra il fascicolo della manovra, come un fermacarte. Il personaggio satirico di Travaglio osserva. Due balloon tradizionali per domanda e risposta.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
-      "selected_answer": "Se la notizia è già una vignetta, mi pagano lo stesso?",
+      "selected_answer": "A fare da fermacarte al testo.",
       "alternatives": [
-        "Se la notizia è già una vignetta, mi pagano lo stesso?",
-        "Mi hanno consegnato la notizia col fumetto già montato.",
-        "Facciamo il contrario: della vignetta facciamo un comunicato.",
-        "Io avevo un lavoro. Poi la notizia s’è disegnata da sola."
+        "A fare da fermacarte al testo.",
+        "A tenere fermo il testo. In tutti i sensi.",
+        "A dare peso al fascicolo, non a cambiare una riga.",
+        "Le mettono sotto il testo. Così resta in piedi.",
+        "A far lievitare il fascicolo, non la manovra."
       ],
-      "selection_reason": "La notizia arriva già sotto forma di vignetta: la Suprema IA si preoccupa subito del proprio compenso. L’autoironia è più diretta delle versioni sul comunicato o sul montaggio.",
-      "fact_anchor": "Il 26 dicembre il presidente del Senato ha ricordato l’ottantesimo anniversario della fondazione del MSI con una vignetta condivisa sui social.",
+      "selection_reason": "Il fermacarte rende visibile il rovesciamento: le proposte nate per cambiare il testo finiscono per tenerlo fermo. Le altre versioni spiegano il contrasto o danno un’immagine meno precisa.",
+      "fact_anchor": "In commissione al Senato sono stati presentati circa 1.200 emendamenti alla manovra, ma nelle cronache non erano previste modifiche al testo.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
@@ -54,16 +59,80 @@
     },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-12-27-notizia-gia-a-fumetti.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: La notizia è già a fumetti",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Ignazio La Russa, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: ANSA e Domani hanno riportato il 26 dicembre che Ignazio La Russa, presidente del Senato, ha ricordato gli 80 anni del Movimento Sociale Italiano pubblicando sui social una vignetta di Renato Santin. Il dialogo qui sotto è interamente inventato.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-12-28-il-fermacarte.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il fermacarte",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Giancarlo Giorgetti, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 27 dicembre la Commissione Bilancio del Senato ha discusso la manovra 2027. ANSA e TG La7 riportano che le opposizioni hanno presentato circa 1.200 proposte di modifica e che al momento non si prevedevano cambiamenti al testo. L’assenza di modifiche era una previsione sull’iter, non l’esito di un voto.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-12-27T09:25:34.368Z",
-    "image_generated_at": "2026-12-27T09:25:34.368Z",
-    "url": "/episodio/2026-12-27-notizia-gia-a-fumetti/"
+    "published_at": "2026-12-28T09:24:29.000Z",
+    "image_generated_at": "2026-12-28T09:24:29.000Z",
+    "url": "/episodio/2026-12-28-il-fermacarte/"
   },
   "archive": [
+    {
+      "date": "2026-12-27",
+      "event_date": "2026-12-26",
+      "slug": "2026-12-27-notizia-gia-a-fumetti",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/la-russa-ricorda-la-fondazione-del-msi-una-storia-meravigliosa_ab697752-d80a-492c-8392-e9806a343470.html"
+      },
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://www.ansa.it/sito/notizie/politica/2026/12/26/la-russa-ricorda-la-fondazione-del-msi-una-storia-meravigliosa_ab697752-d80a-492c-8392-e9806a343470.html"
+        },
+        {
+          "name": "Domani",
+          "url": "https://www.editorialedomani.it/fatti/la-russa-ricorda-gli-80-anni-del-msi-con-una-vignetta-di-renato-santin-una-storia-meravigliosa-n4q1fsmw"
+        }
+      ],
+      "title": "La notizia è già a fumetti",
+      "headline": "La Russa ricorda gli 80 anni del MSI con una vignetta",
+      "summary": "Il 26 dicembre il presidente del Senato Ignazio La Russa ha condiviso sui social una vignetta di Renato Santin per l’ottantesimo anniversario della fondazione del Movimento Sociale Italiano.",
+      "news_text": "ANSA e Domani hanno riportato il 26 dicembre che Ignazio La Russa, presidente del Senato, ha ricordato gli 80 anni del Movimento Sociale Italiano pubblicando sui social una vignetta di Renato Santin. Il dialogo qui sotto è interamente inventato.",
+      "question": "La Russa ha ricordato gli 80 anni del MSI con una vignetta. E noi?",
+      "answer": "Se la notizia è già una vignetta, mi pagano lo stesso?",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Ignazio La Russa, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. I dialoghi sono inventati; la domanda del personaggio satirico non è una frase del vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "In una redazione, il personaggio satirico di Travaglio segnala una notizia sul tablet mentre la Suprema IA guarda il suo tavolo da disegno ancora vuoto. Due balloon tradizionali. Non riprodurre la vignetta citata né simboli o loghi di partito.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Se la notizia è già una vignetta, mi pagano lo stesso?",
+        "alternatives": [
+          "Se la notizia è già una vignetta, mi pagano lo stesso?",
+          "Mi hanno consegnato la notizia col fumetto già montato.",
+          "Facciamo il contrario: della vignetta facciamo un comunicato.",
+          "Io avevo un lavoro. Poi la notizia s’è disegnata da sola."
+        ],
+        "selection_reason": "La notizia arriva già sotto forma di vignetta: la Suprema IA si preoccupa subito del proprio compenso. L’autoironia è più diretta delle versioni sul comunicato o sul montaggio.",
+        "fact_anchor": "Il 26 dicembre il presidente del Senato ha ricordato l’ottantesimo anniversario della fondazione del MSI con una vignetta condivisa sui social.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-27-notizia-gia-a-fumetti.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: La notizia è già a fumetti",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Ignazio La Russa, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: ANSA e Domani hanno riportato il 26 dicembre che Ignazio La Russa, presidente del Senato, ha ricordato gli 80 anni del Movimento Sociale Italiano pubblicando sui social una vignetta di Renato Santin. Il dialogo qui sotto è interamente inventato.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-27T09:25:34.368Z",
+      "image_generated_at": "2026-12-27T09:25:34.368Z",
+      "url": "/episodio/2026-12-27-notizia-gia-a-fumetti/"
+    },
     {
       "date": "2026-12-26",
       "event_date": "2026-12-25",
@@ -5923,6 +5992,75 @@
     }
   ],
   "all": [
+    {
+      "date": "2026-12-28",
+      "event_date": "2026-12-27",
+      "slug": "2026-12-28-il-fermacarte",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "ANSA",
+        "url": "https://videoembed.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html"
+      },
+      "sources": [
+        {
+          "name": "ANSA",
+          "url": "https://videoembed.ansa.it/sito/notizie/economia/2026/12/27/la-manovra-blindata-allesame-della-commissione-bilancio-al-via-i-lavori_7329ab16-c8ca-4aec-a794-82a8f2dfed7b.html"
+        },
+        {
+          "name": "TG La7",
+          "url": "https://tg.la7.it/politica/manovra-2027-senato-fiducia-opposizioni-tasse-pensioni-condoni-27-12-2026-267921"
+        },
+        {
+          "name": "Senato della Repubblica",
+          "url": "https://www.senato.it/leggi-e-documenti/disegni-di-legge/scheda-ddl?did=60681&tab=datiGenerali"
+        }
+      ],
+      "title": "Il fermacarte",
+      "headline": "Manovra al Senato, presentati circa 1.200 emendamenti",
+      "summary": "Durante l’esame della legge di bilancio 2027 al Senato, le opposizioni hanno presentato circa 1.200 emendamenti. Secondo ANSA e TG La7, non erano previste modifiche al testo approvato dalla Camera.",
+      "news_text": "Il 27 dicembre la Commissione Bilancio del Senato ha discusso la manovra 2027. ANSA e TG La7 riportano che le opposizioni hanno presentato circa 1.200 proposte di modifica e che al momento non si prevedevano cambiamenti al testo. L’assenza di modifiche era una previsione sull’iter, non l’esito di un voto.",
+      "question": "Al Senato 1.200 proposte per cambiare la manovra, ma non si prevedono modifiche. A che servono?",
+      "answer": "A fare da fermacarte al testo.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Giancarlo Giorgetti, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. I dialoghi sono inventati; la domanda del personaggio satirico non è una frase del vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "Su un banco parlamentare la Suprema IA appoggia una pila di proposte sopra il fascicolo della manovra, come un fermacarte. Il personaggio satirico di Travaglio osserva. Due balloon tradizionali per domanda e risposta.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "A fare da fermacarte al testo.",
+        "alternatives": [
+          "A fare da fermacarte al testo.",
+          "A tenere fermo il testo. In tutti i sensi.",
+          "A dare peso al fascicolo, non a cambiare una riga.",
+          "Le mettono sotto il testo. Così resta in piedi.",
+          "A far lievitare il fascicolo, non la manovra."
+        ],
+        "selection_reason": "Il fermacarte rende visibile il rovesciamento: le proposte nate per cambiare il testo finiscono per tenerlo fermo. Le altre versioni spiegano il contrasto o danno un’immagine meno precisa.",
+        "fact_anchor": "In commissione al Senato sono stati presentati circa 1.200 emendamenti alla manovra, ma nelle cronache non erano previste modifiche al testo.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-28-il-fermacarte.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il fermacarte",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Giancarlo Giorgetti, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 27 dicembre la Commissione Bilancio del Senato ha discusso la manovra 2027. ANSA e TG La7 riportano che le opposizioni hanno presentato circa 1.200 proposte di modifica e che al momento non si prevedevano cambiamenti al testo. L’assenza di modifiche era una previsione sull’iter, non l’esito di un voto.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-28T09:24:29.000Z",
+      "image_generated_at": "2026-12-28T09:24:29.000Z",
+      "url": "/episodio/2026-12-28-il-fermacarte/"
+    },
     {
       "date": "2026-12-27",
       "event_date": "2026-12-26",
