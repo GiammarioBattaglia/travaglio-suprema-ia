@@ -1,74 +1,147 @@
 {
   "current": {
-    "date": "2026-12-29",
-    "event_date": "2026-12-28",
-    "slug": "2026-12-29-supplementari-per-contratto",
+    "date": "2026-12-30",
+    "event_date": "2026-12-29",
+    "slug": "2026-12-30-sorpasso-alfabetico",
     "autonomous": true,
     "editorial_pass": true,
     "political_neutrality_pass": true,
     "satire_quality_pass": true,
-    "source": {
-      "name": "Senato della Repubblica",
-      "url": "https://www.senato.it/show-doc?id=60681&idoggetto=1531760&leg=19&rif=0&tipodoc=ListEmendc"
-    },
     "sources": [
       {
+        "name": "ANSA",
+        "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/manovra-famiglie-imprese-sanita-scuola-tutte-le-misure_ce39d05a-c269-460b-bcf6-fafe6e95e638.html"
+      },
+      {
         "name": "Senato della Repubblica",
-        "url": "https://www.senato.it/show-doc?id=60681&idoggetto=1531760&leg=19&rif=0&tipodoc=ListEmendc"
+        "url": "https://www.parlamento.it/show-doc?id=0&id_oggetto=0&leg=0&part=doc_dc-allegatoa_aa&tipodoc=hotresaula"
       },
       {
-        "name": "Fanpage.it",
-        "url": "https://www.fanpage.it/live/manovra-2027-ultime-notizie-diretta-testo-legge-di-bilancio-senato-28-dicembre/"
+        "name": "Camera dei deputati",
+        "url": "https://documenti.camera.it/leg19/dossier/testi/ID0016d.htm"
       },
       {
-        "name": "DDay.it",
-        "url": "https://www.dday.it/redazione/60035/la-serie-a-su-dazn-fino-al-2031-lotito-ha-chiesto-di-prorogare-i-diritti-tv-senza-una-nuova-gara"
+        "name": "CIA Emilia-Romagna",
+        "url": "https://emiliaromagna.cia.it/wp-content/uploads/2026/12/DDL_Bilancio_2027_Novita_Fiscali.pdf#page=7"
       }
     ],
-    "title": "Supplementari per contratto",
-    "headline": "Serie A, al Senato una proposta per prorogare i diritti TV",
-    "summary": "Un ordine del giorno presentato durante l’esame della manovra al Senato chiedeva al Governo di consentire una proroga dei contratti per i diritti TV della Serie A fino a due stagioni aggiuntive.",
-    "news_text": "Il 28 dicembre Fanpage.it e DDay.it hanno riferito di un ordine del giorno presentato al Senato nel corso dell’esame della manovra. Il testo, pubblicato negli atti parlamentari, chiedeva al Governo di rendere possibile una proroga fino a due stagioni dei contratti per i diritti TV della Serie A. L’ordine del giorno non prorogava di per sé i contratti.",
-    "question": "Al Senato hanno chiesto fino a due stagioni in più per i diritti TV della Serie A. Come la chiami?",
-    "answer": "Supplementari. Ma li gioca il contratto.",
+    "title": "Sorpasso alfabetico",
+    "headline": "Bollo auto: a parità di potenza e imposta, decide la targa",
+    "summary": "La legge di bilancio 2027, approvata in via definitiva dal Senato il 29 dicembre, prevede l’esenzione dal bollo per una sola auto tra quelle che ne hanno diritto. Se potenza e imposta coincidono, conta l’ordine delle targhe.",
+    "news_text": "Il 29 dicembre il Senato ha approvato in via definitiva la legge di bilancio 2027. Tra più auto dello stesso contribuente che hanno diritto all’esenzione dal bollo, la precedenza va a quella di potenza minore e, a parità di potenza, a quella con il bollo meno caro. Se anche l’importo coincide, vale la prima targa in ordine alfanumerico.",
+    "question": "Se ho due auto esentabili con la stessa potenza e lo stesso bollo, decide la targa?",
+    "answer": "Sì. È l’unico sorpasso che si fa in ordine alfabetico.",
     "characters": [
       "Marco Travaglio",
       "Suprema IA",
-      "Claudio Lotito, rappresentazione satirica"
+      "Marco Travaglio (personaggio satirico)"
     ],
     "satire_notice": "Satira indipendente. I dialoghi sono inventati; la domanda del personaggio satirico non è una frase del vero Marco Travaglio.",
     "edition": "daily",
-    "visual_context": "Due balloon tradizionali. Su un campo da calcio, la Suprema IA indica al personaggio satirico di Travaglio un fascicolo con scarpini, pronto a entrare in campo. Nessun logo.",
+    "visual_context": "Due auto gemelle, con targhe fittizie che iniziano rispettivamente per AA e ZZ, sembrano sfidarsi sulla linea di partenza di un garage. Il personaggio satirico di Travaglio e la Suprema IA dialogano in primo piano con due balloon tradizionali. Nessun altro testo.",
     "editorial_review": {
       "version": 2,
       "method": "candidate_review",
-      "selected_answer": "Supplementari. Ma li gioca il contratto.",
+      "selected_answer": "Sì. È l’unico sorpasso che si fa in ordine alfabetico.",
       "alternatives": [
-        "Supplementari. Ma li gioca il contratto.",
-        "Il campionato finisce. Il contratto chiede il recupero.",
-        "Si cambia maglia, non contratto.",
-        "Il contratto non appende le telecamere al chiodo.",
-        "Il tabellone segna due stagioni di recupero."
+        "Sì. È l’unico sorpasso che si fa in ordine alfabetico.",
+        "Sì. Vince la targa che entra prima nel dizionario.",
+        "Sì. Il bollo lo paga chi parte con la Z.",
+        "Sì. Per una volta i cavalli perdono contro le lettere.",
+        "Sì. La targhetta pesa più del motore."
       ],
-      "selection_reason": "Il termine calcistico è immediato e il contratto diventa il giocatore: un solo rovesciamento, più netto del recupero sul tabellone o delle immagini su maglie e telecamere.",
-      "fact_anchor": "Un ordine del giorno alla manovra al Senato chiedeva di consentire fino a due stagioni aggiuntive per i contratti dei diritti TV della Serie A.",
+      "selection_reason": "Il sorpasso trasforma la precedenza tra targhe in una gara tra auto; l’ordine alfabetico è la chiusura inattesa, senza motivazioni inventate.",
+      "fact_anchor": "Articolo 1, comma 6: tra auto agevolabili dello stesso contribuente, a pari potenza e importo del bollo, prevale la prima targa in ordine alfanumerico.",
       "self_contained_question": true,
       "inference_steps": 1,
       "needs_explanation": false,
       "twist_count": 1
     },
+    "source": {
+      "name": "ANSA",
+      "url": "https://www.ansa.it/sito/notizie/economia/2026/12/29/manovra-famiglie-imprese-sanita-scuola-tutte-le-misure_ce39d05a-c269-460b-bcf6-fafe6e95e638.html"
+    },
     "published": true,
     "status": "published",
-    "image": "/assets/episodes/2026-12-29-supplementari-per-contratto.jpg",
-    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Supplementari per contratto",
-    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Claudio Lotito, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 28 dicembre Fanpage.it e DDay.it hanno riferito di un ordine del giorno presentato al Senato nel corso dell’esame della manovra. Il testo, pubblicato negli atti parlamentari, chiedeva al Governo di rendere possibile una proroga fino a due stagioni dei contratti per i diritti TV della Serie A. L’ordine del giorno non prorogava di per sé i contratti.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+    "image": "/assets/episodes/2026-12-30-sorpasso-alfabetico.jpg",
+    "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Sorpasso alfabetico",
+    "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Marco Travaglio (personaggio satirico).\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 29 dicembre il Senato ha approvato in via definitiva la legge di bilancio 2027. Tra più auto dello stesso contribuente che hanno diritto all’esenzione dal bollo, la precedenza va a quella di potenza minore e, a parità di potenza, a quella con il bollo meno caro. Se anche l’importo coincide, vale la prima targa in ordine alfanumerico.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
     "image_status": "generated_jpeg",
     "image_fallback": false,
-    "published_at": "2026-12-29T09:26:29.028Z",
-    "image_generated_at": "2026-12-29T09:26:29.028Z",
-    "url": "/episodio/2026-12-29-supplementari-per-contratto/"
+    "published_at": "2026-12-30T09:28:40.656Z",
+    "image_generated_at": "2026-12-30T09:28:40.656Z",
+    "url": "/episodio/2026-12-30-sorpasso-alfabetico/"
   },
   "archive": [
+    {
+      "date": "2026-12-29",
+      "event_date": "2026-12-28",
+      "slug": "2026-12-29-supplementari-per-contratto",
+      "autonomous": true,
+      "editorial_pass": true,
+      "political_neutrality_pass": true,
+      "satire_quality_pass": true,
+      "source": {
+        "name": "Senato della Repubblica",
+        "url": "https://www.senato.it/show-doc?id=60681&idoggetto=1531760&leg=19&rif=0&tipodoc=ListEmendc"
+      },
+      "sources": [
+        {
+          "name": "Senato della Repubblica",
+          "url": "https://www.senato.it/show-doc?id=60681&idoggetto=1531760&leg=19&rif=0&tipodoc=ListEmendc"
+        },
+        {
+          "name": "Fanpage.it",
+          "url": "https://www.fanpage.it/live/manovra-2027-ultime-notizie-diretta-testo-legge-di-bilancio-senato-28-dicembre/"
+        },
+        {
+          "name": "DDay.it",
+          "url": "https://www.dday.it/redazione/60035/la-serie-a-su-dazn-fino-al-2031-lotito-ha-chiesto-di-prorogare-i-diritti-tv-senza-una-nuova-gara"
+        }
+      ],
+      "title": "Supplementari per contratto",
+      "headline": "Serie A, al Senato una proposta per prorogare i diritti TV",
+      "summary": "Un ordine del giorno presentato durante l’esame della manovra al Senato chiedeva al Governo di consentire una proroga dei contratti per i diritti TV della Serie A fino a due stagioni aggiuntive.",
+      "news_text": "Il 28 dicembre Fanpage.it e DDay.it hanno riferito di un ordine del giorno presentato al Senato nel corso dell’esame della manovra. Il testo, pubblicato negli atti parlamentari, chiedeva al Governo di rendere possibile una proroga fino a due stagioni dei contratti per i diritti TV della Serie A. L’ordine del giorno non prorogava di per sé i contratti.",
+      "question": "Al Senato hanno chiesto fino a due stagioni in più per i diritti TV della Serie A. Come la chiami?",
+      "answer": "Supplementari. Ma li gioca il contratto.",
+      "characters": [
+        "Marco Travaglio",
+        "Suprema IA",
+        "Claudio Lotito, rappresentazione satirica"
+      ],
+      "satire_notice": "Satira indipendente. I dialoghi sono inventati; la domanda del personaggio satirico non è una frase del vero Marco Travaglio.",
+      "edition": "daily",
+      "visual_context": "Due balloon tradizionali. Su un campo da calcio, la Suprema IA indica al personaggio satirico di Travaglio un fascicolo con scarpini, pronto a entrare in campo. Nessun logo.",
+      "editorial_review": {
+        "version": 2,
+        "method": "candidate_review",
+        "selected_answer": "Supplementari. Ma li gioca il contratto.",
+        "alternatives": [
+          "Supplementari. Ma li gioca il contratto.",
+          "Il campionato finisce. Il contratto chiede il recupero.",
+          "Si cambia maglia, non contratto.",
+          "Il contratto non appende le telecamere al chiodo.",
+          "Il tabellone segna due stagioni di recupero."
+        ],
+        "selection_reason": "Il termine calcistico è immediato e il contratto diventa il giocatore: un solo rovesciamento, più netto del recupero sul tabellone o delle immagini su maglie e telecamere.",
+        "fact_anchor": "Un ordine del giorno alla manovra al Senato chiedeva di consentire fino a due stagioni aggiuntive per i contratti dei diritti TV della Serie A.",
+        "self_contained_question": true,
+        "inference_steps": 1,
+        "needs_explanation": false,
+        "twist_count": 1
+      },
+      "published": true,
+      "status": "published",
+      "image": "/assets/episodes/2026-12-29-supplementari-per-contratto.jpg",
+      "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Supplementari per contratto",
+      "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Claudio Lotito, rappresentazione satirica.\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 28 dicembre Fanpage.it e DDay.it hanno riferito di un ordine del giorno presentato al Senato nel corso dell’esame della manovra. Il testo, pubblicato negli atti parlamentari, chiedeva al Governo di rendere possibile una proroga fino a due stagioni dei contratti per i diritti TV della Serie A. L’ordine del giorno non prorogava di per sé i contratti.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+      "image_status": "generated_jpeg",
+      "image_fallback": false,
+      "published_at": "2026-12-29T09:26:29.028Z",
+      "image_generated_at": "2026-12-29T09:26:29.028Z",
+      "url": "/episodio/2026-12-29-supplementari-per-contratto/"
+    },
     {
       "date": "2026-12-28",
       "event_date": "2026-12-27",

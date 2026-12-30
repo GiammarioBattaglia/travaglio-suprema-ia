@@ -31,8 +31,9 @@
   "question": "Se ho due auto esentabili con la stessa potenza e lo stesso bollo, decide la targa?",
   "answer": "Sì. È l’unico sorpasso che si fa in ordine alfabetico.",
   "characters": [
-    "Marco Travaglio (personaggio satirico)",
-    "Suprema IA"
+    "Marco Travaglio",
+    "Suprema IA",
+    "Marco Travaglio (personaggio satirico)"
   ],
   "satire_notice": "Satira indipendente. I dialoghi sono inventati; la domanda del personaggio satirico non è una frase del vero Marco Travaglio.",
   "edition": "daily",
