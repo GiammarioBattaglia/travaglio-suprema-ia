@@ -1,0 +1,68 @@
+{
+  "date": "2027-01-01",
+  "event_date": "2026-12-31",
+  "slug": "2027-01-01-il-pedaggio-non-fa-coda",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "Ministero delle Infrastrutture e dei Trasporti",
+    "url": "https://www.mit.gov.it/comunicazione/news/autostrade-pedaggi-adeguamento-ordinario-limitato-allinflazione-programmata"
+  },
+  "sources": [
+    {
+      "name": "Ministero delle Infrastrutture e dei Trasporti",
+      "url": "https://www.mit.gov.it/comunicazione/news/autostrade-pedaggi-adeguamento-ordinario-limitato-allinflazione-programmata"
+    },
+    {
+      "name": "Rai News",
+      "url": "https://www.rainews.it/articoli/2026/12/autostrade-mit-dal-1-gennaio-aumento-dei-pedaggi-del-21-22ff718f-6156-4d01-b8f3-92b778573d1d.html"
+    },
+    {
+      "name": "Open",
+      "url": "https://www.open.online/2027/01/01/rincari-2027-aumenti-pedaggi-sigarette-telefoni-tobin-tax/"
+    }
+  ],
+  "title": "Il pedaggio non fa coda",
+  "headline": "Autostrade, dal 1º gennaio pedaggi adeguati del 2,1% sulle concessioni interessate",
+  "summary": "Dal 1º gennaio scatta l’adeguamento del 2,1% per le concessionarie interessate. L’aumento non riguarda tutte le tratte.",
+  "news_text": "Il 31 dicembre il Ministero delle Infrastrutture e dei Trasporti ha annunciato, d’intesa con il Ministero dell’Economia e delle Finanze, un adeguamento dei pedaggi del 2,1%, pari all’inflazione programmata per il 2027, per le concessionarie con contratto in vigore e piano economico-finanziario in aggiornamento. Il ministero ha indicato anche gestioni e tronchi per cui non sono previsti aumenti.",
+  "question": "Da oggi su molte autostrade il pedaggio sale del 2,1%. Anche in coda?",
+  "answer": "Certo. Il pedaggio è l’unico che non fa coda.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Automobilista al casello (personaggio di fantasia)"
+  ],
+  "satire_notice": "Satira indipendente. I dialoghi sono inventati; la domanda del personaggio satirico non è una frase del vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "Il personaggio satirico di Travaglio e la Suprema IA osservano una fila di auto ferme davanti a un casello. Un automobilista di fantasia attende al volante. Due balloon tradizionali per domanda e risposta.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Certo. Il pedaggio è l’unico che non fa coda.",
+    "alternatives": [
+      "Certo. Il pedaggio è l’unico che non fa coda.",
+      "Certo. La coda è ferma, ma il pedaggio va avanti.",
+      "Sì. Il prezzo ha trovato la corsia libera.",
+      "Sì. Per salire, al pedaggio non serve neanche la prima.",
+      "Certo. Il pedaggio arriva al casello prima di te."
+    ],
+    "selection_reason": "Il pedaggio diventa l’unico viaggiatore che non aspetta: il rovesciamento riprende direttamente la coda e si chiude senza introdurre dettagli estranei.",
+    "fact_anchor": "Dal 1º gennaio 2027 il pedaggio è adeguato del 2,1% sulle concessioni interessate dalla decisione annunciata dal MIT il 31 dicembre.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  },
+  "published": true,
+  "status": "published",
+  "image": "/assets/episodes/2027-01-01-il-pedaggio-non-fa-coda.jpg",
+  "imageAlt": "Caricatura satirica di Marco Travaglio, Suprema IA e protagonista della notizia: Il pedaggio non fa coda",
+  "image_prompt": "Una VERA caricatura editoriale italiana, disegnata a mano con inchiostro e colore di alta qualità, non un diagramma, non icone vettoriali, non un poster di testo.\nUnica scena panoramica 16:9, composizione ordinata, tre soggetti ben riconoscibili: A SINISTRA la caricatura di Marco Travaglio, giornalista con espressione inquisitiva e taccuino; AL CENTRO una originale personificazione immaginaria della Suprema IA con volto robotico luminoso; A DESTRA caricatura riconoscibile di Automobilista al casello (personaggio di fantasia).\nLa situazione visiva è un commento ironico LEGGERO al fatto pubblico documentato: Il 31 dicembre il Ministero delle Infrastrutture e dei Trasporti ha annunciato, d’intesa con il Ministero dell’Economia e delle Finanze, un adeguamento dei pedaggi del 2,1%, pari all’inflazione programmata per il 2027, per le concessionarie con contratto in vigore e piano economico-finanziario in aggiornamento. Il ministero ha indicato anche gestioni e tronchi per cui non sono previsti aumenti.\nNon raffigurare reati, corruzione, violenza, incapacità mentale o altre condotte non documentate. Nessuna simbologia elettorale o invito a votare. Tutti i soggetti sono rappresentazioni satiriche, non fotografie autentiche.\nColori editoriali eleganti, volti leggibili anche su smartphone, nitidezza alta, illuminazione pulita, nessun elemento sovraffollato.\nMantieni pulita la fascia inferiore della scena e lascia spazio visivo attorno alla bocca di Travaglio e al volto della Suprema IA: verranno aggiunti digitalmente due fumetti tradizionali con code molto sottili e discrete, che indicano chi parla senza coprire lo sfondo.\nIMPORTANTISSIMO: non inserire nessuna scritta, parola, lettera, fumetto, logo, citazione o testo dentro il disegno; domanda e risposta saranno applicate con tipografia reale in fumetti nel passaggio successivo.",
+  "image_status": "generated_jpeg",
+  "image_fallback": false,
+  "published_at": "2027-01-01T09:26:01.177Z",
+  "image_generated_at": "2027-01-01T09:26:01.177Z"
+}
