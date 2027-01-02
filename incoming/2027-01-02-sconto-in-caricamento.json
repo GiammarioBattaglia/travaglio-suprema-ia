@@ -1,0 +1,59 @@
+{
+  "date": "2027-01-02",
+  "event_date": "2027-01-01",
+  "slug": "2027-01-02-sconto-in-caricamento",
+  "autonomous": true,
+  "editorial_pass": true,
+  "political_neutrality_pass": true,
+  "satire_quality_pass": true,
+  "source": {
+    "name": "Gazzetta Ufficiale — decreto-legge 244/2026",
+    "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=26G00265&atto.dataPubblicazioneGazzetta=2026-12-31&tipoSerie=serie_generale&tipoVigenza=originario"
+  },
+  "sources": [
+    {
+      "name": "Gazzetta Ufficiale — decreto-legge 244/2026",
+      "url": "https://www.gazzettaufficiale.it/atto/vediMenuHTML?atto.codiceRedazionale=26G00265&atto.dataPubblicazioneGazzetta=2026-12-31&tipoSerie=serie_generale&tipoVigenza=originario"
+    },
+    {
+      "name": "Orizzonte Insegnanti",
+      "url": "https://orizzonteinsegnanti.it/milleproroghe-2027-ordinamenti-ata-al-2028-2029/"
+    },
+    {
+      "name": "Gazzetta Ufficiale — art. 4-ter del decreto-legge 170/2026",
+      "url": "https://www.gazzettaufficiale.it/atto/serie_generale/caricaArticolo?art.codiceRedazionale=26G00242&art.dataPubblicazioneGazzetta=2026-11-27&art.flagTipoArticolo=1&art.idArticolo=1&art.idGruppo=0&art.idSottoArticolo=1&art.idSottoArticolo1=10&art.progressivo=0&art.versione=1"
+    }
+  ],
+  "title": "Sconto in caricamento",
+  "headline": "Milleproroghe: slitta di un anno la norma sui libri di testo digitali a metà prezzo",
+  "summary": "Il decreto Milleproroghe, in vigore dal 1º gennaio, rinvia di dodici mesi la norma che impone agli editori di offrire per i libri di testo interessati una versione digitale a metà prezzo o meno rispetto a quella cartacea.",
+  "news_text": "L’articolo 5, comma 11, del decreto-legge 244/2026 rinvia di dodici mesi l’entrata in vigore della norma sui libri di testo digitali. La norma prevede, per i testi scolastici e universitari interessati, una versione digitale che costi al massimo la metà dell’edizione cartacea.",
+  "question": "Rinviato di un anno l’obbligo per gli editori di offrire i libri di testo digitali a metà prezzo?",
+  "answer": "Sì. Lo sconto è al 50%. Del caricamento.",
+  "characters": [
+    "Marco Travaglio",
+    "Suprema IA",
+    "Editore di libri di testo (personaggio di fantasia)"
+  ],
+  "satire_notice": "Satira indipendente. I dialoghi sono inventati; la domanda del personaggio satirico non è una frase del vero Marco Travaglio.",
+  "edition": "daily",
+  "visual_context": "Il personaggio satirico di Travaglio tiene un libro di testo accanto a un tablet che mostra una barra di avanzamento senza scritte. La Suprema IA risponde. Due balloon tradizionali per domanda e risposta.",
+  "editorial_review": {
+    "version": 2,
+    "method": "candidate_review",
+    "selected_answer": "Sì. Lo sconto è al 50%. Del caricamento.",
+    "alternatives": [
+      "Sì. Lo sconto è al 50%. Del caricamento.",
+      "Sì. Per andare avanti, cliccare «Pagina precedente».",
+      "Sì. Il prezzo è digitale, l’attesa è in dodici volumi.",
+      "Sì. Lo sconto è ancora in download.",
+      "Sì. Si è bloccato sulla pagina «Prossimamente»."
+    ],
+    "selection_reason": "Il 50% sembra la misura dello sconto fino alla chiusura: diventa l’avanzamento di un caricamento fermo. Il cambio di significato lega prezzo, digitale e rinvio.",
+    "fact_anchor": "Il Milleproroghe rinvia di dodici mesi la norma per cui la versione digitale dei testi interessati deve costare al massimo la metà di quella cartacea.",
+    "self_contained_question": true,
+    "inference_steps": 1,
+    "needs_explanation": false,
+    "twist_count": 1
+  }
+}
